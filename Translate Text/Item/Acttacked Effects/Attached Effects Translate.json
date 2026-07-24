@@ -1,0 +1,4502 @@
+{
+  "Name": "Attached Effects",
+  "FmgWrappers": [
+    {
+      "Name": "AttachEffectName.fmg",
+      "ID": 44,
+      "Fmg": {
+        "Name": "AttachEffectName.fmg",
+        "Entries": [
+          {
+            "ID": 1,
+            "Text": null
+          },
+          {
+            "ID": 2,
+            "Text": null
+          },
+          {
+            "ID": 3,
+            "Text": null
+          },
+          {
+            "ID": 100,
+            "Text": null
+          },
+          {
+            "ID": 310000,
+            "Text": "Tăng HP tối đa"
+          },
+          {
+            "ID": 310100,
+            "Text": "Tăng FP tối đa"
+          },
+          {
+            "ID": 310200,
+            "Text": "Tăng Stamina tối đa"
+          },
+          {
+            "ID": 310400,
+            "Text": "Tăng HP tối đa"
+          },
+          {
+            "ID": 310401,
+            "Text": "Tăng Stamina tối đa"
+          },
+          {
+            "ID": 311000,
+            "Text": "Tăng Khám Phá Vật Phẩm"
+          },
+          {
+            "ID": 311100,
+            "Text": "Nhận Thêm Runes Từ Kẻ Thù Bị Hạ Gục"
+          },
+          {
+            "ID": 311500,
+            "Text": "Tăng Cường Hồi Phục Stamina"
+          },
+          {
+            "ID": 311600,
+            "Text": "Tăng Kháng Blood Loss"
+          },
+          {
+            "ID": 311601,
+            "Text": "Tăng Kháng Frost"
+          },
+          {
+            "ID": 311700,
+            "Text": "Tăng Kháng Poison"
+          },
+          {
+            "ID": 311701,
+            "Text": "Tăng Kháng Rot"
+          },
+          {
+            "ID": 311800,
+            "Text": "Tăng Kháng Sleep"
+          },
+          {
+            "ID": 311801,
+            "Text": "Tăng Kháng Madness"
+          },
+          {
+            "ID": 311900,
+            "Text": "Tăng Kháng Death Blight"
+          },
+          {
+            "ID": 312000,
+            "Text": "Tăng Kháng Poison \u0026 Rot"
+          },
+          {
+            "ID": 312001,
+            "Text": "Tăng Kháng Blood Loss \u0026 Frost"
+          },
+          {
+            "ID": 312002,
+            "Text": "Tăng Kháng Sleep \u0026 Madness"
+          },
+          {
+            "ID": 312100,
+            "Text": "Tăng Poise"
+          },
+          {
+            "ID": 312300,
+            "Text": "Tăng Sức Tấn Công Kỹ Năng"
+          },
+          {
+            "ID": 312500,
+            "Text": "Tăng Dexterity"
+          },
+          {
+            "ID": 312501,
+            "Text": "Các Đòn Tấn Công Liên Tiếp Tăng Sức Tấn Công"
+          },
+          {
+            "ID": 320000,
+            "Text": "Tăng Tấn Công Magic"
+          },
+          {
+            "ID": 320001,
+            "Text": "Suy giảm Khả năng Giảm Thiệt Hại Physical"
+          },
+          {
+            "ID": 320100,
+            "Text": "Tăng Tấn Công Lightning"
+          },
+          {
+            "ID": 320101,
+            "Text": "Suy giảm Khả năng Giảm Thiệt Hại Physical"
+          },
+          {
+            "ID": 320200,
+            "Text": "Tăng Tấn Công Fire"
+          },
+          {
+            "ID": 320201,
+            "Text": "Suy giảm Khả năng Giảm Thiệt Hại Physical"
+          },
+          {
+            "ID": 320300,
+            "Text": "Tăng Tấn Công Holy"
+          },
+          {
+            "ID": 320301,
+            "Text": "Suy giảm Khả năng Giảm Thiệt Hại Physical"
+          },
+          {
+            "ID": 320400,
+            "Text": "Tăng Sức Tấn Công khi HP thấp"
+          },
+          {
+            "ID": 320500,
+            "Text": "Tăng Sức Tấn Công khi đầy HP"
+          },
+          {
+            "ID": 320600,
+            "Text": "Tăng Đòn Đâm Phản Công"
+          },
+          {
+            "ID": 320700,
+            "Text": "Tăng Khả năng Phá Đỡ Đòn"
+          },
+          {
+            "ID": 320800,
+            "Text": "Các Đòn Tấn Công Liên Tiếp Tăng Sức Tấn Công"
+          },
+          {
+            "ID": 320900,
+            "Text": "Tăng Cường Đòn Chí Mạng"
+          },
+          {
+            "ID": 321000,
+            "Text": "Giảm Sự Suy Yếu Của Sát Thương Tầm Xa"
+          },
+          {
+            "ID": 321200,
+            "Text": "Tăng Đòn Kết Liễu Chuỗi Tấn Công"
+          },
+          {
+            "ID": 321300,
+            "Text": "Tăng Cường Đòn Tụ Lực"
+          },
+          {
+            "ID": 321500,
+            "Text": "Tăng Cường Đòn Tấn Công Tầm Xa"
+          },
+          {
+            "ID": 321600,
+            "Text": "Có Blood Loss ở Gần Tăng Sức Tấn Công"
+          },
+          {
+            "ID": 321700,
+            "Text": "Có Poison \u0026 Rot ở Gần Tăng Sức Tấn Công"
+          },
+          {
+            "ID": 321800,
+            "Text": "Tăng Cường Đòn Tấn Công Nhảy"
+          },
+          {
+            "ID": 321900,
+            "Text": "Tăng Cường Đòn Tấn Công Roar \u0026 Breath"
+          },
+          {
+            "ID": 322000,
+            "Text": "Tăng Cường Phản Công Đỡ Đòn"
+          },
+          {
+            "ID": 322100,
+            "Text": "Tăng Cường Throwing Pots"
+          },
+          {
+            "ID": 322200,
+            "Text": "Tăng Cường Perfuming Arts"
+          },
+          {
+            "ID": 330000,
+            "Text": "Tăng Cường Sorceries"
+          },
+          {
+            "ID": 330400,
+            "Text": "Tăng Cường Incantations"
+          },
+          {
+            "ID": 330600,
+            "Text": "Kéo Dài Thời Gian Tác Dụng Spell"
+          },
+          {
+            "ID": 330700,
+            "Text": "Tăng Tốc Độ Niệm Spell"
+          },
+          {
+            "ID": 330800,
+            "Text": "Giảm Tiêu Hao FP Của Spell"
+          },
+          {
+            "ID": 330801,
+            "Text": "Giảm HP tối đa"
+          },
+          {
+            "ID": 330900,
+            "Text": "Tăng Cường Spells \u0026 Skills Tụ Lực"
+          },
+          {
+            "ID": 340000,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Physical"
+          },
+          {
+            "ID": 340100,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Magic"
+          },
+          {
+            "ID": 340200,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Fire"
+          },
+          {
+            "ID": 340300,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Lightning"
+          },
+          {
+            "ID": 340400,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Holy"
+          },
+          {
+            "ID": 340500,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Affinity"
+          },
+          {
+            "ID": 340700,
+            "Text": "Tăng Khả năng Né Tránh"
+          },
+          {
+            "ID": 340701,
+            "Text": "Suy giảm Khả năng Giảm Thiệt Hại"
+          },
+          {
+            "ID": 340800,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại khi HP thấp"
+          },
+          {
+            "ID": 340900,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại khi đầy HP"
+          },
+          {
+            "ID": 341000,
+            "Text": "Tăng Khả năng Đỡ Đòn"
+          },
+          {
+            "ID": 350000,
+            "Text": "Tăng Khả năng Hồi HP Của Flask"
+          },
+          {
+            "ID": 350200,
+            "Text": "Hồi Phục HP Liên Tục"
+          },
+          {
+            "ID": 350300,
+            "Text": "Hạ Gục Kẻ Thù Hồi Phục HP"
+          },
+          {
+            "ID": 350400,
+            "Text": "Tấn Công Liên Tiếp Hồi Phục HP"
+          },
+          {
+            "ID": 350500,
+            "Text": "Đòn Chí Mạng Hồi Phục HP"
+          },
+          {
+            "ID": 350600,
+            "Text": "Đòn Chí Mạng Hồi Phục FP"
+          },
+          {
+            "ID": 360200,
+            "Text": "Giảm Tiêu Hao FP Của Kỹ Năng"
+          },
+          {
+            "ID": 360700,
+            "Text": "Không Mất Runes Hoặc Tụt Cấp Khi Chết"
+          },
+          {
+            "ID": 361100,
+            "Text": "Hạ Gục Kẻ Thù Hồi Phục FP"
+          },
+          {
+            "ID": 370000,
+            "Text": "Tăng Khám Phá Vật Phẩm"
+          },
+          {
+            "ID": 370001,
+            "Text": "Nhận Thêm Runes Từ Kẻ Thù Bị Hạ Gục"
+          },
+          {
+            "ID": 370002,
+            "Text": "Mất HP Liên Tục"
+          },
+          {
+            "ID": 6000800,
+            "Text": "Giảm Thời Gian Hồi Chiêu Kỹ Năng Nhân Vật \u002B4"
+          },
+          {
+            "ID": 6000801,
+            "Text": "Giảm Thời Gian Hồi Chiêu Kỹ Năng Nhân Vật \u002B5"
+          },
+          {
+            "ID": 6000900,
+            "Text": "Tự Động Tích Lũy Tuyệt Kỹ \u002B4"
+          },
+          {
+            "ID": 6000901,
+            "Text": "Tự Động Tích Lũy Tuyệt Kỹ \u002B5"
+          },
+          {
+            "ID": 6001000,
+            "Text": "Poise \u002B4"
+          },
+          {
+            "ID": 6001001,
+            "Text": "Poise \u002B5"
+          },
+          {
+            "ID": 6001400,
+            "Text": "Tăng Tấn Công Physical \u002B4\n"
+          },
+          {
+            "ID": 6001401,
+            "Text": null
+          },
+          {
+            "ID": 6001500,
+            "Text": "Tăng Tấn Công Magic \u002B3\n"
+          },
+          {
+            "ID": 6001501,
+            "Text": "Tăng Tấn Công Magic \u002B4\n"
+          },
+          {
+            "ID": 6001600,
+            "Text": "Tăng Tấn Công Fire \u002B3\n"
+          },
+          {
+            "ID": 6001601,
+            "Text": "Tăng Tấn Công Fire \u002B4\n"
+          },
+          {
+            "ID": 6001700,
+            "Text": "Tăng Tấn Công Lightning \u002B3\n"
+          },
+          {
+            "ID": 6001701,
+            "Text": "Tăng Tấn Công Lightning \u002B4\n"
+          },
+          {
+            "ID": 6001800,
+            "Text": "Tăng Tấn Công Holy \u002B3\n"
+          },
+          {
+            "ID": 6001801,
+            "Text": "Tăng Tấn Công Holy \u002B4\n"
+          },
+          {
+            "ID": 6002600,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Magic \u002B1\n"
+          },
+          {
+            "ID": 6002601,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Magic \u002B2\n"
+          },
+          {
+            "ID": 6002700,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Fire \u002B1\n"
+          },
+          {
+            "ID": 6002701,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Fire \u002B2\n"
+          },
+          {
+            "ID": 6002800,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Lightning \u002B1\n"
+          },
+          {
+            "ID": 6002801,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Lightning \u002B2\n"
+          },
+          {
+            "ID": 6002900,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Holy \u002B1\n"
+          },
+          {
+            "ID": 6002901,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Holy \u002B2\n"
+          },
+          {
+            "ID": 6003000,
+            "Text": "Tăng Kháng Poison \u002B1\n"
+          },
+          {
+            "ID": 6003001,
+            "Text": "Tăng Kháng Poison \u002B2\n"
+          },
+          {
+            "ID": 6003100,
+            "Text": "Tăng Kháng Blood Loss \u002B1\n"
+          },
+          {
+            "ID": 6003101,
+            "Text": "Tăng Kháng Blood Loss \u002B2\n"
+          },
+          {
+            "ID": 6003200,
+            "Text": "Tăng Kháng Sleep \u002B1\n"
+          },
+          {
+            "ID": 6003201,
+            "Text": "Tăng Kháng Sleep \u002B2\n"
+          },
+          {
+            "ID": 6003300,
+            "Text": "Tăng Kháng Death Blight \u002B1\n"
+          },
+          {
+            "ID": 6003301,
+            "Text": "Tăng Kháng Death Blight \u002B2\n"
+          },
+          {
+            "ID": 6003400,
+            "Text": "Tăng Kháng Rot \u002B1\n"
+          },
+          {
+            "ID": 6003401,
+            "Text": "Tăng Kháng Rot \u002B2\n"
+          },
+          {
+            "ID": 6003500,
+            "Text": "Tăng Kháng Frost \u002B1\n"
+          },
+          {
+            "ID": 6003501,
+            "Text": "Tăng Kháng Frost \u002B2\n"
+          },
+          {
+            "ID": 6003600,
+            "Text": "Tăng Kháng Madness \u002B1\n"
+          },
+          {
+            "ID": 6003601,
+            "Text": "Tăng Kháng Madness \u002B2\n"
+          },
+          {
+            "ID": 6005600,
+            "Text": "Hồi Phục HP Một Phần Khi Tấn Công Sau Khi Chịu Sát Thương \u002B1\n"
+          },
+          {
+            "ID": 6005601,
+            "Text": "Hồi Phục HP Một Phần Khi Tấn Công Sau Khi Chịu Sát Thương \u002B2\n"
+          },
+          {
+            "ID": 6006000,
+            "Text": "Tăng Khả năng Phá Thế Khi Cầm Hai Tay \u002B1"
+          },
+          {
+            "ID": 6006001,
+            "Text": "Tăng Khả năng Phá Thế Khi Cầm Hai Tay \u002B2"
+          },
+          {
+            "ID": 6006100,
+            "Text": "Tăng Khả năng Phá Thế Khi Cầm Hai Vũ Khí \u002B1"
+          },
+          {
+            "ID": 6006101,
+            "Text": "Tăng Khả năng Phá Thế Khi Cầm Hai Vũ Khí \u002B2"
+          },
+          {
+            "ID": 6012300,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại khi HP thấp \u002B1"
+          },
+          {
+            "ID": 6012301,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại khi HP thấp \u002B2"
+          },
+          {
+            "ID": 6030200,
+            "Text": "Hồi HP khi dùng medicinal boluses, v.v. \u002B1\n"
+          },
+          {
+            "ID": 6030201,
+            "Text": "Hồi HP khi dùng medicinal boluses, v.v. \u002B2\n"
+          },
+          {
+            "ID": 6030600,
+            "Text": "Đỡ đòn thành công làm đầy thêm thanh Tuyệt Kỹ \u002B1\n"
+          },
+          {
+            "ID": 6030601,
+            "Text": "Đỡ đòn thành công làm đầy thêm thanh Tuyệt Kỹ \u002B2\n"
+          },
+          {
+            "ID": 6030800,
+            "Text": "Đòn chí mạng làm đầy thêm thanh Tuyệt Kỹ \u002B1\n"
+          },
+          {
+            "ID": 6030801,
+            "Text": "Đòn chí mạng làm đầy thêm thanh Tuyệt Kỹ \u002B2\n"
+          },
+          {
+            "ID": 6030900,
+            "Text": "Tăng Tấn Công Physical sau khi dùng grease \u002B1\n"
+          },
+          {
+            "ID": 6030901,
+            "Text": "Tăng Tấn Công Physical sau khi dùng grease \u002B2\n"
+          },
+          {
+            "ID": 6031900,
+            "Text": "Đòn Chí Mạng Nhận Runes \u002B1"
+          },
+          {
+            "ID": 6031901,
+            "Text": "Đòn Chí Mạng Nhận Runes \u002B2"
+          },
+          {
+            "ID": 6032200,
+            "Text": "Chịu đòn tấn công làm Tăng Sức Tấn Công \u002B1"
+          },
+          {
+            "ID": 6032201,
+            "Text": "Chịu đòn tấn công làm Tăng Sức Tấn Công \u002B2"
+          },
+          {
+            "ID": 6035100,
+            "Text": "Đòn Chí Mạng Tăng Tốc Độ Hồi Stamina \u002B1"
+          },
+          {
+            "ID": 6035101,
+            "Text": "Đòn Chí Mạng Tăng Tốc Độ Hồi Stamina \u002B2"
+          },
+          {
+            "ID": 6040000,
+            "Text": "Tăng Đòn Tấn Công Thường Đầu Tiên \u002B1"
+          },
+          {
+            "ID": 6040001,
+            "Text": "Tăng Đòn Tấn Công Thường Đầu Tiên \u002B2"
+          },
+          {
+            "ID": 6040100,
+            "Text": "Tăng Cường Phản Công Đỡ Đòn \u002B1\n"
+          },
+          {
+            "ID": 6040101,
+            "Text": "Tăng Cường Phản Công Đỡ Đòn \u002B2\n"
+          },
+          {
+            "ID": 6040300,
+            "Text": "Tăng Sức Tấn Công Throwing Pot \u002B1"
+          },
+          {
+            "ID": 6040301,
+            "Text": "Tăng Sức Tấn Công Throwing Pot \u002B2"
+          },
+          {
+            "ID": 6040400,
+            "Text": "Tăng Sức Tấn Công Throwing Knife \u002B1"
+          },
+          {
+            "ID": 6040401,
+            "Text": "Tăng Sức Tấn Công Throwing Knife \u002B2"
+          },
+          {
+            "ID": 6040500,
+            "Text": "Tăng Sát Thương Glintstone và Gravity Stone \u002B1"
+          },
+          {
+            "ID": 6040501,
+            "Text": "Tăng Sát Thương Glintstone và Gravity Stone \u002B2"
+          },
+          {
+            "ID": 6043000,
+            "Text": "Tăng Cường Đòn Tấn Công Roar \u0026 Breath \u002B1"
+          },
+          {
+            "ID": 6043001,
+            "Text": "Tăng Cường Đòn Tấn Công Roar \u0026 Breath \u002B2"
+          },
+          {
+            "ID": 6043100,
+            "Text": "Tăng Cường Perfuming Arts \u002B1"
+          },
+          {
+            "ID": 6043101,
+            "Text": "Tăng Cường Perfuming Arts \u002B2"
+          },
+          {
+            "ID": 6060300,
+            "Text": "Tăng HP tối đa cho mỗi kẻ thù lớn bị hạ gục tại một Great Church."
+          },
+          {
+            "ID": 6060400,
+            "Text": "Tăng Runes và Khám Phá Vật Phẩm cho mỗi kẻ thù lớn bị hạ gục tại một Fort"
+          },
+          {
+            "ID": 6060500,
+            "Text": "Tăng Arcane cho mỗi kẻ thù lớn bị hạ gục tại một Ruin"
+          },
+          {
+            "ID": 6060600,
+            "Text": "Tăng Stamina tối đa cho mỗi kẻ thù lớn bị hạ gục tại một Great Encampment"
+          },
+          {
+            "ID": 6090000,
+            "Text": "Hạ gục kẻ thù làm đầy thêm thanh Tuyệt Kỹ \u002B1\n"
+          },
+          {
+            "ID": 6090001,
+            "Text": "Hạ gục kẻ thù làm đầy thêm thanh Tuyệt Kỹ \u002B2\n"
+          },
+          {
+            "ID": 6160000,
+            "Text": "Hồi Phục HP Khi Đâm Phản Công \u002B1\n"
+          },
+          {
+            "ID": 6160001,
+            "Text": "Hồi Phục HP Khi Đâm Phản Công \u002B2\n"
+          },
+          {
+            "ID": 6260000,
+            "Text": "Tăng Sức Tấn Công khi đối mặt với kẻ thù bị poison \u002B1"
+          },
+          {
+            "ID": 6260001,
+            "Text": "Tăng Sức Tấn Công khi đối mặt với kẻ thù bị poison \u002B2"
+          },
+          {
+            "ID": 6260300,
+            "Text": "Tăng Sức Tấn Công khi đối mặt với kẻ thù bị scarlet rot \u002B1"
+          },
+          {
+            "ID": 6260301,
+            "Text": "Tăng Sức Tấn Công khi đối mặt với kẻ thù bị scarlet rot \u002B2"
+          },
+          {
+            "ID": 6260400,
+            "Text": "Tăng Sức Tấn Công khi đối mặt với kẻ thù bị frostbite \u002B1"
+          },
+          {
+            "ID": 6260401,
+            "Text": "Tăng Sức Tấn Công khi đối mặt với kẻ thù bị frostbite \u002B2"
+          },
+          {
+            "ID": 6500000,
+            "Text": "[Wylder] Kỹ Năng Nhân Vật gây Blood Loss"
+          },
+          {
+            "ID": 6500100,
+            "Text": "[Guardian] Kỹ Năng Nhân Vật Tăng Khả năng Giảm Thiệt Hại của Đồng Minh Xung Quanh"
+          },
+          {
+            "ID": 6500200,
+            "Text": "[Ironeye] Kỹ Năng Nhân Vật Gây Sát Thương Poison Nặng Lên Kẻ Thù Bị Poison"
+          },
+          {
+            "ID": 6500300,
+            "Text": "[Duchess] Dùng Kỹ Năng Nhân Vật Để Bất Tử Trong Chốc Lát"
+          },
+          {
+            "ID": 6500400,
+            "Text": "[Raider] Đánh Trúng Bằng Kỹ Năng Nhân Vật Làm Giảm Sức Tấn Công Của Kẻ Thù"
+          },
+          {
+            "ID": 6500500,
+            "Text": "[Revenant] Tăng FP tối đa khi kích hoạt kỹ năng"
+          },
+          {
+            "ID": 6500600,
+            "Text": "[Recluse] Thu Thập Affinity Residues Để Vô Hiệu Hóa Affinity"
+          },
+          {
+            "ID": 6500700,
+            "Text": "[Executor] Từ Từ Hồi Phục HP khi kích hoạt kỹ năng"
+          },
+          {
+            "ID": 6600000,
+            "Text": "Có Sleep ở Gần Tăng Sức Tấn Công\n"
+          },
+          {
+            "ID": 6600001,
+            "Text": "Có Sleep ở Gần Tăng Sức Tấn Công \u002B1\n"
+          },
+          {
+            "ID": 6600002,
+            "Text": "Có Sleep ở Gần Tăng Sức Tấn Công \u002B2\n"
+          },
+          {
+            "ID": 6600100,
+            "Text": "Có Madness ở Gần Tăng Sức Tấn Công\n"
+          },
+          {
+            "ID": 6600101,
+            "Text": "Có Madness ở Gần Tăng Sức Tấn Công \u002B1\n"
+          },
+          {
+            "ID": 6600102,
+            "Text": "Có Madness ở Gần Tăng Sức Tấn Công \u002B2\n"
+          },
+          {
+            "ID": 6610400,
+            "Text": "Tăng HP tối đa\n"
+          },
+          {
+            "ID": 6610500,
+            "Text": "Tăng FP tối đa\n"
+          },
+          {
+            "ID": 6610600,
+            "Text": "Tăng Stamina tối đa\n"
+          },
+          {
+            "ID": 6610700,
+            "Text": "Giảm Tiêu Hao FP"
+          },
+          {
+            "ID": 6610701,
+            "Text": "Giảm Tiêu Hao FP \u002B1"
+          },
+          {
+            "ID": 6610702,
+            "Text": "Giảm Tiêu Hao FP \u002B2"
+          },
+          {
+            "ID": 6610800,
+            "Text": "Tăng Tấn Công Affinity"
+          },
+          {
+            "ID": 6610801,
+            "Text": "Tăng Tấn Công Affinity \u002B1\n"
+          },
+          {
+            "ID": 6610802,
+            "Text": "Tăng Tấn Công Affinity \u002B2\n"
+          },
+          {
+            "ID": 6611000,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Physical"
+          },
+          {
+            "ID": 6611001,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Physical \u002B1\n"
+          },
+          {
+            "ID": 6611002,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Physical \u002B2\n"
+          },
+          {
+            "ID": 6611100,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Affinity"
+          },
+          {
+            "ID": 6611101,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Affinity \u002B1\n"
+          },
+          {
+            "ID": 6611102,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Affinity \u002B2\n"
+          },
+          {
+            "ID": 6611200,
+            "Text": "Tăng Cường Sorceries"
+          },
+          {
+            "ID": 6611201,
+            "Text": "Tăng Cường Sorceries \u002B1\n"
+          },
+          {
+            "ID": 6611202,
+            "Text": "Tăng Cường Sorceries \u002B2\n"
+          },
+          {
+            "ID": 6611300,
+            "Text": "Tăng Cường Incantations"
+          },
+          {
+            "ID": 6611301,
+            "Text": "Tăng Cường Incantations \u002B1\n"
+          },
+          {
+            "ID": 6611302,
+            "Text": "Tăng Cường Incantations \u002B2\n"
+          },
+          {
+            "ID": 6611400,
+            "Text": "Tăng Khả năng Hồi HP Của Flask"
+          },
+          {
+            "ID": 6621000,
+            "Text": "Sở hữu Crimsonspill Crystal Tear khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 6621100,
+            "Text": "Sở hữu Crimson Crystal Tear khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 6621200,
+            "Text": "Sở hữu Cerulean Crystal Tear khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 6621300,
+            "Text": "Sở hữu Speckled Hardtear khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 6621400,
+            "Text": "Sở hữu Crimson Bubbletear khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 6621500,
+            "Text": "Sở hữu Opaline Bubbletear khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 6621600,
+            "Text": "Sở hữu Crimsonburst Crystal Tear khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 6621700,
+            "Text": "Sở hữu Greenburst Crystal Tear khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 6621800,
+            "Text": "Sở hữu Opaline Hardtear khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 6621900,
+            "Text": "Sở hữu Thorny Cracked Tear khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 6622000,
+            "Text": "Sở hữu Spiked Cracked Tear khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 6622100,
+            "Text": "Sở hữu Windy Crystal Tear khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 6622200,
+            "Text": "Sở hữu Ruptured Crystal Tear khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 6622300,
+            "Text": "Sở hữu Leaden Hardtear khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 6622400,
+            "Text": "Sở hữu Twiggy Cracked Tear khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 6622500,
+            "Text": "Sở hữu Crimsonwhorl Bubbletear khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 6622600,
+            "Text": "Sở hữu Cerulean Hidden Tear khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 6622700,
+            "Text": "Sở hữu Stonebarb Cracked Tear khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 6622800,
+            "Text": "Sở hữu Flame-Shrouding Cracked Tear khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 6622900,
+            "Text": "Sở hữu Magic-Shrouding Cracked Tear khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 6623000,
+            "Text": "Sở hữu Lightning-Shrouding Cracked Tear khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 6623100,
+            "Text": "Sở hữu Holy-Shrouding Cracked Tear khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 6624000,
+            "Text": "Sở hữu Uplifting Aromatic khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 6624100,
+            "Text": "Sở hữu Spark Aromatic khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 6624200,
+            "Text": "Sở hữu Ironjar Aromatic khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 6624300,
+            "Text": "Sở hữu Bloodboil Aromatic khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 6624400,
+            "Text": "Sở hữu Poison Spraymist khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 6624500,
+            "Text": "Sở hữu Acid Spraymist khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 6630000,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Daggers"
+          },
+          {
+            "ID": 6630100,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Straight Swords"
+          },
+          {
+            "ID": 6630200,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Greatswords"
+          },
+          {
+            "ID": 6630300,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Colossal Swords"
+          },
+          {
+            "ID": 6630400,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Curved Swords"
+          },
+          {
+            "ID": 6630500,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Curved Greatswords"
+          },
+          {
+            "ID": 6630600,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Katana"
+          },
+          {
+            "ID": 6630700,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Twinblades"
+          },
+          {
+            "ID": 6630800,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Thrusting Swords"
+          },
+          {
+            "ID": 6630900,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Heavy Thrusting Swords"
+          },
+          {
+            "ID": 6631000,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Axes"
+          },
+          {
+            "ID": 6631100,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Greataxes"
+          },
+          {
+            "ID": 6631200,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Hammers"
+          },
+          {
+            "ID": 6631300,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Great Hammers"
+          },
+          {
+            "ID": 6631400,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Flails"
+          },
+          {
+            "ID": 6631500,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Spears"
+          },
+          {
+            "ID": 6631600,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Great Spears"
+          },
+          {
+            "ID": 6631700,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Halberds"
+          },
+          {
+            "ID": 6631800,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Reapers"
+          },
+          {
+            "ID": 6631900,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Fists"
+          },
+          {
+            "ID": 6632000,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Claws"
+          },
+          {
+            "ID": 6632100,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Whips"
+          },
+          {
+            "ID": 6632200,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Colossal Weapons"
+          },
+          {
+            "ID": 6632300,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Bows"
+          },
+          {
+            "ID": 6632400,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Greatbows"
+          },
+          {
+            "ID": 6632500,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Crossbows"
+          },
+          {
+            "ID": 6632600,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Ballistas"
+          },
+          {
+            "ID": 6632700,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Small Shields"
+          },
+          {
+            "ID": 6632800,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Medium Shields"
+          },
+          {
+            "ID": 6632900,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Greatshields"
+          },
+          {
+            "ID": 6633000,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Staves"
+          },
+          {
+            "ID": 6633100,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Sacred Seals"
+          },
+          {
+            "ID": 6633200,
+            "Text": "Sức Mạnh Bí Ẩn Giúp Tìm Kiếm Torches"
+          },
+          {
+            "ID": 6640000,
+            "Text": "[Wylder] Tăng Mind, Giảm Vigor"
+          },
+          {
+            "ID": 6640100,
+            "Text": "[Wylder] Tăng Intelligence và Faith, Giảm Strength và Dexterity"
+          },
+          {
+            "ID": 6641000,
+            "Text": "[Guardian] Tăng Strength và Dexterity, Giảm Vigor"
+          },
+          {
+            "ID": 6641100,
+            "Text": "[Guardian] Tăng Mind và Faith, Giảm Vigor"
+          },
+          {
+            "ID": 6642000,
+            "Text": "[Ironeye] Tăng Arcane, Giảm Dexterity"
+          },
+          {
+            "ID": 6642100,
+            "Text": "[Ironeye] Tăng Vigor và Strength, Giảm Dexterity"
+          },
+          {
+            "ID": 6643000,
+            "Text": "[Duchess] Tăng Vigor và Strength, Giảm Mind"
+          },
+          {
+            "ID": 6643100,
+            "Text": "[Duchess] Tăng Mind và Faith, Giảm Intelligence"
+          },
+          {
+            "ID": 6644000,
+            "Text": "[Raider] Tăng Mind và Intelligence, Giảm Vigor và Endurance"
+          },
+          {
+            "ID": 6644100,
+            "Text": "[Raider] Tăng Arcane, Giảm Vigor"
+          },
+          {
+            "ID": 6645000,
+            "Text": "[Revenant] Tăng Vigor và Endurance, Giảm Mind"
+          },
+          {
+            "ID": 6645100,
+            "Text": "[Revenant] Tăng Strength, Giảm Faith"
+          },
+          {
+            "ID": 6646000,
+            "Text": "[Recluse] Tăng Vigor, Endurance, và Dexterity, Giảm Intelligence và Faith"
+          },
+          {
+            "ID": 6646100,
+            "Text": "[Recluse] Tăng Intelligence và Faith, Giảm Mind"
+          },
+          {
+            "ID": 6647000,
+            "Text": "[Executor] Tăng Vigor và Endurance, Giảm Arcane"
+          },
+          {
+            "ID": 6647100,
+            "Text": "[Executor] Tăng Dexterity và Arcane, Giảm Vigor"
+          },
+          {
+            "ID": 6800000,
+            "Text": "Giảm Vigor"
+          },
+          {
+            "ID": 6800200,
+            "Text": "Giảm Endurance"
+          },
+          {
+            "ID": 6810100,
+            "Text": "Suy giảm Khả năng Giảm Thiệt Hại"
+          },
+          {
+            "ID": 6820000,
+            "Text": "Chịu Sát Thương Tích Lũy Poison"
+          },
+          {
+            "ID": 6820100,
+            "Text": "Chịu Sát Thương Tích Lũy Rot"
+          },
+          {
+            "ID": 6820200,
+            "Text": "Chịu Sát Thương Tích Lũy Frost"
+          },
+          {
+            "ID": 6820300,
+            "Text": "Chịu Sát Thương Tích Lũy Blood Loss"
+          },
+          {
+            "ID": 6820400,
+            "Text": "Chịu Sát Thương Tích Lũy Madness"
+          },
+          {
+            "ID": 6820500,
+            "Text": "Chịu Sát Thương Tích Lũy Sleep"
+          },
+          {
+            "ID": 6820600,
+            "Text": "Chịu Sát Thương Tích Lũy Death"
+          },
+          {
+            "ID": 6830000,
+            "Text": "Giảm Strength and Intelligence"
+          },
+          {
+            "ID": 6830100,
+            "Text": "Giảm Dexterity and Faith"
+          },
+          {
+            "ID": 6830200,
+            "Text": "Giảm Intelligence and Dexterity"
+          },
+          {
+            "ID": 6830300,
+            "Text": "Giảm Faith and Strength"
+          },
+          {
+            "ID": 6830400,
+            "Text": "Giảm Vigor and Arcane"
+          },
+          {
+            "ID": 6840000,
+            "Text": "Giảm Lượng Rune Nhận Được"
+          },
+          {
+            "ID": 6840100,
+            "Text": "Giảm Khả năng Hồi HP Của Flask"
+          },
+          {
+            "ID": 6840200,
+            "Text": "Khả Năng Tích Lũy Tuyệt Kỹ Bị Suy Giảm"
+          },
+          {
+            "ID": 6850000,
+            "Text": "Suy giảm Khả năng Giảm Thiệt Hại Physical"
+          },
+          {
+            "ID": 6850100,
+            "Text": "Suy giảm Khả năng Giảm Thiệt Hại Affinity"
+          },
+          {
+            "ID": 6850200,
+            "Text": "Giảm Tất Cả Kháng"
+          },
+          {
+            "ID": 6850300,
+            "Text": "Giảm Khả năng Hồi HP Của Flask"
+          },
+          {
+            "ID": 6850400,
+            "Text": "Chạy Nước Rút Tiêu Hao Nhiều Stamina Hơn"
+          },
+          {
+            "ID": 6850500,
+            "Text": "Mất HP Liên Tục"
+          },
+          {
+            "ID": 6850600,
+            "Text": "Né Tránh Tiêu Hao Nhiều Stamina Hơn"
+          },
+          {
+            "ID": 6850700,
+            "Text": "Giảm Khả năng Giảm Thiệt Hại Sau Khi Né Tránh"
+          },
+          {
+            "ID": 6850800,
+            "Text": "Né Tránh Liên Tục Làm Giảm Khả năng Giảm Thiệt Hại"
+          },
+          {
+            "ID": 6850900,
+            "Text": "Giảm Khả năng Giảm Thiệt Hại Khi Dùng Flask"
+          },
+          {
+            "ID": 6851000,
+            "Text": "Tích Lũy Sleep Khi Dùng Flask"
+          },
+          {
+            "ID": 6851100,
+            "Text": "Tích Lũy Madness Khi Dùng Flask"
+          },
+          {
+            "ID": 6851200,
+            "Text": "Giảm Sức Tấn Công Khi Dưới Mức HP Tối Đa"
+          },
+          {
+            "ID": 6851300,
+            "Text": "Tích Lũy Poison Khi Dưới Mức HP Tối Đa"
+          },
+          {
+            "ID": 6851400,
+            "Text": "Tích Lũy Rot Khi Dưới Mức HP Tối Đa"
+          },
+          {
+            "ID": 6851500,
+            "Text": "HP Tối Đa Làm Giảm Sức Tấn Công"
+          },
+          {
+            "ID": 6851600,
+            "Text": "Gần Chết Làm Rớt Bình Flask"
+          },
+          {
+            "ID": 6851700,
+            "Text": "Gần Chết Làm Giảm HP Tối Đa"
+          },
+          {
+            "ID": 7000000,
+            "Text": "Vigor \u002B1"
+          },
+          {
+            "ID": 7000001,
+            "Text": "Vigor \u002B2"
+          },
+          {
+            "ID": 7000002,
+            "Text": "Vigor \u002B3"
+          },
+          {
+            "ID": 7000090,
+            "Text": "Tăng HP tối đa"
+          },
+          {
+            "ID": 7000091,
+            "Text": null
+          },
+          {
+            "ID": 7000092,
+            "Text": null
+          },
+          {
+            "ID": 7000093,
+            "Text": null
+          },
+          {
+            "ID": 7000094,
+            "Text": null
+          },
+          {
+            "ID": 7000095,
+            "Text": null
+          },
+          {
+            "ID": 7000096,
+            "Text": null
+          },
+          {
+            "ID": 7000097,
+            "Text": null
+          },
+          {
+            "ID": 7000098,
+            "Text": null
+          },
+          {
+            "ID": 7000099,
+            "Text": null
+          },
+          {
+            "ID": 7000100,
+            "Text": "Mind \u002B1"
+          },
+          {
+            "ID": 7000101,
+            "Text": "Mind \u002B2"
+          },
+          {
+            "ID": 7000102,
+            "Text": "Mind \u002B3"
+          },
+          {
+            "ID": 7000190,
+            "Text": "Tăng FP tối đa"
+          },
+          {
+            "ID": 7000191,
+            "Text": null
+          },
+          {
+            "ID": 7000192,
+            "Text": null
+          },
+          {
+            "ID": 7000193,
+            "Text": null
+          },
+          {
+            "ID": 7000194,
+            "Text": null
+          },
+          {
+            "ID": 7000195,
+            "Text": null
+          },
+          {
+            "ID": 7000196,
+            "Text": null
+          },
+          {
+            "ID": 7000197,
+            "Text": null
+          },
+          {
+            "ID": 7000198,
+            "Text": null
+          },
+          {
+            "ID": 7000199,
+            "Text": null
+          },
+          {
+            "ID": 7000200,
+            "Text": "Endurance \u002B1"
+          },
+          {
+            "ID": 7000201,
+            "Text": "Endurance \u002B2"
+          },
+          {
+            "ID": 7000202,
+            "Text": "Endurance \u002B3"
+          },
+          {
+            "ID": 7000290,
+            "Text": "Tăng Stamina tối đa"
+          },
+          {
+            "ID": 7000291,
+            "Text": null
+          },
+          {
+            "ID": 7000292,
+            "Text": null
+          },
+          {
+            "ID": 7000293,
+            "Text": null
+          },
+          {
+            "ID": 7000294,
+            "Text": null
+          },
+          {
+            "ID": 7000295,
+            "Text": null
+          },
+          {
+            "ID": 7000296,
+            "Text": null
+          },
+          {
+            "ID": 7000297,
+            "Text": null
+          },
+          {
+            "ID": 7000298,
+            "Text": null
+          },
+          {
+            "ID": 7000299,
+            "Text": null
+          },
+          {
+            "ID": 7000300,
+            "Text": "Strength \u002B1"
+          },
+          {
+            "ID": 7000301,
+            "Text": "Strength \u002B2"
+          },
+          {
+            "ID": 7000302,
+            "Text": "Strength \u002B3"
+          },
+          {
+            "ID": 7000400,
+            "Text": "Dexterity \u002B1"
+          },
+          {
+            "ID": 7000401,
+            "Text": "Dexterity \u002B2"
+          },
+          {
+            "ID": 7000402,
+            "Text": "Dexterity \u002B3"
+          },
+          {
+            "ID": 7000500,
+            "Text": "Intelligence \u002B1"
+          },
+          {
+            "ID": 7000501,
+            "Text": "Intelligence \u002B2"
+          },
+          {
+            "ID": 7000502,
+            "Text": "Intelligence \u002B3"
+          },
+          {
+            "ID": 7000600,
+            "Text": "Faith \u002B1"
+          },
+          {
+            "ID": 7000601,
+            "Text": "Faith \u002B2"
+          },
+          {
+            "ID": 7000602,
+            "Text": "Faith \u002B3"
+          },
+          {
+            "ID": 7000700,
+            "Text": "Arcane \u002B1"
+          },
+          {
+            "ID": 7000701,
+            "Text": "Arcane \u002B2"
+          },
+          {
+            "ID": 7000702,
+            "Text": "Arcane \u002B3"
+          },
+          {
+            "ID": 7000800,
+            "Text": "Giảm Thời Gian Hồi Chiêu Kỹ Năng Nhân Vật \u002B1"
+          },
+          {
+            "ID": 7000801,
+            "Text": "Giảm Thời Gian Hồi Chiêu Kỹ Năng Nhân Vật \u002B2"
+          },
+          {
+            "ID": 7000802,
+            "Text": "Giảm Thời Gian Hồi Chiêu Kỹ Năng Nhân Vật \u002B3"
+          },
+          {
+            "ID": 7000900,
+            "Text": "Tự Động Tích Lũy Tuyệt Kỹ \u002B1"
+          },
+          {
+            "ID": 7000901,
+            "Text": "Tự Động Tích Lũy Tuyệt Kỹ \u002B2"
+          },
+          {
+            "ID": 7000902,
+            "Text": "Tự Động Tích Lũy Tuyệt Kỹ \u002B3"
+          },
+          {
+            "ID": 7001000,
+            "Text": "Poise \u002B1"
+          },
+          {
+            "ID": 7001001,
+            "Text": "Poise \u002B2"
+          },
+          {
+            "ID": 7001002,
+            "Text": "Poise \u002B3"
+          },
+          {
+            "ID": 7001400,
+            "Text": "Tăng Tấn Công Physical\n"
+          },
+          {
+            "ID": 7001401,
+            "Text": "Tăng Tấn Công Physical \u002B1"
+          },
+          {
+            "ID": 7001402,
+            "Text": "Tăng Tấn Công Physical \u002B2"
+          },
+          {
+            "ID": 7001403,
+            "Text": "Tăng Tấn Công Physical \u002B3\n"
+          },
+          {
+            "ID": 7001500,
+            "Text": "Tăng Tấn Công Magic"
+          },
+          {
+            "ID": 7001501,
+            "Text": "Tăng Tấn Công Magic \u002B1"
+          },
+          {
+            "ID": 7001502,
+            "Text": "Tăng Tấn Công Magic \u002B2"
+          },
+          {
+            "ID": 7001600,
+            "Text": "Tăng Tấn Công Fire"
+          },
+          {
+            "ID": 7001601,
+            "Text": "Tăng Tấn Công Fire \u002B1"
+          },
+          {
+            "ID": 7001602,
+            "Text": "Tăng Tấn Công Fire \u002B2"
+          },
+          {
+            "ID": 7001700,
+            "Text": "Tăng Tấn Công Lightning"
+          },
+          {
+            "ID": 7001701,
+            "Text": "Tăng Tấn Công Lightning \u002B1"
+          },
+          {
+            "ID": 7001702,
+            "Text": "Tăng Tấn Công Lightning \u002B2"
+          },
+          {
+            "ID": 7001800,
+            "Text": "Tăng Tấn Công Holy"
+          },
+          {
+            "ID": 7001801,
+            "Text": "Tăng Tấn Công Holy \u002B1"
+          },
+          {
+            "ID": 7001802,
+            "Text": "Tăng Tấn Công Holy \u002B2"
+          },
+          {
+            "ID": 7001900,
+            "Text": "Đòn Tấn Công Gây Poison"
+          },
+          {
+            "ID": 7001901,
+            "Text": "Đòn Tấn Công Gây Poison \u002B1"
+          },
+          {
+            "ID": 7001902,
+            "Text": "Đòn Tấn Công Gây Poison \u002B2"
+          },
+          {
+            "ID": 7002000,
+            "Text": "Đòn Tấn Công Gây Blood Loss"
+          },
+          {
+            "ID": 7002001,
+            "Text": "Đòn Tấn Công Gây Blood Loss \u002B1"
+          },
+          {
+            "ID": 7002002,
+            "Text": "Đòn Tấn Công Gây Blood Loss \u002B2"
+          },
+          {
+            "ID": 7002100,
+            "Text": "Đòn Tấn Công Gây Sleep"
+          },
+          {
+            "ID": 7002101,
+            "Text": "Đòn Tấn Công Gây Sleep \u002B1"
+          },
+          {
+            "ID": 7002102,
+            "Text": "Đòn Tấn Công Gây Sleep \u002B2"
+          },
+          {
+            "ID": 7002103,
+            "Text": "Đòn Tấn Công Gây Sleep \u002B3"
+          },
+          {
+            "ID": 7002200,
+            "Text": "Đòn Tấn Công Gây Death Blight"
+          },
+          {
+            "ID": 7002300,
+            "Text": "Đòn Tấn Công Gây Scarlet Rot"
+          },
+          {
+            "ID": 7002301,
+            "Text": "Đòn Tấn Công Gây Scarlet Rot \u002B1"
+          },
+          {
+            "ID": 7002302,
+            "Text": "Đòn Tấn Công Gây Scarlet Rot \u002B2"
+          },
+          {
+            "ID": 7002400,
+            "Text": "Đòn Tấn Công Gây Frost"
+          },
+          {
+            "ID": 7002401,
+            "Text": "Đòn Tấn Công Gây Frost \u002B1"
+          },
+          {
+            "ID": 7002402,
+            "Text": "Đòn Tấn Công Gây Frost \u002B2"
+          },
+          {
+            "ID": 7002403,
+            "Text": "Đòn Tấn Công Gây Frost \u002B3"
+          },
+          {
+            "ID": 7002500,
+            "Text": "Đòn Tấn Công Gây Madness"
+          },
+          {
+            "ID": 7002600,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Magic"
+          },
+          {
+            "ID": 7002700,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Fire"
+          },
+          {
+            "ID": 7002800,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Lightning"
+          },
+          {
+            "ID": 7002900,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Holy"
+          },
+          {
+            "ID": 7003000,
+            "Text": "Tăng Kháng Poison"
+          },
+          {
+            "ID": 7003100,
+            "Text": "Tăng Kháng Blood Loss"
+          },
+          {
+            "ID": 7003200,
+            "Text": "Tăng Kháng Sleep"
+          },
+          {
+            "ID": 7003300,
+            "Text": "Tăng Kháng Death Blight"
+          },
+          {
+            "ID": 7003400,
+            "Text": "Tăng Kháng Rot"
+          },
+          {
+            "ID": 7003500,
+            "Text": "Tăng Kháng Frost"
+          },
+          {
+            "ID": 7003600,
+            "Text": "Tăng Kháng Madness"
+          },
+          {
+            "ID": 7005600,
+            "Text": "Hồi Phục HP Một Phần Khi Tấn Công Sau Khi Chịu Sát Thương"
+          },
+          {
+            "ID": 7010000,
+            "Text": "[Guardian] Tăng tầm đánh Kỹ Năng Nhân Vật"
+          },
+          {
+            "ID": 7010200,
+            "Text": "Flask Cũng Hồi HP Cho Đồng Minh"
+          },
+          {
+            "ID": 7010500,
+            "Text": "[Wylder] Kích hoạt Tuyệt Kỹ lan rộng lửa trong khu vực"
+          },
+          {
+            "ID": 7010700,
+            "Text": "[Duchess] Lặp lại hiệu ứng lên kẻ thù xung quanh khi giáng đòn kết liễu của chuỗi tấn công bằng dagger"
+          },
+          {
+            "ID": 7010800,
+            "Text": "[Raider] Tăng sát thương Kỹ Năng Nhân Vật, Khả năng giảm thiệt hại\nbị suy giảm khi sử dụng"
+          },
+          {
+            "ID": 7010900,
+            "Text": "[Revenant] Dùng HP của bản thân để hồi đầy máu đồng minh\nkhi kích hoạt Tuyệt Kỹ"
+          },
+          {
+            "ID": 7011000,
+            "Text": "[Guardian] Tăng thời gian tác dụng của Kỹ Năng Nhân Vật"
+          },
+          {
+            "ID": 7011100,
+            "Text": "[Guardian] Tăng Khả năng Giảm Thiệt Hại cho đồng minh khi\ndùng Tuyệt Kỹ"
+          },
+          {
+            "ID": 7011200,
+            "Text": "[Revenant] Kích nổ ghostflame khi\nkích hoạt Tuyệt Kỹ"
+          },
+          {
+            "ID": 7011400,
+            "Text": "[Guardian] Hồi HP cho đồng minh khi dùng\nKỹ Năng Nhân Vật"
+          },
+          {
+            "ID": 7011500,
+            "Text": "[Wylder] Kỹ Năng Nhân Vật gây Blood Loss"
+          },
+          {
+            "ID": 7011600,
+            "Text": "[Guardian] Tạo lốc xoáy khi tụ lực đòn tấn công\nbằng halberd"
+          },
+          {
+            "ID": 7011700,
+            "Text": "[Executor] Gầm thét hồi phục HP khi Tuyệt Kỹ kích hoạt"
+          },
+          {
+            "ID": 7011900,
+            "Text": "[Guardian] Kỹ Năng Nhân Vật gây sát thương Holy"
+          },
+          {
+            "ID": 7012000,
+            "Text": "[Guardian] Từ từ hồi phục HP cho đồng minh xung quanh\nkhi Tuyệt Kỹ kích hoạt"
+          },
+          {
+            "ID": 7012200,
+            "Text": "Từ Từ Hồi Phục HP for self and nearby allies when HP\nis low"
+          },
+          {
+            "ID": 7012300,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại khi HP thấp"
+          },
+          {
+            "ID": 7012400,
+            "Text": "Đòn Tấn Công Mạnh Tạo Sóng Nhiệt Lớn"
+          },
+          {
+            "ID": 7012500,
+            "Text": "Nhảy Lên Tạo Đạn Magic"
+          },
+          {
+            "ID": 7012600,
+            "Text": "Tăng Sức Tấn Công Từ Đồng Minh Xung Quanh"
+          },
+          {
+            "ID": 7012700,
+            "Text": "Phản Công Đỡ Đòn Thiển Triển Light Pillar"
+          },
+          {
+            "ID": 7020000,
+            "Text": "[Wylder] Đòn tấn công thường được tăng cường thêm đòn\nlửa kế tiếp khi dùng Kỹ Năng Nhân Vật (chỉ greatsword)"
+          },
+          {
+            "ID": 7030000,
+            "Text": "Tăng Poise Khi Ở Gần Totem Stela"
+          },
+          {
+            "ID": 7030200,
+            "Text": "Hồi HP khi dùng medicinal boluses, v.v."
+          },
+          {
+            "ID": 7030500,
+            "Text": "[Wylder] Suy giảm khả năng giảm thiệt hại, tăng sức tấn\ncông và \u0026 stamina sau khi kích hoạt Tuyệt Kỹ"
+          },
+          {
+            "ID": 7030600,
+            "Text": "Đỡ đòn thành công làm đầy thêm thanh Tuyệt Kỹ"
+          },
+          {
+            "ID": 7030700,
+            "Text": "Thu hút sự chú ý của kẻ thù khi đỡ đòn"
+          },
+          {
+            "ID": 7030800,
+            "Text": "Đòn chí mạng làm đầy thêm thanh Tuyệt Kỹ"
+          },
+          {
+            "ID": 7030900,
+            "Text": "Tăng Tấn Công Physical sau khi dùng grease"
+          },
+          {
+            "ID": 7031200,
+            "Text": "[Revenant] Củng cố sức mạnh cho gia đình và đồng minh khi kích hoạt Tuyệt Kỹ"
+          },
+          {
+            "ID": 7031300,
+            "Text": "[Raider] Giảm sát thương nhận vào khi dùng Kỹ Năng Nhân Vật\ntăng Sức Tấn Công và Stamina"
+          },
+          {
+            "ID": 7031400,
+            "Text": "[Wylder] Giảm thời gian hồi chiêu của Kỹ Năng Nhân Vật"
+          },
+          {
+            "ID": 7031600,
+            "Text": "Đỡ đòn thành công liên tục\ntăng Khả năng đỡ đòn và hất văng đòn tấn công lớn"
+          },
+          {
+            "ID": 7031700,
+            "Text": "Tạo Sóng Xung Kích Khi Đỡ Đòn Thành Công"
+          },
+          {
+            "ID": 7031800,
+            "Text": "[Duchess] Trở nên khó bị phát hiện và tắt tiếng\nbước chân sau khi đâm lén đòn chí mạng"
+          },
+          {
+            "ID": 7031900,
+            "Text": "Đòn Chí Mạng Nhận Runes"
+          },
+          {
+            "ID": 7032200,
+            "Text": "Chịu đòn tấn công làm Tăng Sức Tấn Công"
+          },
+          {
+            "ID": 7032300,
+            "Text": "[Wylder] Tăng sức tấn công\nkhi kích hoạt Kỹ Năng Nhân Vật"
+          },
+          {
+            "ID": 7032400,
+            "Text": "[Wylder] Thanh Tuyệt Kỹ tăng mạnh khi\nkích hoạt kỹ năng"
+          },
+          {
+            "ID": 7032700,
+            "Text": "[Duchess] Hạ gục kẻ thù khi Tuyệt Kỹ kích hoạt\ntăng Sức Tấn Công"
+          },
+          {
+            "ID": 7032800,
+            "Text": "[Recluse] Thu thập affinity residue kích hoạt\nTerra Magica"
+          },
+          {
+            "ID": 7032900,
+            "Text": "[Recluse] Gây blood loss và tăng sức tấn\ncông khi kích hoạt Tuyệt Kỹ"
+          },
+          {
+            "ID": 7033000,
+            "Text": "[Wylder] Tăng sức tấn công khi kích hoạt\nkỹ năng"
+          },
+          {
+            "ID": 7033100,
+            "Text": null
+          },
+          {
+            "ID": 7033200,
+            "Text": "[Wylder] \u002B1 lần sử dụng Kỹ Năng Nhân Vật"
+          },
+          {
+            "ID": 7033300,
+            "Text": "[Guardian] Trở thành mục tiêu thu hút sự chú ý của kẻ thù\nkhi kỹ năng được kích hoạt"
+          },
+          {
+            "ID": 7033400,
+            "Text": "[Guardian] Đỡ đòn thành công phát ra sóng xung kích khi\nkỹ năng được kích hoạt"
+          },
+          {
+            "ID": 7033600,
+            "Text": "[Duchess] Kéo dài thời gian tác dụng của Tuyệt Kỹ"
+          },
+          {
+            "ID": 7033700,
+            "Text": "Vũ khí Colossal được bọc đá\nkhi tấn công Tụ Lực"
+          },
+          {
+            "ID": 7033800,
+            "Text": "[Raider] Tăng vĩnh viễn sức tấn công khi\nthực hiện đòn kết liễu bằng Kỹ Năng Nhân Vật"
+          },
+          {
+            "ID": 7033900,
+            "Text": "[Recluse] Kéo dài thời gian của blood sigils"
+          },
+          {
+            "ID": 7034000,
+            "Text": "[Recluse] Thu thập 4 Affinity Residues Tăng\nTấn Công Affinity"
+          },
+          {
+            "ID": 7034100,
+            "Text": "[Recluse] Kích Hoạt Tuyệt Kỹ Tăng HP tối đa"
+          },
+          {
+            "ID": 7034200,
+            "Text": "[Executor] Tăng sức tấn công khi Tuyệt Kỹ\nđược kích hoạt"
+          },
+          {
+            "ID": 7034300,
+            "Text": "[Executor] Tăng cường hiệu quả kỹ năng nhưng giảm\nkháng hiệu ứng"
+          },
+          {
+            "ID": 7034400,
+            "Text": "[Executor] Kỹ Năng Nhân Vật Tăng Sức Tấn Công Nhưng Giảm Khả Năng Giảm Thiệt Hại Khi Tấn Công"
+          },
+          {
+            "ID": 7034500,
+            "Text": "[Executor] Khi Kỹ Năng Nhân Vật kích hoạt,\nmở khóa sử dụng cursed sword hồi phục HP"
+          },
+          {
+            "ID": 7034600,
+            "Text": "[Ironeye] Tụ Lực Tuyệt Kỹ Thêm Hiệu Ứng Poison"
+          },
+          {
+            "ID": 7034700,
+            "Text": "[Ironeye] Tăng cường đâm phản công sau khi thi triển Tuyệt Kỹ"
+          },
+          {
+            "ID": 7034800,
+            "Text": "Đòn Chí Mạng Fire Tăng Tối Đa Stamina"
+          },
+          {
+            "ID": 7034900,
+            "Text": "Đòn Chí Mạng Hồi Phục HP"
+          },
+          {
+            "ID": 7035000,
+            "Text": "Đòn Chí Mạng Thêm Hiệu Ứng Lightning"
+          },
+          {
+            "ID": 7035100,
+            "Text": "Đòn Chí Mạng Tăng Tốc Độ Hồi Stamina"
+          },
+          {
+            "ID": 7035200,
+            "Text": "Đỡ Đòn Liên Tiếp Làm Harden Skin"
+          },
+          {
+            "ID": 7035300,
+            "Text": "Đòn Chí Mạng Tạo Sleep Mist"
+          },
+          {
+            "ID": 7035400,
+            "Text": "Gesture \u0022Crossed Legs\u0022 Tích Lũy Madness"
+          },
+          {
+            "ID": 7035500,
+            "Text": "Madness Liên Tục Hồi Phục FP"
+          },
+          {
+            "ID": 7035600,
+            "Text": "Tiếp Đất Sau Khi Chạy Nước Rút Gây Chấn Động Đất"
+          },
+          {
+            "ID": 7035700,
+            "Text": "Đổi Vũ Khí Thêm Đòn Tấn Công Affinity"
+          },
+          {
+            "ID": 7035800,
+            "Text": "Tăng Sức Tấn Công Của Đòn Tấn Công Affinity Được Thêm Vào"
+          },
+          {
+            "ID": 7035900,
+            "Text": "Đổi Vũ Khí Tăng Sức Tấn Công"
+          },
+          {
+            "ID": 7040000,
+            "Text": "Tăng Đòn Tấn Công Thường Đầu Tiên"
+          },
+          {
+            "ID": 7040100,
+            "Text": "Tăng Cường Phản Công Đỡ Đòn"
+          },
+          {
+            "ID": 7040200,
+            "Text": "Tăng Cường Đòn Chí Mạng"
+          },
+          {
+            "ID": 7040290,
+            "Text": "Tăng Cường Đòn Chí Mạng \u002B1"
+          },
+          {
+            "ID": 7040291,
+            "Text": null
+          },
+          {
+            "ID": 7040292,
+            "Text": null
+          },
+          {
+            "ID": 7040293,
+            "Text": null
+          },
+          {
+            "ID": 7040294,
+            "Text": null
+          },
+          {
+            "ID": 7040295,
+            "Text": null
+          },
+          {
+            "ID": 7040296,
+            "Text": null
+          },
+          {
+            "ID": 7040297,
+            "Text": null
+          },
+          {
+            "ID": 7040298,
+            "Text": null
+          },
+          {
+            "ID": 7040299,
+            "Text": null
+          },
+          {
+            "ID": 7040300,
+            "Text": "Tăng Sức Tấn Công Throwing Pot"
+          },
+          {
+            "ID": 7040400,
+            "Text": "Tăng Sức Tấn Công Throwing Knife"
+          },
+          {
+            "ID": 7040500,
+            "Text": "Tăng Sát Thương Glintstone và Gravity Stone"
+          },
+          {
+            "ID": 7043200,
+            "Text": "Tăng Cường Stonedigger Sorcery"
+          },
+          {
+            "ID": 7043300,
+            "Text": "Tăng Cường Carian Sword Sorcery"
+          },
+          {
+            "ID": 7043400,
+            "Text": "Tăng Cường Glintblade Sorcery"
+          },
+          {
+            "ID": 7043500,
+            "Text": "Tăng Cường Invisibility Sorcery"
+          },
+          {
+            "ID": 7043600,
+            "Text": "Tăng Cường Crystalian sorcery"
+          },
+          {
+            "ID": 7043700,
+            "Text": "Tăng Cường Gravity Sorcery"
+          },
+          {
+            "ID": 7043800,
+            "Text": "Tăng Cường Thorn Sorcery"
+          },
+          {
+            "ID": 7043900,
+            "Text": "Tăng Cường Night Sorcery"
+          },
+          {
+            "ID": 7044000,
+            "Text": "Tăng Cường Fundamentalist Incantations"
+          },
+          {
+            "ID": 7044100,
+            "Text": "Tăng Cường Dragon Cult Incantations"
+          },
+          {
+            "ID": 7044200,
+            "Text": "Tăng Cường Giants' Flame Incantations"
+          },
+          {
+            "ID": 7044300,
+            "Text": "Tăng Cường Godslayer Incantations"
+          },
+          {
+            "ID": 7044400,
+            "Text": "Tăng Cường Bestial Incantations"
+          },
+          {
+            "ID": 7044500,
+            "Text": "Tăng Cường Frenzied Flame Incantations"
+          },
+          {
+            "ID": 7044600,
+            "Text": "Tăng Cường Dragon Communion Incantations"
+          },
+          {
+            "ID": 7050000,
+            "Text": "Tăng tốc độ hồi stamina cho đồng minh gần kề, nhưng không cho bản thân"
+          },
+          {
+            "ID": 7050100,
+            "Text": "Vật phẩm buff tác dụng cho mọi đồng minh gần kề"
+          },
+          {
+            "ID": 7060000,
+            "Text": "Tăng Sức Tấn Công cho mỗi evergaol prisoner bị hạ gục"
+          },
+          {
+            "ID": 7060100,
+            "Text": "Tăng FP tối đa cho mỗi Sorcerer's Rise được mở khóa"
+          },
+          {
+            "ID": 7060200,
+            "Text": "Tăng Sức Tấn Công cho mỗi Night Invader bị hạ gục"
+          },
+          {
+            "ID": 7070000,
+            "Text": "Đánh dấu kho báu trên bản đồ"
+          },
+          {
+            "ID": 7080000,
+            "Text": "Tăng Sức Tấn Công Khi Trang Bị 3\u002B Daggers"
+          },
+          {
+            "ID": 7080100,
+            "Text": "Tăng Sức Tấn Công Khi Trang Bị 3\u002B Straight Swords"
+          },
+          {
+            "ID": 7080200,
+            "Text": "Tăng Sức Tấn Công Khi Trang Bị 3\u002B Greatswords"
+          },
+          {
+            "ID": 7080300,
+            "Text": "Tăng Sức Tấn Công Khi Trang Bị 3\u002B Colossal Swords"
+          },
+          {
+            "ID": 7080400,
+            "Text": "Tăng Sức Tấn Công Khi Trang Bị 3\u002B Curved Swords"
+          },
+          {
+            "ID": 7080500,
+            "Text": "Tăng Sức Tấn Công Khi Trang Bị 3\u002B Curved Greatswords"
+          },
+          {
+            "ID": 7080600,
+            "Text": "Tăng Sức Tấn Công Khi Trang Bị 3\u002B Katana"
+          },
+          {
+            "ID": 7080700,
+            "Text": "Tăng Sức Tấn Công Khi Trang Bị 3\u002B Twinblades"
+          },
+          {
+            "ID": 7080800,
+            "Text": "Tăng Sức Tấn Công Khi Trang Bị 3\u002B Thrusting Swords"
+          },
+          {
+            "ID": 7080900,
+            "Text": "Tăng Sức Tấn Công Khi Trang Bị 3\u002B Heavy Thrusting Swords"
+          },
+          {
+            "ID": 7081000,
+            "Text": "Tăng Sức Tấn Công Khi Trang Bị 3\u002B Axes"
+          },
+          {
+            "ID": 7081100,
+            "Text": "Tăng Sức Tấn Công Khi Trang Bị 3\u002B Greataxes"
+          },
+          {
+            "ID": 7081200,
+            "Text": "Tăng Sức Tấn Công Khi Trang Bị 3\u002B Hammers"
+          },
+          {
+            "ID": 7081300,
+            "Text": "Tăng Sức Tấn Công Khi Trang Bị 3\u002B Great Hammers"
+          },
+          {
+            "ID": 7081400,
+            "Text": "Tăng Sức Tấn Công Khi Trang Bị 3\u002B Flails"
+          },
+          {
+            "ID": 7081500,
+            "Text": "Tăng Sức Tấn Công Khi Trang Bị 3\u002B Spears"
+          },
+          {
+            "ID": 7081700,
+            "Text": "Tăng Sức Tấn Công Khi Trang Bị 3\u002B Great Spears"
+          },
+          {
+            "ID": 7081800,
+            "Text": "Tăng Sức Tấn Công Khi Trang Bị 3\u002B Halberds"
+          },
+          {
+            "ID": 7081900,
+            "Text": "Tăng Sức Tấn Công Khi Trang Bị 3\u002B Reapers"
+          },
+          {
+            "ID": 7082000,
+            "Text": "Tăng Sức Tấn Công Khi Trang Bị 3\u002B Fists"
+          },
+          {
+            "ID": 7082100,
+            "Text": "Tăng Sức Tấn Công Khi Trang Bị 3\u002B Claws"
+          },
+          {
+            "ID": 7082200,
+            "Text": "Tăng Sức Tấn Công Khi Trang Bị 3\u002B Whips"
+          },
+          {
+            "ID": 7082300,
+            "Text": "Tăng Sức Tấn Công Khi Trang Bị 3\u002B Colossal Weapons"
+          },
+          {
+            "ID": 7082400,
+            "Text": "Tăng Sức Tấn Công Khi Trang Bị 3\u002B Bows"
+          },
+          {
+            "ID": 7082500,
+            "Text": "Tăng FP tối đa khi trang bị 3\u002B Staves"
+          },
+          {
+            "ID": 7082600,
+            "Text": "Tăng FP tối đa khi trang bị 3\u002B Sacred Seals"
+          },
+          {
+            "ID": 7082700,
+            "Text": "Tăng HP tối đa khi trang bị 3\u002B Small Shields"
+          },
+          {
+            "ID": 7082800,
+            "Text": "Tăng HP tối đa khi trang bị 3\u002B Medium Shields"
+          },
+          {
+            "ID": 7082900,
+            "Text": "Tăng HP tối đa khi trang bị 3\u002B Greatshields"
+          },
+          {
+            "ID": 7090000,
+            "Text": "Hạ gục kẻ thù làm đầy thêm thanh Tuyệt Kỹ"
+          },
+          {
+            "ID": 7090100,
+            "Text": "Hạ gục kẻ thù hồi phục HP cho đồng minh nhưng không cho\nbản thân"
+          },
+          {
+            "ID": 7090300,
+            "Text": "Hạ gục kẻ thù gần Totem Stela hồi phục HP"
+          },
+          {
+            "ID": 7100000,
+            "Text": "Đòn chí mạng gây sát thương lớn lên kẻ thù bị poison"
+          },
+          {
+            "ID": 7100100,
+            "Text": "Hồi Phục Stamina Khi Đánh Trúng"
+          },
+          {
+            "ID": 7100190,
+            "Text": "Hồi Phục Stamina Khi Đánh Trúng \u002B1"
+          },
+          {
+            "ID": 7110000,
+            "Text": "Tăng lượng rune nhận được cho bản thân và đồng minh"
+          },
+          {
+            "ID": 7120000,
+            "Text": "Vũ khí ban đầu gây sát thương magic"
+          },
+          {
+            "ID": 7120100,
+            "Text": "Vũ khí ban đầu gây sát thương fire"
+          },
+          {
+            "ID": 7120101,
+            "Text": "Vũ khí gây sát thương fire \u002B1 khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7120200,
+            "Text": "Vũ khí ban đầu gây sát thương lightning"
+          },
+          {
+            "ID": 7120300,
+            "Text": "Vũ khí ban đầu gây sát thương holy"
+          },
+          {
+            "ID": 7120400,
+            "Text": "Vũ khí ban đầu gây frost"
+          },
+          {
+            "ID": 7120500,
+            "Text": "Vũ khí ban đầu gây poison"
+          },
+          {
+            "ID": 7120600,
+            "Text": "Vũ khí ban đầu gây blood loss"
+          },
+          {
+            "ID": 7120700,
+            "Text": "Vũ khí ban đầu gây scarlet rot"
+          },
+          {
+            "ID": 7120900,
+            "Text": "Sở hữu Stonesword Key khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7121000,
+            "Text": "Sở hữu Small Pouch khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7121100,
+            "Text": "Sở hữu Fire Pots khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7121200,
+            "Text": "Sở hữu Magic Pots khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7121300,
+            "Text": "Sở hữu Lightning Pots khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7121400,
+            "Text": "Sở hữu Holy Water Pots khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7121500,
+            "Text": "Sở hữu Poisonbone Darts khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7121600,
+            "Text": "Sở hữu Crystal Darts khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7121700,
+            "Text": "Sở hữu Throwing Daggers khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7121800,
+            "Text": "Sở hữu Glintstone Scraps khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7121900,
+            "Text": "Sở hữu Gravity Stone Chunks khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7122000,
+            "Text": "Sở hữu Bewitching Branches khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7122100,
+            "Text": "Sở hữu Wraith Calling Bell khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7122200,
+            "Text": "Sở hữu Fire Grease khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7122300,
+            "Text": "Sở hữu Magic Grease khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7122400,
+            "Text": "Sở hữu Lightning Grease khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7122500,
+            "Text": "Sở hữu Holy Grease khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7122600,
+            "Text": "Sở hữu Shield Grease khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7122700,
+            "Text": "Changes compatible armament's skill to Glintblade\nPhalanx at start of expedition"
+          },
+          {
+            "ID": 7122800,
+            "Text": "Đổi Kỹ Năng vũ khí tương thích thành Gravitas khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7122900,
+            "Text": "Changes compatible armament's skill to Flaming\nStrike at start of expedition"
+          },
+          {
+            "ID": 7123000,
+            "Text": "Đổi Kỹ Năng vũ khí tương thích thành Eruption khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7123100,
+            "Text": "Đổi Kỹ Năng vũ khí tương thích thành Thunderbolt khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7123200,
+            "Text": "Changes compatible armament's skill to Lightning\nSlash at start of expedition"
+          },
+          {
+            "ID": 7123300,
+            "Text": "Đổi Kỹ Năng vũ khí tương thích thành Sacred Blade khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7123400,
+            "Text": "Changes compatible armament's skill to Prayerful\nStrike at start of expedition"
+          },
+          {
+            "ID": 7123500,
+            "Text": "Changes compatible armament's skill to Poisonous\nMist at start of expedition"
+          },
+          {
+            "ID": 7123600,
+            "Text": "Changes compatible armament's skill to Poison Moth\nFlight at start of expedition"
+          },
+          {
+            "ID": 7123700,
+            "Text": "Đổi Kỹ Năng vũ khí tương thích thành Blood Blade khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7123800,
+            "Text": "Đổi Kỹ Năng vũ khí tương thích thành Seppuku khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7123900,
+            "Text": "Đổi Kỹ Năng vũ khí tương thích thành Chilling Mist khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7124000,
+            "Text": "Changes compatible armament's skill to Hoarfrost\nStomp at start of expedition"
+          },
+          {
+            "ID": 7124100,
+            "Text": "Changes compatible armament's skill to White\nShadow's Lure at start of expedition"
+          },
+          {
+            "ID": 7124300,
+            "Text": "Đổi Kỹ Năng vũ khí tương thích thành Endure khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7124400,
+            "Text": "Đổi Kỹ Năng vũ khí tương thích thành Quickstep khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7124500,
+            "Text": "Đổi Kỹ Năng vũ khí tương thích thành Storm Stomp khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7124600,
+            "Text": "Đổi Kỹ Năng vũ khí tương thích thành Determination khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7124700,
+            "Text": "Changes compatible armament's skill to Rain of\nArrows at start of expedition"
+          },
+          {
+            "ID": 7126000,
+            "Text": "Sở hữu Starlight Shards khi bắt đầu thám hiểm"
+          },
+          {
+            "ID": 7150000,
+            "Text": "Phản công đỡ đòn được tăng sức mạnh dựa trên HP hiện tại"
+          },
+          {
+            "ID": 7160000,
+            "Text": "Hồi Phục HP Khi Đâm Phản Công"
+          },
+          {
+            "ID": 7200000,
+            "Text": "Hồi Phục HP Khi Đánh Trúng Đầu"
+          },
+          {
+            "ID": 7200100,
+            "Text": "Tăng Khả năng Phá Thế Khi Đánh Trúng Đầu"
+          },
+          {
+            "ID": 7220000,
+            "Text": "[Revenant] Tăng cường sức mạnh khi chiến đấu cùng gia đình"
+          },
+          {
+            "ID": 7230000,
+            "Text": "Giảm giá mua đồ trong cửa hàng khi thám hiểm"
+          },
+          {
+            "ID": 7230001,
+            "Text": "Giảm giá lớn khi mua đồ trong cửa hàng khi thám hiểm"
+          },
+          {
+            "ID": 7240000,
+            "Text": "Tăng Poise \u0026 Khả năng Giảm Thiệt Hại Khi Bị Đẩy Lùi\nbởi Sát Thương"
+          },
+          {
+            "ID": 7260000,
+            "Text": "Tăng Sức Tấn Công khi đối mặt với kẻ thù bị poison"
+          },
+          {
+            "ID": 7260200,
+            "Text": "Tăng Sức Tấn Công khi đối mặt với kẻ thù bị sleep"
+          },
+          {
+            "ID": 7260300,
+            "Text": "Tăng Sức Tấn Công khi đối mặt với kẻ thù bị scarlet rot"
+          },
+          {
+            "ID": 7260400,
+            "Text": "Tăng Sức Tấn Công khi đối mặt với kẻ thù bị frostbite"
+          },
+          {
+            "ID": 7260600,
+            "Text": "Đòn Tấn Công Tạo Vụ Nổ Magic Lên Kẻ Địch Bị Sleep"
+          },
+          {
+            "ID": 7260700,
+            "Text": "Có Frostbite Ở Gần Sẽ Ẩn Mình"
+          },
+          {
+            "ID": 7260701,
+            "Text": null
+          },
+          {
+            "ID": 7260702,
+            "Text": null
+          },
+          {
+            "ID": 7260703,
+            "Text": null
+          },
+          {
+            "ID": 7260704,
+            "Text": null
+          },
+          {
+            "ID": 7260705,
+            "Text": null
+          },
+          {
+            "ID": 7260706,
+            "Text": null
+          },
+          {
+            "ID": 7260707,
+            "Text": null
+          },
+          {
+            "ID": 7260708,
+            "Text": null
+          },
+          {
+            "ID": 7260709,
+            "Text": null
+          },
+          {
+            "ID": 7260710,
+            "Text": "Có Poison \u0026 Rot ở Gần Tăng Sức Tấn Công"
+          },
+          {
+            "ID": 7270100,
+            "Text": "[Ironeye] \u002B1 lần sử dụng Kỹ Năng Nhân Vật"
+          },
+          {
+            "ID": 7280000,
+            "Text": "[Ironeye] Kéo dài thời gian của điểm yếu"
+          },
+          {
+            "ID": 7290000,
+            "Text": "[Duchess] Tăng Sức Tấn Công Kỹ Năng Nhân Vật"
+          },
+          {
+            "ID": 7300000,
+            "Text": "[Duchess] Kỹ Năng Nhân Vật gây sleep lên\nkẻ thù"
+          },
+          {
+            "ID": 7310000,
+            "Text": "[Raider] Kéo dài thời gian tác dụng của Tuyệt Kỹ"
+          },
+          {
+            "ID": 7320000,
+            "Text": "[Revenant] Tăng tỉ lệ kích hoạt kỹ năng"
+          },
+          {
+            "ID": 7330000,
+            "Text": "Tăng Tấn Công Của Dagger"
+          },
+          {
+            "ID": 7330100,
+            "Text": "Tăng Tấn Công Của Straight Sword"
+          },
+          {
+            "ID": 7330200,
+            "Text": "Tăng Tấn Công Của Greatsword"
+          },
+          {
+            "ID": 7330300,
+            "Text": "Tăng Tấn Công Của Colossal Sword"
+          },
+          {
+            "ID": 7330400,
+            "Text": "Tăng Tấn Công Của Curved Sword"
+          },
+          {
+            "ID": 7330500,
+            "Text": "Tăng Tấn Công Của Curved Greatsword"
+          },
+          {
+            "ID": 7330600,
+            "Text": "Tăng Tấn Công Của Katana"
+          },
+          {
+            "ID": 7330700,
+            "Text": "Tăng Tấn Công Của Twinblade"
+          },
+          {
+            "ID": 7330800,
+            "Text": "Tăng Tấn Công Của Thrusting Sword"
+          },
+          {
+            "ID": 7330900,
+            "Text": "Tăng Tấn Công Của Heavy Thrusting Sword"
+          },
+          {
+            "ID": 7331000,
+            "Text": "Tăng Tấn Công Của Axe"
+          },
+          {
+            "ID": 7331100,
+            "Text": "Tăng Tấn Công Của Greataxe"
+          },
+          {
+            "ID": 7331200,
+            "Text": "Tăng Tấn Công Của Hammer"
+          },
+          {
+            "ID": 7331300,
+            "Text": "Tăng Tấn Công Của Great Hammer"
+          },
+          {
+            "ID": 7331400,
+            "Text": "Tăng Tấn Công Của Flail"
+          },
+          {
+            "ID": 7331500,
+            "Text": "Tăng Tấn Công Của Spear"
+          },
+          {
+            "ID": 7331600,
+            "Text": "Tăng Tấn Công Của Pike"
+          },
+          {
+            "ID": 7331700,
+            "Text": "Tăng Tấn Công Của Great Spear"
+          },
+          {
+            "ID": 7331800,
+            "Text": "Tăng Tấn Công Của Halberd"
+          },
+          {
+            "ID": 7331900,
+            "Text": "Tăng Tấn Công Của Reaper"
+          },
+          {
+            "ID": 7332000,
+            "Text": "Tăng Tấn Công Của Fist"
+          },
+          {
+            "ID": 7332100,
+            "Text": "Tăng Tấn Công Của Claw"
+          },
+          {
+            "ID": 7332200,
+            "Text": "Tăng Tấn Công Của Whip"
+          },
+          {
+            "ID": 7332300,
+            "Text": "Tăng Tấn Công Của Colossal Weapon"
+          },
+          {
+            "ID": 7332400,
+            "Text": "Tăng Tấn Công Của Của Bow"
+          },
+          {
+            "ID": 7332500,
+            "Text": "Tăng Tấn Công Của Greatbow"
+          },
+          {
+            "ID": 7332600,
+            "Text": "Tăng Tấn Công Của Crossbow"
+          },
+          {
+            "ID": 7332700,
+            "Text": "Tăng Tấn Công Của Ballista"
+          },
+          {
+            "ID": 7340000,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Dagger"
+          },
+          {
+            "ID": 7340100,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Straight Sword"
+          },
+          {
+            "ID": 7340200,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Greatsword"
+          },
+          {
+            "ID": 7340300,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Colossal Sword"
+          },
+          {
+            "ID": 7340400,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Curved Sword"
+          },
+          {
+            "ID": 7340500,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Curved Greatsword"
+          },
+          {
+            "ID": 7340600,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Katana"
+          },
+          {
+            "ID": 7340700,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Twinblade"
+          },
+          {
+            "ID": 7340800,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Thrusting Sword"
+          },
+          {
+            "ID": 7340900,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Heavy Thrusting Sword"
+          },
+          {
+            "ID": 7341000,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Axe"
+          },
+          {
+            "ID": 7341100,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Greataxe"
+          },
+          {
+            "ID": 7341200,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Hammer"
+          },
+          {
+            "ID": 7341300,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Great Hammer"
+          },
+          {
+            "ID": 7341400,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Flail"
+          },
+          {
+            "ID": 7341500,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Spear"
+          },
+          {
+            "ID": 7341600,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Pike"
+          },
+          {
+            "ID": 7341700,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Great Spear"
+          },
+          {
+            "ID": 7341800,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Halberd"
+          },
+          {
+            "ID": 7341900,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Reaper"
+          },
+          {
+            "ID": 7342000,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Fist"
+          },
+          {
+            "ID": 7342100,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Claw"
+          },
+          {
+            "ID": 7342200,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Whip"
+          },
+          {
+            "ID": 7342300,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Colossal Weapon"
+          },
+          {
+            "ID": 7342400,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Bow"
+          },
+          {
+            "ID": 7342500,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Greatbow"
+          },
+          {
+            "ID": 7342600,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Crossbow"
+          },
+          {
+            "ID": 7342700,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Ballista"
+          },
+          {
+            "ID": 7350000,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Dagger"
+          },
+          {
+            "ID": 7350100,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Straight Sword"
+          },
+          {
+            "ID": 7350200,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Greatsword"
+          },
+          {
+            "ID": 7350300,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Colossal Sword"
+          },
+          {
+            "ID": 7350400,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Curved Sword"
+          },
+          {
+            "ID": 7350500,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Curved Greatsword"
+          },
+          {
+            "ID": 7350600,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Katana"
+          },
+          {
+            "ID": 7350700,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Twinblade"
+          },
+          {
+            "ID": 7350800,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Thrusting Sword"
+          },
+          {
+            "ID": 7350900,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Heavy Thrusting Sword"
+          },
+          {
+            "ID": 7351000,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Axe"
+          },
+          {
+            "ID": 7351100,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Greataxe"
+          },
+          {
+            "ID": 7351200,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Hammer"
+          },
+          {
+            "ID": 7351300,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Great Hammer"
+          },
+          {
+            "ID": 7351400,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Flail"
+          },
+          {
+            "ID": 7351500,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Spear"
+          },
+          {
+            "ID": 7351600,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Pike"
+          },
+          {
+            "ID": 7351700,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Great Spear"
+          },
+          {
+            "ID": 7351800,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Halberd"
+          },
+          {
+            "ID": 7351900,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Reaper"
+          },
+          {
+            "ID": 7352000,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Fist"
+          },
+          {
+            "ID": 7352100,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Claw"
+          },
+          {
+            "ID": 7352200,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Whip"
+          },
+          {
+            "ID": 7352300,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Colossal Weapon"
+          },
+          {
+            "ID": 7352400,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Bow"
+          },
+          {
+            "ID": 7352500,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Greatbow"
+          },
+          {
+            "ID": 7352600,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Crossbow"
+          },
+          {
+            "ID": 7352700,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Ballista"
+          },
+          {
+            "ID": 8000000,
+            "Text": "Tăng HP tối đa"
+          },
+          {
+            "ID": 8010000,
+            "Text": "Tăng FP tối đa"
+          },
+          {
+            "ID": 8010100,
+            "Text": "Giảm Tiêu Hao FP"
+          },
+          {
+            "ID": 8020000,
+            "Text": "Tăng Stamina tối đa"
+          },
+          {
+            "ID": 8020100,
+            "Text": "Giảm Lượng Stamina Tiêu Hao"
+          },
+          {
+            "ID": 8020200,
+            "Text": "Tăng Cường Hồi Phục Stamina"
+          },
+          {
+            "ID": 8100000,
+            "Text": "Tăng Tấn Công Physical"
+          },
+          {
+            "ID": 8100100,
+            "Text": "Tăng Tấn Công Magic"
+          },
+          {
+            "ID": 8100200,
+            "Text": "Tăng Tấn Công Fire"
+          },
+          {
+            "ID": 8100300,
+            "Text": "Tăng Tấn Công Lightning"
+          },
+          {
+            "ID": 8100400,
+            "Text": "Tăng Tấn Công Holy"
+          },
+          {
+            "ID": 8110000,
+            "Text": "Đòn Tấn Công Gây Poison"
+          },
+          {
+            "ID": 8110100,
+            "Text": "Đòn Tấn Công Gây Blood Loss"
+          },
+          {
+            "ID": 8110200,
+            "Text": "Đòn Tấn Công Gây Sleep"
+          },
+          {
+            "ID": 8110300,
+            "Text": "Đòn Tấn Công Gây Death Blight"
+          },
+          {
+            "ID": 8110400,
+            "Text": "Đòn Tấn Công Gây Rot"
+          },
+          {
+            "ID": 8110500,
+            "Text": "Đòn Tấn Công Gây Frost"
+          },
+          {
+            "ID": 8110600,
+            "Text": "Đòn Tấn Công Gây Madness"
+          },
+          {
+            "ID": 8110700,
+            "Text": "Thêm Fire Vào Vũ Khí"
+          },
+          {
+            "ID": 8110800,
+            "Text": "Thêm Magic Vào Vũ Khí"
+          },
+          {
+            "ID": 8110900,
+            "Text": "Thêm Lightning Vào Vũ Khí"
+          },
+          {
+            "ID": 8111000,
+            "Text": "Thêm Holy Vào Vũ Khí"
+          },
+          {
+            "ID": 8120000,
+            "Text": "Tăng Khả năng Phá Thế"
+          },
+          {
+            "ID": 8130000,
+            "Text": "Tăng Cường Đòn Chí Mạng"
+          },
+          {
+            "ID": 8140000,
+            "Text": "Tăng Khả năng Phá Đỡ Đòn"
+          },
+          {
+            "ID": 8150000,
+            "Text": "Tăng Sức Tấn Công [Lifeforms Born of Falling Stars]"
+          },
+          {
+            "ID": 8150100,
+            "Text": "Tăng Sức Tấn Công [Those Who Live in Death]"
+          },
+          {
+            "ID": 8150300,
+            "Text": "Tăng Sức Tấn Công [Dragons]"
+          },
+          {
+            "ID": 8200000,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Physical"
+          },
+          {
+            "ID": 8200100,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Magic"
+          },
+          {
+            "ID": 8200200,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Fire"
+          },
+          {
+            "ID": 8200300,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Lightning"
+          },
+          {
+            "ID": 8200400,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Holy"
+          },
+          {
+            "ID": 8200500,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Affinity"
+          },
+          {
+            "ID": 8210000,
+            "Text": "Tăng Kháng Poison"
+          },
+          {
+            "ID": 8210100,
+            "Text": "Tăng Kháng Blood Loss"
+          },
+          {
+            "ID": 8210200,
+            "Text": "Tăng Kháng Sleep"
+          },
+          {
+            "ID": 8210300,
+            "Text": "Tăng Kháng Death Blight"
+          },
+          {
+            "ID": 8210400,
+            "Text": "Tăng Kháng Rot"
+          },
+          {
+            "ID": 8210500,
+            "Text": "Tăng Kháng Frost"
+          },
+          {
+            "ID": 8210600,
+            "Text": "Tăng Kháng Madness"
+          },
+          {
+            "ID": 8220000,
+            "Text": "Tăng Khả năng Đỡ Đòn"
+          },
+          {
+            "ID": 8220001,
+            "Text": "Tăng Khả năng Đỡ Đòn \u002B1"
+          },
+          {
+            "ID": 8220002,
+            "Text": "Tăng Khả năng Đỡ Đòn \u002B2"
+          },
+          {
+            "ID": 8230000,
+            "Text": "Tăng Poise"
+          },
+          {
+            "ID": 8300000,
+            "Text": "Tăng Sức Tấn Công Khi Cầm Hai Tay"
+          },
+          {
+            "ID": 8300100,
+            "Text": "Tăng Khả năng Phá Thế Khi Cầm Hai Tay"
+          },
+          {
+            "ID": 8310000,
+            "Text": "Tăng Tấn Công Khi Sử Dụng 2 Armaments"
+          },
+          {
+            "ID": 8310100,
+            "Text": "Tăng Khả năng Phá Thế Khi Cầm Hai Vũ Khí"
+          },
+          {
+            "ID": 8320000,
+            "Text": "Tăng Đòn Kết Liễu Chuỗi Tấn Công"
+          },
+          {
+            "ID": 8320100,
+            "Text": "Tăng Cường Đòn Tụ Lực"
+          },
+          {
+            "ID": 8320200,
+            "Text": "Đòn Tấn Công Mạnh Tăng Poise"
+          },
+          {
+            "ID": 8320300,
+            "Text": "Tăng Cường Đòn Tấn Công Nhảy"
+          },
+          {
+            "ID": 8320400,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Khi Đánh Trúng Đòn Tụ Lực"
+          },
+          {
+            "ID": 8330000,
+            "Text": "Tăng Cường Sorceries"
+          },
+          {
+            "ID": 8330100,
+            "Text": "Tăng Cường Incantations"
+          },
+          {
+            "ID": 8330200,
+            "Text": "Tăng Cường Charged Sorceries"
+          },
+          {
+            "ID": 8330300,
+            "Text": "Tăng Cường Incantation Tụ Lực"
+          },
+          {
+            "ID": 8330400,
+            "Text": "Tăng Tốc Độ Niệm Spell"
+          },
+          {
+            "ID": 8330500,
+            "Text": "Kéo Dài Thời Gian Tác Dụng Spell"
+          },
+          {
+            "ID": 8330600,
+            "Text": "Giảm Tiêu Hao FP Của Spell"
+          },
+          {
+            "ID": 8330700,
+            "Text": "Communion Cấp Hiệu Ứng Kháng Dragon"
+          },
+          {
+            "ID": 8330900,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Khi Niệm Spell"
+          },
+          {
+            "ID": 8340000,
+            "Text": "Tăng Cường Đòn Tấn Công Tầm Xa"
+          },
+          {
+            "ID": 8340100,
+            "Text": "Giảm Sự Suy Yếu Của Sát Thương Tầm Xa"
+          },
+          {
+            "ID": 8350000,
+            "Text": "Tăng Sức Tấn Công Kỹ Năng"
+          },
+          {
+            "ID": 8350100,
+            "Text": "Tăng Tấn Công Của Charged Skill"
+          },
+          {
+            "ID": 8350200,
+            "Text": "Giảm Tiêu Hao FP Của Kỹ Năng"
+          },
+          {
+            "ID": 8350300,
+            "Text": "Kích Hoạt Kỹ Năng Tăng Poise"
+          },
+          {
+            "ID": 8350400,
+            "Text": "Parry Kích Hoạt Golden Retaliation"
+          },
+          {
+            "ID": 8360000,
+            "Text": "Tích Lũy Thanh Tuyệt Kỹ Nhanh Hơn"
+          },
+          {
+            "ID": 8370000,
+            "Text": "Giảm Thời Gian Hồi Chiêu Kỹ Năng Nhân Vật"
+          },
+          {
+            "ID": 8380000,
+            "Text": "Tăng Cường Đòn Tấn Công Roar \u0026 Breath"
+          },
+          {
+            "ID": 8390000,
+            "Text": "Tăng Cường Throwing Pots"
+          },
+          {
+            "ID": 8400000,
+            "Text": "Tăng Cường Perfuming Arts"
+          },
+          {
+            "ID": 8410000,
+            "Text": "Tăng Khả năng Né Tránh"
+          },
+          {
+            "ID": 8410100,
+            "Text": "Phóng Lightning Khi Né Tránh"
+          },
+          {
+            "ID": 8420000,
+            "Text": "Tăng Cường Phản Công Đỡ Đòn"
+          },
+          {
+            "ID": 8420100,
+            "Text": "Phản Công Đỡ Đòn Kích Hoạt Đòn Tấn Công Holy"
+          },
+          {
+            "ID": 8420200,
+            "Text": "Phản Công Đỡ Đòn Phóng Đòn Tấn Công Triệu Hồi"
+          },
+          {
+            "ID": 8430000,
+            "Text": "Tăng Đòn Đâm Phản Công"
+          },
+          {
+            "ID": 8440000,
+            "Text": "Tăng Khả năng Hồi HP Của Flask"
+          },
+          {
+            "ID": 8440100,
+            "Text": "Flask Cũng Hồi HP Cho Đồng Minh"
+          },
+          {
+            "ID": 8440200,
+            "Text": "Hồi Phục Dần Dần Bằng Flask"
+          },
+          {
+            "ID": 8450000,
+            "Text": "Chạy Nước Rút Magma"
+          },
+          {
+            "ID": 8450100,
+            "Text": "Chạy Nước Rút Ice Storm"
+          },
+          {
+            "ID": 8460000,
+            "Text": "Darkness Ẩn Mình Người Niệm Khi Đi"
+          },
+          {
+            "ID": 8460100,
+            "Text": "Cột Lửa Cuồng Nộ Trỗi Dậy Khi Đi"
+          },
+          {
+            "ID": 8460200,
+            "Text": "Flame of Frenzy Khi Đi"
+          },
+          {
+            "ID": 8460300,
+            "Text": "Wraiths Khi Đi"
+          },
+          {
+            "ID": 8460400,
+            "Text": "Vicious Star Rain Rơi Khi Đi"
+          },
+          {
+            "ID": 8460500,
+            "Text": "Storm of Red Lightning Khi Đi"
+          },
+          {
+            "ID": 8500000,
+            "Text": "Nhận Thêm Runes Từ Kẻ Thù Bị Hạ Gục"
+          },
+          {
+            "ID": 8510000,
+            "Text": "Tăng Khám Phá Vật Phẩm"
+          },
+          {
+            "ID": 8520000,
+            "Text": "Giảm Tỉ Lệ Bị Kẻ Thù Nhắm Tới"
+          },
+          {
+            "ID": 8530000,
+            "Text": "Triệu Hồi Glintblades Định Kỳ Nhiều Lần"
+          },
+          {
+            "ID": 8530100,
+            "Text": "Triệu Hồi Nhiều Glintblades Định Kỳ"
+          },
+          {
+            "ID": 8530200,
+            "Text": "Triệu Hồi Giant Glintblades Định Kỳ"
+          },
+          {
+            "ID": 8540000,
+            "Text": "Hồi Phục HP Liên Tục"
+          },
+          {
+            "ID": 8600100,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Landing"
+          },
+          {
+            "ID": 8600200,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Landing"
+          },
+          {
+            "ID": 8600300,
+            "Text": "Kẻ Thù Bất Ngờ Tử Vong Khi Đánh Trúng"
+          },
+          {
+            "ID": 8610000,
+            "Text": "Hồi Phục HP Khi Tấn Công Bằng Successive"
+          },
+          {
+            "ID": 8610100,
+            "Text": "Hồi Phục FP Khi Tấn Công Bằng Successive"
+          },
+          {
+            "ID": 8610200,
+            "Text": "Các Đòn Tấn Công Liên Tiếp Tăng Sức Tấn Công"
+          },
+          {
+            "ID": 8610300,
+            "Text": "Đòn Tấn Công Magic Kế Tiếp Đòn Tấn Công Tụ Lực Trúng Đích"
+          },
+          {
+            "ID": 8610400,
+            "Text": "Đòn Tấn Công Fire Kế Tiếp Đòn Tấn Công Tụ Lực Trúng Đích"
+          },
+          {
+            "ID": 8610500,
+            "Text": "Lightning Kế Tiếp Đòn Tấn Công Tụ Lực Trúng Đích"
+          },
+          {
+            "ID": 8610600,
+            "Text": "Đòn Tấn Công Holy Kế Tiếp Đòn Tấn Công Tụ Lực Trúng Đích"
+          },
+          {
+            "ID": 8610700,
+            "Text": "Tấn Công Liên Tiếp Hủy Bỏ Sát Thương"
+          },
+          {
+            "ID": 8620000,
+            "Text": "Chịu Sát Thương Hồi Phục FP"
+          },
+          {
+            "ID": 8620100,
+            "Text": "Chịu sát thương Tăng Khả năng Giảm Thiệt Hại"
+          },
+          {
+            "ID": 8630000,
+            "Text": "Hạ Gục Kẻ Thù Hồi Phục HP"
+          },
+          {
+            "ID": 8630100,
+            "Text": "Hạ Gục Kẻ Thù Hồi Phục FP"
+          },
+          {
+            "ID": 8630200,
+            "Text": "Đòn Tấn Công Triệu Hồi Wraiths"
+          },
+          {
+            "ID": 8630300,
+            "Text": "Đòn Tấn Công Phóng Mist of Charm"
+          },
+          {
+            "ID": 8630400,
+            "Text": "Đòn Tấn Công Gọi Vengeful Spirits"
+          },
+          {
+            "ID": 8630500,
+            "Text": "Đòn Tấn Công Tạo Dung Nham"
+          },
+          {
+            "ID": 8630600,
+            "Text": "Đòn Tấn Công Phóng Mist of Frost"
+          },
+          {
+            "ID": 8630700,
+            "Text": "Đòn Tấn Công Phóng Lightning"
+          },
+          {
+            "ID": 8630800,
+            "Text": "Đòn Tấn Công Tạo Sóng Xung Kích Vàng"
+          },
+          {
+            "ID": 8640000,
+            "Text": "Đòn Chí Mạng Hồi Phục HP"
+          },
+          {
+            "ID": 8640100,
+            "Text": "Đòn Chí Mạng Hồi Phục FP"
+          },
+          {
+            "ID": 8640200,
+            "Text": "Tăng Sát Thương Sau Khi Đánh Chí Mạng"
+          },
+          {
+            "ID": 8640300,
+            "Text": "Sacred Order Khi Chí Mạng Holy"
+          },
+          {
+            "ID": 8640400,
+            "Text": "Tạo Magma Khi Chí Mạng Fire"
+          },
+          {
+            "ID": 8640500,
+            "Text": "Đòn Chí Mạng Lightning Tẩm Vũ Khí"
+          },
+          {
+            "ID": 8640600,
+            "Text": "Tạo Crystal Shards Khi Chí Mạng Magic"
+          },
+          {
+            "ID": 8640700,
+            "Text": "Tạo Poison Mist Khi Chí Mạng Poison"
+          },
+          {
+            "ID": 8640800,
+            "Text": "Chí Mạng Blood Loss: Briars of Punishment"
+          },
+          {
+            "ID": 8640900,
+            "Text": "Chí Mạng Rot Bắn Pest Threads"
+          },
+          {
+            "ID": 8641000,
+            "Text": "Ice Storm Khi Chí Mạng Bằng Frost"
+          },
+          {
+            "ID": 8641100,
+            "Text": "Chí Mạng Madness Bắn Frenzied Flame"
+          },
+          {
+            "ID": 8641200,
+            "Text": "Chí Mạng Death Gọi Death Lightning"
+          },
+          {
+            "ID": 8650000,
+            "Text": "Hồi Phục HP Từ Đỡ Đòn Thành Công"
+          },
+          {
+            "ID": 8650100,
+            "Text": "Hồi Phục FP Từ Đỡ Đòn Thành Công"
+          },
+          {
+            "ID": 8652000,
+            "Text": "Đỡ Đòn Thành Công Tăng Poise"
+          },
+          {
+            "ID": 8652100,
+            "Text": "Đỡ Đòn Thành Công Tăng Khả năng Giảm Thiệt Hại"
+          },
+          {
+            "ID": 8660000,
+            "Text": "Tăng Sức Tấn Công khi HP thấp"
+          },
+          {
+            "ID": 8660101,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại khi HP thấp"
+          },
+          {
+            "ID": 8660200,
+            "Text": "Đòn Chí Mạng Gây Blood Loss"
+          },
+          {
+            "ID": 8660300,
+            "Text": "Tạo Holy Ground Khi HP Thấp"
+          },
+          {
+            "ID": 8660400,
+            "Text": "Chí Mạng Khi HP Thấp Hồi Phục Đầy HP"
+          },
+          {
+            "ID": 8670000,
+            "Text": "Tăng Sức Tấn Công khi đầy HP"
+          },
+          {
+            "ID": 8670101,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại khi đầy HP"
+          },
+          {
+            "ID": 8690000,
+            "Text": "Poison Phun Mist of Poison"
+          },
+          {
+            "ID": 8690100,
+            "Text": "Madness Tạo Frenzied Burst"
+          },
+          {
+            "ID": 8690200,
+            "Text": "Rot Phóng Mist of Scarlet Rot"
+          },
+          {
+            "ID": 8690300,
+            "Text": "Frostbite Tạo Mist of Frost"
+          },
+          {
+            "ID": 8690400,
+            "Text": "Sleep Phóng Mist of Sleep"
+          },
+          {
+            "ID": 8700000,
+            "Text": "Poison Tăng Sức Tấn Công"
+          },
+          {
+            "ID": 8710000,
+            "Text": "Blood Loss Tăng Sức Tấn Công"
+          },
+          {
+            "ID": 8720000,
+            "Text": "Sleep Tăng Sức Tấn Công"
+          },
+          {
+            "ID": 8740000,
+            "Text": "Frostbite Tăng Sức Tấn Công"
+          },
+          {
+            "ID": 8750000,
+            "Text": "Madness Tăng Sức Tấn Công"
+          },
+          {
+            "ID": 8760000,
+            "Text": "Giảm HP tối đa"
+          },
+          {
+            "ID": 8760100,
+            "Text": "Giảm FP tối đa"
+          },
+          {
+            "ID": 8760200,
+            "Text": "Giảm Stamina tối đa"
+          },
+          {
+            "ID": 8761000,
+            "Text": "Suy giảm Khả năng Giảm Thiệt Hại Physical"
+          },
+          {
+            "ID": 8761100,
+            "Text": "Suy giảm Khả năng Giảm Thiệt Hại Affinity"
+          },
+          {
+            "ID": 8762000,
+            "Text": "Giảm Tất Cả Kháng"
+          },
+          {
+            "ID": 8763000,
+            "Text": "Giảm Khả năng Hồi HP Của Flask"
+          },
+          {
+            "ID": 8764000,
+            "Text": "Chạy Nước Rút Tiêu Hao Nhiều Stamina Hơn"
+          },
+          {
+            "ID": 8765000,
+            "Text": "Khả Năng Tích Lũy Tuyệt Kỹ Bị Suy Giảm"
+          },
+          {
+            "ID": 8766000,
+            "Text": "Mất HP Liên Tục"
+          },
+          {
+            "ID": 8770000,
+            "Text": "Tăng Sát Thương Night's Tide"
+          },
+          {
+            "ID": 8771000,
+            "Text": "Sát Thương Tăng Nhờ Night's Encroachment"
+          },
+          {
+            "ID": 8800000,
+            "Text": "Né Tránh Tiêu Hao Nhiều Stamina Hơn"
+          },
+          {
+            "ID": 8800100,
+            "Text": "Giảm Khả năng Giảm Thiệt Hại Sau Khi Né Tránh"
+          },
+          {
+            "ID": 8800200,
+            "Text": "Né Tránh Liên Tục Làm Giảm Khả năng Giảm Thiệt Hại"
+          },
+          {
+            "ID": 8801000,
+            "Text": "Giảm Khả năng Giảm Thiệt Hại Khi Dùng Flask"
+          },
+          {
+            "ID": 8801100,
+            "Text": "Tích Lũy Sleep Khi Dùng Flask"
+          },
+          {
+            "ID": 8801200,
+            "Text": "Tích Lũy Madness Khi Dùng Flask"
+          },
+          {
+            "ID": 8810000,
+            "Text": "Giảm Sức Tấn Công Khi Dưới Mức HP Tối Đa"
+          },
+          {
+            "ID": 8810200,
+            "Text": "Thanh Tuyệt Kỹ Chậm Hơn Khi Dưới HP Tối Đa"
+          },
+          {
+            "ID": 8810300,
+            "Text": "Tích Lũy Poison Khi Dưới Mức HP Tối Đa"
+          },
+          {
+            "ID": 8810400,
+            "Text": "Tích Lũy Rot Khi Dưới Mức HP Tối Đa"
+          },
+          {
+            "ID": 8811000,
+            "Text": "HP Tối Đa Làm Giảm Sức Tấn Công"
+          },
+          {
+            "ID": 8811200,
+            "Text": "HP Tối Đa Làm Chậm Tích Lũy Thanh Tuyệt Kỹ"
+          },
+          {
+            "ID": 8813100,
+            "Text": "Stamina Thấp Suy Giảm Khả năng Giảm Thiệt Hại"
+          },
+          {
+            "ID": 8821000,
+            "Text": "Đòn Tấn Công Đôi Khi Bị Suy Giảm"
+          },
+          {
+            "ID": 8821100,
+            "Text": "Đánh Trúng Tích Lũy Frost"
+          },
+          {
+            "ID": 8821200,
+            "Text": "Đánh Trúng Tích Lũy Blood Loss"
+          },
+          {
+            "ID": 8830000,
+            "Text": "Gây Thêm Sát Thương Lên Kẻ Bị Hiệu Ứng"
+          },
+          {
+            "ID": 8831000,
+            "Text": "Gần Chết Làm Giảm Thanh Tuyệt Kỹ"
+          },
+          {
+            "ID": 8831100,
+            "Text": "Gần Chết Làm Rớt Bình Flask"
+          },
+          {
+            "ID": 8831200,
+            "Text": "Gần Chết Làm Giảm HP Tối Đa"
+          },
+          {
+            "ID": 8880000,
+            "Text": "Ice Storm Khi Tấn Công Tụ Lực"
+          },
+          {
+            "ID": 8880100,
+            "Text": "Ring of Light Khi Chém Tụ Lực"
+          },
+          {
+            "ID": 8880200,
+            "Text": "Tạo Black Flames Khi Tấn Công Tụ Lực"
+          },
+          {
+            "ID": 8880300,
+            "Text": "Phantom Attack Khi Tấn Công Tụ Lực"
+          },
+          {
+            "ID": 8880400,
+            "Text": "Roaring Flames Khi Chém Tụ Lực"
+          },
+          {
+            "ID": 8881000,
+            "Text": "Holy Shockwave Khi Tấn Công Tụ Lực"
+          },
+          {
+            "ID": 8881100,
+            "Text": "Bắn Đạn Khi Đánh Tụ Lực"
+          },
+          {
+            "ID": 8881200,
+            "Text": "Dụ Địch Khi Tấn Công Tụ Lực"
+          },
+          {
+            "ID": 8881300,
+            "Text": "Sóng Xung Kích Khi Đánh Tụ Lực"
+          },
+          {
+            "ID": 8881400,
+            "Text": "Phantom Attack Khi Đánh Tụ Lực"
+          },
+          {
+            "ID": 8881500,
+            "Text": "Tạo Magma Khi Tấn Công Tụ Lực"
+          },
+          {
+            "ID": 8881600,
+            "Text": "Tạo Magic Bubbles Khi Đánh Tụ Lực"
+          },
+          {
+            "ID": 8882000,
+            "Text": "Phantom Attack Khi Đâm Tụ Lực"
+          },
+          {
+            "ID": 8882100,
+            "Text": "Lightning Khi Tấn Công Tụ Lực"
+          },
+          {
+            "ID": 8882200,
+            "Text": "Phun Acid Mist Khi Đâm Tụ Lực"
+          },
+          {
+            "ID": 8882300,
+            "Text": "Tạo Pest Threads Khi Đâm Tụ Lực"
+          },
+          {
+            "ID": 8882400,
+            "Text": "Tạo Poison Mist Khi Đâm Tụ Lực"
+          },
+          {
+            "ID": 8882500,
+            "Text": "Tấn Công Tụ Lực Kích Hoạt Sleep Mist"
+          },
+          {
+            "ID": 8883000,
+            "Text": "Bắn Đạn Khi Tấn Công Tụ Lực"
+          },
+          {
+            "ID": 8883100,
+            "Text": "Lightning Khi Ngắm Chuẩn"
+          },
+          {
+            "ID": 8883200,
+            "Text": "Poison Mist Khi Ngắm Chuẩn"
+          },
+          {
+            "ID": 8883300,
+            "Text": "Rot Mist Khi Ngắm Chuẩn"
+          },
+          {
+            "ID": 8883400,
+            "Text": "Tạo Bloodflies Khi Ngắm Chuẩn"
+          },
+          {
+            "ID": 8884000,
+            "Text": "Đỡ Đòn Tăng Khả năng Giảm Thiệt Hại"
+          },
+          {
+            "ID": 8884100,
+            "Text": "Đỡ Đòn Kích Hoạt Indomitable Vow"
+          },
+          {
+            "ID": 8884200,
+            "Text": "Đỡ Đòn Tạo Holy Ground"
+          },
+          {
+            "ID": 8884300,
+            "Text": "Phá Thế Kích Hoạt Endure"
+          },
+          {
+            "ID": 8885000,
+            "Text": "Hồi HP Bằng Flask Cũng Hồi Phục FP"
+          },
+          {
+            "ID": 8885100,
+            "Text": "Niệm Spell Thất Bại Hồi Phục FP"
+          },
+          {
+            "ID": 8885200,
+            "Text": "Đỡ Đòn Tăng Cường Sorceries \u0026 Incantations"
+          },
+          {
+            "ID": 8920100,
+            "Text": "Tăng Tấn Công Affinity"
+          },
+          {
+            "ID": 8921400,
+            "Text": "Đòn Chí Mạng Tăng Sức Tấn Công"
+          },
+          {
+            "ID": 8960100,
+            "Text": "Đòn Tấn Công Mạnh Thay Đổi"
+          },
+          {
+            "ID": 8960200,
+            "Text": "Đòn Tấn Công Nhảy Mạnh Tạo Sóng Xung Kích"
+          },
+          {
+            "ID": 9021400,
+            "Text": "Sức Mạnh của Night and Flame"
+          },
+          {
+            "ID": 9030900,
+            "Text": "Sức Mạnh của Dark Moon"
+          },
+          {
+            "ID": 9031000,
+            "Text": "Sức Mạnh của the Greater Will"
+          },
+          {
+            "ID": 9031400,
+            "Text": "Sức Mạnh của the Blasphemous"
+          },
+          {
+            "ID": 9031500,
+            "Text": "Sức Mạnh của House Marais"
+          },
+          {
+            "ID": 9031700,
+            "Text": "Sức Mạnh của the Golden Order"
+          },
+          {
+            "ID": 9040200,
+            "Text": "Sức Mạnh của Destined Death"
+          },
+          {
+            "ID": 9040500,
+            "Text": "Sức Mạnh của the Starscourge"
+          },
+          {
+            "ID": 9040800,
+            "Text": "Sức Mạnh của Destruction"
+          },
+          {
+            "ID": 9041000,
+            "Text": "Sức Mạnh của Vengeance"
+          },
+          {
+            "ID": 9060400,
+            "Text": "Sức Mạnh của the Dragonlord"
+          },
+          {
+            "ID": 9071000,
+            "Text": "Sức Mạnh của Despair"
+          },
+          {
+            "ID": 9081000,
+            "Text": "Sức Mạnh của the Omen King"
+          },
+          {
+            "ID": 9090200,
+            "Text": "Sức Mạnh của the Undefeated"
+          },
+          {
+            "ID": 9111500,
+            "Text": "Sức Mạnh của the Queen"
+          },
+          {
+            "ID": 9122000,
+            "Text": "Sức Mạnh của the Blasphemous"
+          },
+          {
+            "ID": 9130300,
+            "Text": "Sức Mạnh của the Lightless Void"
+          },
+          {
+            "ID": 9150400,
+            "Text": "Sức Mạnh của the Golden Lineage"
+          },
+          {
+            "ID": 9151100,
+            "Text": "Sức Mạnh của the Ancestral Spirit"
+          },
+          {
+            "ID": 9160900,
+            "Text": "Sức Mạnh của the Great Ancient Dragon"
+          },
+          {
+            "ID": 9170100,
+            "Text": "Sức Mạnh của the Blood Lord"
+          },
+          {
+            "ID": 9200600,
+            "Text": "Sức Mạnh của the Giant"
+          },
+          {
+            "ID": 9210600,
+            "Text": "Sức Mạnh của the Flying Dragon"
+          },
+          {
+            "ID": 9230500,
+            "Text": "Sức Mạnh của the First Lord"
+          },
+          {
+            "ID": 9330900,
+            "Text": "Sức Mạnh của Full Moon"
+          },
+          {
+            "ID": 9420000,
+            "Text": "Sức Mạnh của the General"
+          },
+          {
+            "ID": 9990100,
+            "Text": "The Wylder's Grief"
+          },
+          {
+            "ID": 9990200,
+            "Text": "The Guardian's Grief"
+          },
+          {
+            "ID": 9990300,
+            "Text": "The Ironeye's Grief"
+          },
+          {
+            "ID": 9990400,
+            "Text": "The Duchess' Grief"
+          },
+          {
+            "ID": 9990500,
+            "Text": "The Raider's Grief"
+          },
+          {
+            "ID": 9990600,
+            "Text": "The Revenant's Grief"
+          },
+          {
+            "ID": 9990700,
+            "Text": "The Recluse's Grief"
+          },
+          {
+            "ID": 9990800,
+            "Text": "The Executor's Grief"
+          },
+          {
+            "ID": 18000000,
+            "Text": "Tăng HP tối đa"
+          },
+          {
+            "ID": 18010000,
+            "Text": "Tăng FP tối đa"
+          },
+          {
+            "ID": 18010100,
+            "Text": "Giảm Tiêu Hao FP"
+          },
+          {
+            "ID": 18020000,
+            "Text": "Tăng Stamina tối đa"
+          },
+          {
+            "ID": 18020200,
+            "Text": "Tăng Cường Hồi Phục Stamina"
+          },
+          {
+            "ID": 18100000,
+            "Text": "Tăng Tấn Công Physical"
+          },
+          {
+            "ID": 18100500,
+            "Text": "Tăng Tấn Công Affinity"
+          },
+          {
+            "ID": 18120000,
+            "Text": "Tăng Khả năng Phá Thế"
+          },
+          {
+            "ID": 18200000,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Physical"
+          },
+          {
+            "ID": 18200500,
+            "Text": "Tăng Khả năng Giảm Thiệt Hại Affinity"
+          },
+          {
+            "ID": 18210700,
+            "Text": "Tăng Tất Cả Kháng"
+          },
+          {
+            "ID": 18230000,
+            "Text": "Tăng Poise"
+          },
+          {
+            "ID": 18330103,
+            "Text": "Tăng Cường Sorceries \u0026 Incantations"
+          },
+          {
+            "ID": 18330500,
+            "Text": "Tăng Thời Gian Tác Dụng Sorcery \u0026 Incantation"
+          },
+          {
+            "ID": 18330700,
+            "Text": "Communion Cấp Hiệu Ứng Kháng Dragon"
+          },
+          {
+            "ID": 18350400,
+            "Text": "Successful Parry Kích Hoạt Golden Retaliation"
+          },
+          {
+            "ID": 18420100,
+            "Text": "Phản Công Đỡ Đòn Kích Hoạt Đòn Tấn Công Holy"
+          },
+          {
+            "ID": 18420200,
+            "Text": "Phản Công Đỡ Đòn Phóng Đòn Tấn Công Triệu Hồi"
+          },
+          {
+            "ID": 18430000,
+            "Text": "Tăng Đòn Đâm Phản Công"
+          },
+          {
+            "ID": 18440000,
+            "Text": "Tăng Khả năng Hồi HP Của Flask"
+          },
+          {
+            "ID": 18500000,
+            "Text": "Nhận Thêm Runes Từ Kẻ Thù Bị Hạ Gục"
+          },
+          {
+            "ID": 18640000,
+            "Text": "Đòn Chí Mạng Hồi Phục HP"
+          },
+          {
+            "ID": 18640100,
+            "Text": "Đòn Chí Mạng Hồi Phục FP"
+          },
+          {
+            "ID": 18640200,
+            "Text": "Tăng Sát Thương Sau Khi Đánh Chí Mạng"
+          },
+          {
+            "ID": 18650000,
+            "Text": "Hồi Phục HP Từ Đỡ Đòn Thành Công"
+          },
+          {
+            "ID": 18650100,
+            "Text": "Hồi Phục FP Từ Đỡ Đòn Thành Công"
+          },
+          {
+            "ID": 18660200,
+            "Text": "Đòn Chí Mạng Gây Blood Loss"
+          },
+          {
+            "ID": 18660300,
+            "Text": "Tạo Holy Ground Khi HP Thấp"
+          },
+          {
+            "ID": 18700000,
+            "Text": "Poison \u0026 Rot Trigger Hồi Phục HP Liên Tục"
+          },
+          {
+            "ID": 18710000,
+            "Text": "Có Blood Loss ở Gần Tăng Sức Tấn Công"
+          },
+          {
+            "ID": 19700000,
+            "Text": "Vigor"
+          },
+          {
+            "ID": 19700001,
+            "Text": null
+          },
+          {
+            "ID": 19700002,
+            "Text": null
+          },
+          {
+            "ID": 19700003,
+            "Text": null
+          },
+          {
+            "ID": 19700004,
+            "Text": null
+          },
+          {
+            "ID": 19700005,
+            "Text": null
+          },
+          {
+            "ID": 19700006,
+            "Text": null
+          },
+          {
+            "ID": 19700007,
+            "Text": null
+          },
+          {
+            "ID": 19700008,
+            "Text": null
+          },
+          {
+            "ID": 19700009,
+            "Text": null
+          },
+          {
+            "ID": 19700010,
+            "Text": "Mind"
+          },
+          {
+            "ID": 19700011,
+            "Text": null
+          },
+          {
+            "ID": 19700012,
+            "Text": null
+          },
+          {
+            "ID": 19700013,
+            "Text": null
+          },
+          {
+            "ID": 19700014,
+            "Text": null
+          },
+          {
+            "ID": 19700015,
+            "Text": null
+          },
+          {
+            "ID": 19700016,
+            "Text": null
+          },
+          {
+            "ID": 19700017,
+            "Text": null
+          },
+          {
+            "ID": 19700018,
+            "Text": null
+          },
+          {
+            "ID": 19700019,
+            "Text": null
+          },
+          {
+            "ID": 19700020,
+            "Text": "Endurance"
+          },
+          {
+            "ID": 19700021,
+            "Text": null
+          },
+          {
+            "ID": 19700022,
+            "Text": null
+          },
+          {
+            "ID": 19700023,
+            "Text": null
+          },
+          {
+            "ID": 19700024,
+            "Text": null
+          },
+          {
+            "ID": 19700025,
+            "Text": null
+          },
+          {
+            "ID": 19700026,
+            "Text": null
+          },
+          {
+            "ID": 19700027,
+            "Text": null
+          },
+          {
+            "ID": 19700028,
+            "Text": null
+          },
+          {
+            "ID": 19700029,
+            "Text": null
+          },
+          {
+            "ID": 19700030,
+            "Text": "Strength"
+          },
+          {
+            "ID": 19700031,
+            "Text": null
+          },
+          {
+            "ID": 19700032,
+            "Text": null
+          },
+          {
+            "ID": 19700033,
+            "Text": null
+          },
+          {
+            "ID": 19700034,
+            "Text": null
+          },
+          {
+            "ID": 19700035,
+            "Text": null
+          },
+          {
+            "ID": 19700036,
+            "Text": null
+          },
+          {
+            "ID": 19700037,
+            "Text": null
+          },
+          {
+            "ID": 19700038,
+            "Text": null
+          },
+          {
+            "ID": 19700039,
+            "Text": null
+          },
+          {
+            "ID": 19700040,
+            "Text": "Dexterity"
+          },
+          {
+            "ID": 19700041,
+            "Text": null
+          },
+          {
+            "ID": 19700042,
+            "Text": null
+          },
+          {
+            "ID": 19700043,
+            "Text": null
+          },
+          {
+            "ID": 19700044,
+            "Text": null
+          },
+          {
+            "ID": 19700045,
+            "Text": null
+          },
+          {
+            "ID": 19700046,
+            "Text": null
+          },
+          {
+            "ID": 19700047,
+            "Text": null
+          },
+          {
+            "ID": 19700048,
+            "Text": null
+          },
+          {
+            "ID": 19700049,
+            "Text": null
+          },
+          {
+            "ID": 19700050,
+            "Text": "Intelligence"
+          },
+          {
+            "ID": 19700051,
+            "Text": null
+          },
+          {
+            "ID": 19700052,
+            "Text": null
+          },
+          {
+            "ID": 19700053,
+            "Text": null
+          },
+          {
+            "ID": 19700054,
+            "Text": null
+          },
+          {
+            "ID": 19700055,
+            "Text": null
+          },
+          {
+            "ID": 19700056,
+            "Text": null
+          },
+          {
+            "ID": 19700057,
+            "Text": null
+          },
+          {
+            "ID": 19700058,
+            "Text": null
+          },
+          {
+            "ID": 19700059,
+            "Text": null
+          },
+          {
+            "ID": 19700060,
+            "Text": "Faith"
+          },
+          {
+            "ID": 19700061,
+            "Text": null
+          },
+          {
+            "ID": 19700062,
+            "Text": null
+          },
+          {
+            "ID": 19700063,
+            "Text": null
+          },
+          {
+            "ID": 19700064,
+            "Text": null
+          },
+          {
+            "ID": 19700065,
+            "Text": null
+          },
+          {
+            "ID": 19700066,
+            "Text": null
+          },
+          {
+            "ID": 19700067,
+            "Text": null
+          },
+          {
+            "ID": 19700068,
+            "Text": null
+          },
+          {
+            "ID": 19700069,
+            "Text": null
+          },
+          {
+            "ID": 19700070,
+            "Text": "Arcane"
+          },
+          {
+            "ID": 19700071,
+            "Text": null
+          },
+          {
+            "ID": 19700072,
+            "Text": null
+          },
+          {
+            "ID": 19700073,
+            "Text": null
+          },
+          {
+            "ID": 19700074,
+            "Text": null
+          },
+          {
+            "ID": 19700075,
+            "Text": null
+          },
+          {
+            "ID": 19700076,
+            "Text": null
+          },
+          {
+            "ID": 19700077,
+            "Text": null
+          },
+          {
+            "ID": 19700078,
+            "Text": null
+          },
+          {
+            "ID": 19700079,
+            "Text": null
+          },
+          {
+            "ID": 19700080,
+            "Text": "Giảm Thời Gian Hồi Chiêu Kỹ Năng Nhân Vật"
+          },
+          {
+            "ID": 19700081,
+            "Text": null
+          },
+          {
+            "ID": 19700082,
+            "Text": null
+          },
+          {
+            "ID": 19700083,
+            "Text": null
+          },
+          {
+            "ID": 19700084,
+            "Text": null
+          },
+          {
+            "ID": 19700085,
+            "Text": null
+          },
+          {
+            "ID": 19700086,
+            "Text": null
+          },
+          {
+            "ID": 19700087,
+            "Text": null
+          },
+          {
+            "ID": 19700088,
+            "Text": null
+          },
+          {
+            "ID": 19700089,
+            "Text": null
+          },
+          {
+            "ID": 19700090,
+            "Text": "Tự Động Tích Lũy Tuyệt Kỹ"
+          },
+          {
+            "ID": 19700091,
+            "Text": null
+          },
+          {
+            "ID": 19700092,
+            "Text": null
+          },
+          {
+            "ID": 19700093,
+            "Text": null
+          },
+          {
+            "ID": 19700094,
+            "Text": null
+          },
+          {
+            "ID": 19700095,
+            "Text": null
+          },
+          {
+            "ID": 19700096,
+            "Text": null
+          },
+          {
+            "ID": 19700097,
+            "Text": null
+          },
+          {
+            "ID": 19700098,
+            "Text": null
+          },
+          {
+            "ID": 19700099,
+            "Text": null
+          },
+          {
+            "ID": 19700100,
+            "Text": "Poise"
+          },
+          {
+            "ID": 19799999,
+            "Text": "Tất Cả Tùy Chọn"
+          }
+        ],
+        "Version": 2,
+        "BigEndian": false,
+        "Unicode": true,
+        "Compression": 1
+      }
+    }
+  ]
+}

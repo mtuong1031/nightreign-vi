@@ -1,0 +1,1554 @@
+{
+  "Name": "Sumaries Attached Effects",
+  "FmgWrappers": [
+    {
+      "Name": "AttachEffectInfo.fmg",
+      "ID": 50,
+      "Fmg": {
+        "Name": "AttachEffectInfo.fmg",
+        "Entries": [
+          {
+            "ID": 1,
+            "Text": null
+          },
+          {
+            "ID": 2,
+            "Text": null
+          },
+          {
+            "ID": 3,
+            "Text": null
+          },
+          {
+            "ID": 100,
+            "Text": null
+          },
+          {
+            "ID": 310000,
+            "Text": "Maximum HP raised"
+          },
+          {
+            "ID": 310100,
+            "Text": "Maximum FP raised"
+          },
+          {
+            "ID": 310200,
+            "Text": "Maximum stamina raised"
+          },
+          {
+            "ID": 310400,
+            "Text": "Maximum HP raised"
+          },
+          {
+            "ID": 310401,
+            "Text": "Maximum stamina raised"
+          },
+          {
+            "ID": 311000,
+            "Text": "Raises likelihood of item discovery"
+          },
+          {
+            "ID": 311100,
+            "Text": "Increases runes obtained from defeated enemies"
+          },
+          {
+            "ID": 311500,
+            "Text": "Raises stamina recovery speed"
+          },
+          {
+            "ID": 311600,
+            "Text": "Raises resistance to blood loss"
+          },
+          {
+            "ID": 311601,
+            "Text": "Raises resistance to frost"
+          },
+          {
+            "ID": 311700,
+            "Text": "Raises resistance to poison"
+          },
+          {
+            "ID": 311701,
+            "Text": "Raises resistance to scarlet rot"
+          },
+          {
+            "ID": 311800,
+            "Text": "Raises resistance to sleep"
+          },
+          {
+            "ID": 311801,
+            "Text": "Raises resistance to madness"
+          },
+          {
+            "ID": 311900,
+            "Text": "Raises resistance to death blight"
+          },
+          {
+            "ID": 312000,
+            "Text": "Raises resistance to poison and scarlet rot"
+          },
+          {
+            "ID": 312001,
+            "Text": "Raises resistance to blood loss and frost"
+          },
+          {
+            "ID": 312002,
+            "Text": "Raises resistance to sleep and madness"
+          },
+          {
+            "ID": 312100,
+            "Text": "Raises poise"
+          },
+          {
+            "ID": 312300,
+            "Text": "Raises attack power of skills"
+          },
+          {
+            "ID": 312500,
+            "Text": "Raises dexterity"
+          },
+          {
+            "ID": 312501,
+            "Text": "Raises attack power when striking enemies with successive attacks"
+          },
+          {
+            "ID": 320000,
+            "Text": "Raises magic attack"
+          },
+          {
+            "ID": 320001,
+            "Text": "Increases physical damage taken"
+          },
+          {
+            "ID": 320100,
+            "Text": "Raises lightning attack"
+          },
+          {
+            "ID": 320101,
+            "Text": "Increases physical damage taken"
+          },
+          {
+            "ID": 320200,
+            "Text": "Raises fire attack"
+          },
+          {
+            "ID": 320201,
+            "Text": "Increases physical damage taken"
+          },
+          {
+            "ID": 320300,
+            "Text": "Raises holy attack"
+          },
+          {
+            "ID": 320301,
+            "Text": "Increases physical damage taken"
+          },
+          {
+            "ID": 320400,
+            "Text": "Raises attack power when HP is low"
+          },
+          {
+            "ID": 320500,
+            "Text": "Raises attack power when HP is at maximum"
+          },
+          {
+            "ID": 320600,
+            "Text": "Enhances counterattacks unique to thrusting weapons"
+          },
+          {
+            "ID": 320700,
+            "Text": "Enhances stamina-reducing attacks against blockers"
+          },
+          {
+            "ID": 320800,
+            "Text": "Raises attack power with successive attacks"
+          },
+          {
+            "ID": 320900,
+            "Text": "Enhances critical hits"
+          },
+          {
+            "ID": 321000,
+            "Text": "Reduces damage drop-off for projectiles traveling long distances"
+          },
+          {
+            "ID": 321200,
+            "Text": "Enhances final hit of chain attacks"
+          },
+          {
+            "ID": 321300,
+            "Text": "Enhances charge attacks"
+          },
+          {
+            "ID": 321500,
+            "Text": "Raises attack power of arrows and bolts"
+          },
+          {
+            "ID": 321600,
+            "Text": "Blood loss in vicinity increases attack power"
+          },
+          {
+            "ID": 321700,
+            "Text": "Poisoning or scarlet rot in vicinity increases attack power"
+          },
+          {
+            "ID": 321800,
+            "Text": "Enhances jump attacks"
+          },
+          {
+            "ID": 321900,
+            "Text": "Enhances roars and breath attacks"
+          },
+          {
+            "ID": 322000,
+            "Text": "Enhances guard counters"
+          },
+          {
+            "ID": 322100,
+            "Text": "Raises potency of throwing pots"
+          },
+          {
+            "ID": 322200,
+            "Text": "Raises potency of items employing perfume "
+          },
+          {
+            "ID": 330000,
+            "Text": "Raises potency of sorceries"
+          },
+          {
+            "ID": 330400,
+            "Text": "Raises potency of incantations"
+          },
+          {
+            "ID": 330600,
+            "Text": "Extends spell effect duration"
+          },
+          {
+            "ID": 330700,
+            "Text": "Shortens spell casting time"
+          },
+          {
+            "ID": 330800,
+            "Text": "Spells consume less FP"
+          },
+          {
+            "ID": 330801,
+            "Text": "Maximum HP reduced"
+          },
+          {
+            "ID": 330900,
+            "Text": "Enhances charged spells and skills"
+          },
+          {
+            "ID": 340000,
+            "Text": "Boosts physical damage negation"
+          },
+          {
+            "ID": 340100,
+            "Text": "Boosts magical damage negation"
+          },
+          {
+            "ID": 340200,
+            "Text": "Boosts fire damage negation"
+          },
+          {
+            "ID": 340300,
+            "Text": "Boosts lightning damage negation"
+          },
+          {
+            "ID": 340400,
+            "Text": "Boosts holy damage negation"
+          },
+          {
+            "ID": 340500,
+            "Text": "Boosts magic, fire, lightning, and holy damage negation"
+          },
+          {
+            "ID": 340700,
+            "Text": "Longer invincibility windows during evasive maneuvers"
+          },
+          {
+            "ID": 340701,
+            "Text": "Increases damage taken"
+          },
+          {
+            "ID": 340800,
+            "Text": "Boosts damage negation when HP is low"
+          },
+          {
+            "ID": 340900,
+            "Text": "Boosts damage negation when HP is at maximum"
+          },
+          {
+            "ID": 341000,
+            "Text": "Boosts guarding ability"
+          },
+          {
+            "ID": 350000,
+            "Text": "Boosts HP restoration from flasks"
+          },
+          {
+            "ID": 350200,
+            "Text": "Slowly restores HP"
+          },
+          {
+            "ID": 350300,
+            "Text": "Restores HP upon defeating enemies"
+          },
+          {
+            "ID": 350400,
+            "Text": "Successive attacks restore HP"
+          },
+          {
+            "ID": 350500,
+            "Text": "Critical hits restore HP"
+          },
+          {
+            "ID": 350600,
+            "Text": "Critical hits restore FP"
+          },
+          {
+            "ID": 360200,
+            "Text": "Lowers FP consumed by skills"
+          },
+          {
+            "ID": 360700,
+            "Text": "Upon death no runes are lost and levelling down does not occur"
+          },
+          {
+            "ID": 361100,
+            "Text": "Restores FP upon defeating enemies"
+          },
+          {
+            "ID": 370000,
+            "Text": "Raises likelihood of item discovery"
+          },
+          {
+            "ID": 370001,
+            "Text": "Increases runes obtained from defeated enemies"
+          },
+          {
+            "ID": 370002,
+            "Text": "Slowly lowers HP"
+          },
+          {
+            "ID": 6850000,
+            "Text": "Lowers maximum HP"
+          },
+          {
+            "ID": 6850100,
+            "Text": "Lowers maximum FP"
+          },
+          {
+            "ID": 6850200,
+            "Text": "Lowers maximum stamina"
+          },
+          {
+            "ID": 6850300,
+            "Text": "Reduced ability to block physical damage"
+          },
+          {
+            "ID": 6850400,
+            "Text": "Lowers magic, fire, lightning, and holy damage negation"
+          },
+          {
+            "ID": 6850500,
+            "Text": "Lowers resistance to all ailments"
+          },
+          {
+            "ID": 6850600,
+            "Text": "Lowers HP restoration from flasks "
+          },
+          {
+            "ID": 6850700,
+            "Text": "Surge sprinting consumes more stamina"
+          },
+          {
+            "ID": 6850800,
+            "Text": "Slows the charging speed of Ultimate Art gauge"
+          },
+          {
+            "ID": 6850900,
+            "Text": "Slowly lowers HP"
+          },
+          {
+            "ID": 6851000,
+            "Text": "Evasions consume more stamina"
+          },
+          {
+            "ID": 6851100,
+            "Text": "Receive more damage just after evading"
+          },
+          {
+            "ID": 6851200,
+            "Text": "Evading repeatedly impairs damage negation"
+          },
+          {
+            "ID": 6851300,
+            "Text": "Using flask reduces damage negation"
+          },
+          {
+            "ID": 6851400,
+            "Text": "Using flask causes sleep buildup"
+          },
+          {
+            "ID": 6851500,
+            "Text": "Using flask causes madness buildup"
+          },
+          {
+            "ID": 6851600,
+            "Text": "Attack power reduced when below max HP"
+          },
+          {
+            "ID": 6851700,
+            "Text": "Slower charging of Ultimate Art when below max HP level"
+          },
+          {
+            "ID": 8000000,
+            "Text": "Maximum HP raised"
+          },
+          {
+            "ID": 8010000,
+            "Text": "Maximum FP raised"
+          },
+          {
+            "ID": 8010100,
+            "Text": "Lowers FP consumption"
+          },
+          {
+            "ID": 8020000,
+            "Text": "Maximum stamina raised"
+          },
+          {
+            "ID": 8020100,
+            "Text": "Lowers stamina consumption"
+          },
+          {
+            "ID": 8020200,
+            "Text": "Raises stamina recovery speed"
+          },
+          {
+            "ID": 8100000,
+            "Text": "Raises physical attack"
+          },
+          {
+            "ID": 8100100,
+            "Text": "Raises magic attack"
+          },
+          {
+            "ID": 8100200,
+            "Text": "Raises fire attack"
+          },
+          {
+            "ID": 8100300,
+            "Text": "Raises lightning attack"
+          },
+          {
+            "ID": 8100400,
+            "Text": "Raises holy attack"
+          },
+          {
+            "ID": 8110000,
+            "Text": "Attacks cause poison buildup"
+          },
+          {
+            "ID": 8110100,
+            "Text": "Attacks cause blood loss buildup"
+          },
+          {
+            "ID": 8110200,
+            "Text": "Attacks cause sleep buildup"
+          },
+          {
+            "ID": 8110300,
+            "Text": "Attacks cause death buildup"
+          },
+          {
+            "ID": 8110400,
+            "Text": "Attacks cause scarlet rot buildup"
+          },
+          {
+            "ID": 8110500,
+            "Text": "Attacks cause frost buildup"
+          },
+          {
+            "ID": 8110600,
+            "Text": "Attacks cause madness buildup"
+          },
+          {
+            "ID": 8110700,
+            "Text": "Partially changes weapon\u0027s affinity to fire"
+          },
+          {
+            "ID": 8110800,
+            "Text": "Partially changes weapon\u0027s affinity to magic"
+          },
+          {
+            "ID": 8110900,
+            "Text": "Partially changes weapon\u0027s affinity to lightning"
+          },
+          {
+            "ID": 8111000,
+            "Text": "Partially changes weapon\u0027s affinity to holy"
+          },
+          {
+            "ID": 8120000,
+            "Text": "Attacks more likely to break stance of enemies"
+          },
+          {
+            "ID": 8130000,
+            "Text": "Enhances critical hits"
+          },
+          {
+            "ID": 8140000,
+            "Text": "Enhances stamina-reducing attacks against blockers"
+          },
+          {
+            "ID": 8150000,
+            "Text": "Enhances attacks against lifeforms born of falling stars"
+          },
+          {
+            "ID": 8150100,
+            "Text": "Enhances attacks against Those Who Live in Death"
+          },
+          {
+            "ID": 8150300,
+            "Text": "Enhances attacks against dragons"
+          },
+          {
+            "ID": 8200000,
+            "Text": "Boosts physical damage negation"
+          },
+          {
+            "ID": 8200100,
+            "Text": "Boosts magical damage negation"
+          },
+          {
+            "ID": 8200200,
+            "Text": "Boosts fire damage negation"
+          },
+          {
+            "ID": 8200300,
+            "Text": "Boosts lightning damage negation"
+          },
+          {
+            "ID": 8200400,
+            "Text": "Boosts holy damage negation"
+          },
+          {
+            "ID": 8200500,
+            "Text": "Boosts magic, fire, lightning, and holy damage negation"
+          },
+          {
+            "ID": 8210000,
+            "Text": "Raises resistance to poison"
+          },
+          {
+            "ID": 8210100,
+            "Text": "Raises resistance to blood loss"
+          },
+          {
+            "ID": 8210200,
+            "Text": "Raises resistance to sleep"
+          },
+          {
+            "ID": 8210300,
+            "Text": "Raises resistance to death blight"
+          },
+          {
+            "ID": 8210400,
+            "Text": "Raises resistance to scarlet rot"
+          },
+          {
+            "ID": 8210500,
+            "Text": "Raises resistance to frost"
+          },
+          {
+            "ID": 8210600,
+            "Text": "Raises resistance to madness"
+          },
+          {
+            "ID": 8220000,
+            "Text": "Boosts guarding ability"
+          },
+          {
+            "ID": 8220001,
+            "Text": "Greatly boosts guarding ability"
+          },
+          {
+            "ID": 8220002,
+            "Text": "Vastly boosts guarding ability"
+          },
+          {
+            "ID": 8230000,
+            "Text": "Raises poise"
+          },
+          {
+            "ID": 8300000,
+            "Text": "Enhances attacks with two-handed weapons"
+          },
+          {
+            "ID": 8300100,
+            "Text": "Attacks more capable of breaking enemy stance when two-handing armament"
+          },
+          {
+            "ID": 8310000,
+            "Text": "Enhances left-handed light attacks when wielding two swords"
+          },
+          {
+            "ID": 8310100,
+            "Text": "Attacks more capable of breaking enemy stance when wielding two armaments"
+          },
+          {
+            "ID": 8320000,
+            "Text": "Enhances final hit of chain attacks"
+          },
+          {
+            "ID": 8320100,
+            "Text": "Enhances charge attacks"
+          },
+          {
+            "ID": 8320200,
+            "Text": "Enhances poise during strong attacks"
+          },
+          {
+            "ID": 8320300,
+            "Text": "Enhances jump attacks"
+          },
+          {
+            "ID": 8320400,
+            "Text": "Boosts damage negation upon landing charge attacks"
+          },
+          {
+            "ID": 8330000,
+            "Text": "Raises potency of sorceries"
+          },
+          {
+            "ID": 8330100,
+            "Text": "Raises potency of incantations"
+          },
+          {
+            "ID": 8330200,
+            "Text": "Enhances charged sorceries"
+          },
+          {
+            "ID": 8330300,
+            "Text": "Enhances charged incantations"
+          },
+          {
+            "ID": 8330400,
+            "Text": "Shortens spell casting time"
+          },
+          {
+            "ID": 8330500,
+            "Text": "Extends spell effect duration"
+          },
+          {
+            "ID": 8330600,
+            "Text": "Lowers FP consumed by sorceries and incantations"
+          },
+          {
+            "ID": 8330700,
+            "Text": "Dragon Communion incantations add anti-dragon effect to right hand armament"
+          },
+          {
+            "ID": 8330900,
+            "Text": "Boosts damage negation while casting sorceries and incantations"
+          },
+          {
+            "ID": 8340000,
+            "Text": "Raises attack power of arrows and bolts"
+          },
+          {
+            "ID": 8340100,
+            "Text": "Reduces damage drop-off for projectiles traveling long distances"
+          },
+          {
+            "ID": 8350000,
+            "Text": "Raises attack power of skills"
+          },
+          {
+            "ID": 8350100,
+            "Text": "Enhances charged skills"
+          },
+          {
+            "ID": 8350200,
+            "Text": "Lowers FP consumed by skills"
+          },
+          {
+            "ID": 8350300,
+            "Text": "Enhances poise during skill activation"
+          },
+          {
+            "ID": 8350400,
+            "Text": "Parry to dispel incoming sorceries and incantations, retaliating with golden power"
+          },
+          {
+            "ID": 8360000,
+            "Text": "Faster auto-charging for Ultimate Art during combat"
+          },
+          {
+            "ID": 8370000,
+            "Text": "Shortens Character Skill cooldown time"
+          },
+          {
+            "ID": 8380000,
+            "Text": "Enhances roars and breath attacks"
+          },
+          {
+            "ID": 8390000,
+            "Text": "Raises potency of throwing pots"
+          },
+          {
+            "ID": 8400000,
+            "Text": "Raises potency of items employing perfume "
+          },
+          {
+            "ID": 8410000,
+            "Text": "Longer invincibility windows during evasive maneuvers"
+          },
+          {
+            "ID": 8410100,
+            "Text": "Evasive maneuvers strike surroundings with lightning"
+          },
+          {
+            "ID": 8420000,
+            "Text": "Enhances guard counters"
+          },
+          {
+            "ID": 8420100,
+            "Text": "Guard counters trigger holy bursts"
+          },
+          {
+            "ID": 8420200,
+            "Text": "Guard counters summon a group of Those Lost in Death that attack enemies"
+          },
+          {
+            "ID": 8430000,
+            "Text": "Enhances counterattacks unique to thrusting weapons"
+          },
+          {
+            "ID": 8440000,
+            "Text": "Boosts HP restoration from flasks"
+          },
+          {
+            "ID": 8440100,
+            "Text": "Flask restores HP to self and nearby allies"
+          },
+          {
+            "ID": 8440200,
+            "Text": "Flask slowly restores HP and provides increased HP restoration"
+          },
+          {
+            "ID": 8450000,
+            "Text": "Produces magma at the starting point of surge sprint"
+          },
+          {
+            "ID": 8450100,
+            "Text": "Produces ice storm at the starting point of surge sprint"
+          },
+          {
+            "ID": 8460000,
+            "Text": "Become difficult to spot and silence footsteps while walking"
+          },
+          {
+            "ID": 8460100,
+            "Text": "Pillars of flame rise one after another around the caster while walking"
+          },
+          {
+            "ID": 8460200,
+            "Text": "Causes the yellow flame of frenzy to violently burst forth while walking"
+          },
+          {
+            "ID": 8460300,
+            "Text": "Unleashes wraiths that chase down foes while walking"
+          },
+          {
+            "ID": 8460400,
+            "Text": "Summons a dark cloud of stars overhead while walking. The cloud will release a violent deluge of star rain."
+          },
+          {
+            "ID": 8460500,
+            "Text": "Walking calls red lightning which strikes the vicinity"
+          },
+          {
+            "ID": 8500000,
+            "Text": "Increases runes obtained from defeated enemies"
+          },
+          {
+            "ID": 8510000,
+            "Text": "Raises likelihood of item discovery"
+          },
+          {
+            "ID": 8520000,
+            "Text": "Enemies become likely to attack nearby allies"
+          },
+          {
+            "ID": 8530000,
+            "Text": "Creates glintblades which automatically attack nearby foes at regular intervals"
+          },
+          {
+            "ID": 8530100,
+            "Text": "Creates glintblades which automatically attack nearby foes at regular intervals"
+          },
+          {
+            "ID": 8530200,
+            "Text": "Creates glintblades which automatically attack nearby foes at regular intervals"
+          },
+          {
+            "ID": 8540000,
+            "Text": "Slowly restores HP"
+          },
+          {
+            "ID": 8600100,
+            "Text": "Restores HP upon attacking enemies"
+          },
+          {
+            "ID": 8600200,
+            "Text": "Restores FP upon attacking enemies"
+          },
+          {
+            "ID": 8600300,
+            "Text": "On rare occasions, attacked enemies die instantly"
+          },
+          {
+            "ID": 8610000,
+            "Text": "Successive attacks restore HP"
+          },
+          {
+            "ID": 8610100,
+            "Text": "Successive attacks restore FP"
+          },
+          {
+            "ID": 8610200,
+            "Text": "Raises attack power with successive attacks"
+          },
+          {
+            "ID": 8610300,
+            "Text": "Hitting an enemy with a charged attack triggers a magic attack"
+          },
+          {
+            "ID": 8610400,
+            "Text": "Hitting an enemy with a charged attack triggers a fire attack"
+          },
+          {
+            "ID": 8610500,
+            "Text": "Hitting an enemy with a charged attack triggers a lightning attack"
+          },
+          {
+            "ID": 8610600,
+            "Text": "Hitting an enemy with a charged attack triggers a holy attack"
+          },
+          {
+            "ID": 8610700,
+            "Text": "Successive attacks boost damage negation once"
+          },
+          {
+            "ID": 8620000,
+            "Text": "Restores FP upon receiving damage"
+          },
+          {
+            "ID": 8620100,
+            "Text": "Boosts damage negation upon receiving damage"
+          },
+          {
+            "ID": 8630000,
+            "Text": "Restores HP upon defeating enemies"
+          },
+          {
+            "ID": 8630100,
+            "Text": "Restores FP upon defeating enemies"
+          },
+          {
+            "ID": 8630200,
+            "Text": "Attacks have a chance to unleash wraiths that chase down foes"
+          },
+          {
+            "ID": 8630300,
+            "Text": "Attacks have a chance to produce a mist that charms enemies"
+          },
+          {
+            "ID": 8630400,
+            "Text": "Attacks have a chance to summon vengeful spirits that chase down foes"
+          },
+          {
+            "ID": 8630500,
+            "Text": "Attacks have a chance to generate roiling lava"
+          },
+          {
+            "ID": 8630600,
+            "Text": "Attacks have a chance to release a mist of frost"
+          },
+          {
+            "ID": 8630700,
+            "Text": "Attacks have a chance to unleash a bolt of lightning"
+          },
+          {
+            "ID": 8630800,
+            "Text": "Attacks have a chance to generate golden shockwaves"
+          },
+          {
+            "ID": 8640000,
+            "Text": "Critical hits restore HP"
+          },
+          {
+            "ID": 8640100,
+            "Text": "Critical hits restore FP"
+          },
+          {
+            "ID": 8640200,
+            "Text": "Critical hits increase damage inflicted upon enemies"
+          },
+          {
+            "ID": 8640300,
+            "Text": "Critical hits with holy affinity create an image of Order"
+          },
+          {
+            "ID": 8640400,
+            "Text": "Critical hits with fire affinity spawn roiling lava"
+          },
+          {
+            "ID": 8640500,
+            "Text": "Critical hits with lightning affinity call down a bolt of lightning into armament"
+          },
+          {
+            "ID": 8640600,
+            "Text": "Critical hits with magic affinity create crystal shards"
+          },
+          {
+            "ID": 8640700,
+            "Text": "Critical hits with poison release poison mist"
+          },
+          {
+            "ID": 8640800,
+            "Text": "Critical hits with blood loss summon thorns of blood"
+          },
+          {
+            "ID": 8640900,
+            "Text": "Critical hits with scarlet rot release pest threads"
+          },
+          {
+            "ID": 8641000,
+            "Text": "Critical hits with frost cause an ice storm"
+          },
+          {
+            "ID": 8641100,
+            "Text": "Critical hits with madness launch a flame of frenzy"
+          },
+          {
+            "ID": 8641200,
+            "Text": "Critical hits with death blight strike surroundings with death lightning"
+          },
+          {
+            "ID": 8650000,
+            "Text": "Successful guards restore HP"
+          },
+          {
+            "ID": 8650100,
+            "Text": "Successful guards restore FP"
+          },
+          {
+            "ID": 8652000,
+            "Text": "Successful guarding enhances poise"
+          },
+          {
+            "ID": 8652100,
+            "Text": "Successful guarding enhances damage negation"
+          },
+          {
+            "ID": 8660000,
+            "Text": "Raises attack power when HP is low"
+          },
+          {
+            "ID": 8660101,
+            "Text": "Boosts damage negation when HP is low"
+          },
+          {
+            "ID": 8660200,
+            "Text": "Armament inflicts blood loss and gains physical attack power after performing a critical hit"
+          },
+          {
+            "ID": 8660300,
+            "Text": "At low HP, create holy ground, slowly restore HP, and improve damage negation"
+          },
+          {
+            "ID": 8660400,
+            "Text": "Critical hits restore all HP when HP is low"
+          },
+          {
+            "ID": 8670000,
+            "Text": "Raises attack power when HP is at maximum"
+          },
+          {
+            "ID": 8670101,
+            "Text": "Boosts damage negation when HP is at maximum"
+          },
+          {
+            "ID": 8690000,
+            "Text": "Creates a mist of poison when struck with poison"
+          },
+          {
+            "ID": 8690100,
+            "Text": "Unleashes a concentrated blast of Frenzied Flame from the eyes when struck with madness"
+          },
+          {
+            "ID": 8690200,
+            "Text": "Creates rot-inducing mist when struck with scarlet rot"
+          },
+          {
+            "ID": 8690300,
+            "Text": "Launches a mist of frost when struck with frost"
+          },
+          {
+            "ID": 8690400,
+            "Text": "Creates sleep-inducing mist when struck with sleep"
+          },
+          {
+            "ID": 8700000,
+            "Text": "Increases attack power when struck with poison"
+          },
+          {
+            "ID": 8710000,
+            "Text": "Increases attack power when struck with blood loss"
+          },
+          {
+            "ID": 8720000,
+            "Text": "Increases attack power when struck with sleep"
+          },
+          {
+            "ID": 8740000,
+            "Text": "Increases attack power when struck with frost"
+          },
+          {
+            "ID": 8750000,
+            "Text": "Increases attack power when struck with madness"
+          },
+          {
+            "ID": 8760000,
+            "Text": "Lowers maximum HP"
+          },
+          {
+            "ID": 8760100,
+            "Text": "Lowers maximum FP"
+          },
+          {
+            "ID": 8760200,
+            "Text": "Lowers maximum stamina"
+          },
+          {
+            "ID": 8761000,
+            "Text": "Increases physical damage taken"
+          },
+          {
+            "ID": 8761100,
+            "Text": "Lowers magic, fire, lightning, and holy damage negation"
+          },
+          {
+            "ID": 8762000,
+            "Text": "Lowers resistance to all ailments"
+          },
+          {
+            "ID": 8763000,
+            "Text": "Lowers HP restoration from flasks"
+          },
+          {
+            "ID": 8764000,
+            "Text": "Surge sprinting consumes more stamina"
+          },
+          {
+            "ID": 8765000,
+            "Text": "Reduces the charging speed of Ultimate Art gauge"
+          },
+          {
+            "ID": 8766000,
+            "Text": "Slowly lowers HP"
+          },
+          {
+            "ID": 8770000,
+            "Text": "More damage taken from the Night\u0027s tide"
+          },
+          {
+            "ID": 8771000,
+            "Text": "As each day draws to its end, damage taken increases"
+          },
+          {
+            "ID": 8800000,
+            "Text": "Evasions consume more stamina"
+          },
+          {
+            "ID": 8800100,
+            "Text": "Damage negation is impaired after evading"
+          },
+          {
+            "ID": 8800200,
+            "Text": "Evading repeatedly impairs damage negation"
+          },
+          {
+            "ID": 8801000,
+            "Text": "Using flask reduces damage negation"
+          },
+          {
+            "ID": 8801100,
+            "Text": "Using flask causes sleep buildup"
+          },
+          {
+            "ID": 8801200,
+            "Text": "Using flask causes madness buildup"
+          },
+          {
+            "ID": 8810000,
+            "Text": "Attack power reduced when below max HP"
+          },
+          {
+            "ID": 8810200,
+            "Text": "Reduced Ultimate Art gain when below max HP"
+          },
+          {
+            "ID": 8810300,
+            "Text": "Poison builds up when below max HP"
+          },
+          {
+            "ID": 8810400,
+            "Text": "Rot builds up when below max HP"
+          },
+          {
+            "ID": 8811000,
+            "Text": "Attack power reduced at max HP"
+          },
+          {
+            "ID": 8811200,
+            "Text": "Reduced Ultimate Art gain at max HP"
+          },
+          {
+            "ID": 8813100,
+            "Text": "Damage negation reduced at lower stamina"
+          },
+          {
+            "ID": 8821000,
+            "Text": "On rare occasions, attacks do less damage"
+          },
+          {
+            "ID": 8821100,
+            "Text": "Landed attacks afflict self with frost buildup"
+          },
+          {
+            "ID": 8821200,
+            "Text": "Landed attacks afflict self with blood loss buildup"
+          },
+          {
+            "ID": 8830000,
+            "Text": "Increases damage taken from ailments"
+          },
+          {
+            "ID": 8831000,
+            "Text": "Nearing death partly depletes Art gauge"
+          },
+          {
+            "ID": 8831100,
+            "Text": "Nearing death reduces flask by one"
+          },
+          {
+            "ID": 8831200,
+            "Text": "Nearing death reduces max HP for some time"
+          },
+          {
+            "ID": 8880000,
+            "Text": "Charge attacks produce ice storm.\nWeapon coated with frost."
+          },
+          {
+            "ID": 8880100,
+            "Text": "Charged slash produces a ring of light"
+          },
+          {
+            "ID": 8880200,
+            "Text": "Charge attacks produce black flames.\nWeapon coated with black flame."
+          },
+          {
+            "ID": 8880300,
+            "Text": "Charge attacks trigger phantom attack"
+          },
+          {
+            "ID": 8880400,
+            "Text": "Charged slash produces roaring flames"
+          },
+          {
+            "ID": 8881000,
+            "Text": "Charge attacks produce a golden shockwave.\nWeapon coated with holy."
+          },
+          {
+            "ID": 8881100,
+            "Text": "Charged strike produces magic projectiles"
+          },
+          {
+            "ID": 8881200,
+            "Text": "Charge attacks pull in enemies"
+          },
+          {
+            "ID": 8881300,
+            "Text": "Charged strike produces a shockwave"
+          },
+          {
+            "ID": 8881400,
+            "Text": "Charged strike triggers phantom attack"
+          },
+          {
+            "ID": 8881500,
+            "Text": "Charge attacks produce magma.\nWeapon coated with fire."
+          },
+          {
+            "ID": 8881600,
+            "Text": "Charged strike produces magic bubbles"
+          },
+          {
+            "ID": 8882000,
+            "Text": "Charged thrust triggers phantom attack"
+          },
+          {
+            "ID": 8882100,
+            "Text": "Charge attacks produce a bolt of lightning.\nWeapon coated with lightning."
+          },
+          {
+            "ID": 8882200,
+            "Text": "Charged thrust releases acid mist"
+          },
+          {
+            "ID": 8882300,
+            "Text": "Charged thrust releases pest threads"
+          },
+          {
+            "ID": 8882400,
+            "Text": "Charged thrust releases poison mist"
+          },
+          {
+            "ID": 8882500,
+            "Text": "Charge attacks release sleep-inducing mist.\nWeapon coated with sleep."
+          },
+          {
+            "ID": 8883000,
+            "Text": "Charge attacks create projectiles that inflict follow-up attacks"
+          },
+          {
+            "ID": 8883100,
+            "Text": "Precision-aimed shot produces a bolt of lightning from the point of impact"
+          },
+          {
+            "ID": 8883200,
+            "Text": "Precision-aimed shot produces poison mist from the point of impact"
+          },
+          {
+            "ID": 8883300,
+            "Text": "Precision-aimed shot produces rot-inducing mist from the point of impact"
+          },
+          {
+            "ID": 8883400,
+            "Text": "Precision-aimed shot releases a swarm of bloodflies from the point of impact"
+          },
+          {
+            "ID": 8884000,
+            "Text": "Increases damage negation for magic, fire, lightning, holy, and ailments by keeping shield held up"
+          },
+          {
+            "ID": 8884100,
+            "Text": "Become invincible for a moment by keeping shield held up"
+          },
+          {
+            "ID": 8884200,
+            "Text": "Slowly restores HP by keeping shield held up and creates a holy ground that enhances damage negation"
+          },
+          {
+            "ID": 8884300,
+            "Text": "Activates Endure to boost poise and damage negation when stance is broken"
+          },
+          {
+            "ID": 8885000,
+            "Text": "Using flask also restores FP"
+          },
+          {
+            "ID": 8885100,
+            "Text": "Failing in casting spell restores FP when FP is insufficient"
+          },
+          {
+            "ID": 8885200,
+            "Text": "Continued guarding gradually enhances potency of sorceries and incantations and casting speed"
+          },
+          {
+            "ID": 8920100,
+            "Text": "Enhances attack power of magic, fire, lightning, and holy affinities"
+          },
+          {
+            "ID": 8921400,
+            "Text": "Critical hits raise attack power"
+          },
+          {
+            "ID": 8960100,
+            "Text": "Strong attacks change to a different attack"
+          },
+          {
+            "ID": 8960200,
+            "Text": "Strong jump attacks produce a shockwave at the landing point"
+          },
+          {
+            "ID": 9021400,
+            "Text": "Skill activation adds attack power of magic or fire affinities"
+          },
+          {
+            "ID": 9030900,
+            "Text": "Attacks lower enemies\u0027 magic damage negation"
+          },
+          {
+            "ID": 9031000,
+            "Text": "Charge attacks produce waves of light"
+          },
+          {
+            "ID": 9031400,
+            "Text": "Restores HP upon defeating enemies"
+          },
+          {
+            "ID": 9031500,
+            "Text": "Raises attack power upon defeating enemies"
+          },
+          {
+            "ID": 9031700,
+            "Text": "Charge attacks heal all ailments and dispel all temporary effects"
+          },
+          {
+            "ID": 9040200,
+            "Text": "Attacking also wears down enemy HP for a moment afterwards"
+          },
+          {
+            "ID": 9040500,
+            "Text": "The first blow of consecutive attacks creates a gravitational wave that pulls in enemies when wielding two swords"
+          },
+          {
+            "ID": 9040800,
+            "Text": "Charge attacks cause a wave of gravitational force"
+          },
+          {
+            "ID": 9041000,
+            "Text": "Enhances all attributes upon defeating enemies. This effect accumulates."
+          },
+          {
+            "ID": 9060400,
+            "Text": "Strong jump attacks transform the wielder into a thundercloud that plunges down with a lightning-infused blade"
+          },
+          {
+            "ID": 9071000,
+            "Text": "Chance to instantly kill enemies attacked"
+          },
+          {
+            "ID": 9081000,
+            "Text": "Critical hits produce a burst of flame"
+          },
+          {
+            "ID": 9090200,
+            "Text": "Attacks after receiving damage partially recover HP"
+          },
+          {
+            "ID": 9111500,
+            "Text": "Charge attacks cause a holy shockwave"
+          },
+          {
+            "ID": 9122000,
+            "Text": "Restores HP upon defeating enemies"
+          },
+          {
+            "ID": 9130300,
+            "Text": "Attacks send forth a dark cloud of stars on rare occasions that lingers briefly before exploding"
+          },
+          {
+            "ID": 9150400,
+            "Text": "Charge attacks cause an earth-shaking shockwave"
+          },
+          {
+            "ID": 9151100,
+            "Text": "Attacks lower enemies\u0027 damage negation on rare occasions"
+          },
+          {
+            "ID": 9160900,
+            "Text": "Charged Skill activation adds attack power of lightning"
+          },
+          {
+            "ID": 9170100,
+            "Text": "Blood loss in vicinity increases attack power"
+          },
+          {
+            "ID": 9200600,
+            "Text": "Skill activation calls forth a barrage of flame pillars"
+          },
+          {
+            "ID": 9210600,
+            "Text": "Critical hits make the dragon spew flames"
+          },
+          {
+            "ID": 9230500,
+            "Text": "Charge attacks enhance attack power"
+          },
+          {
+            "ID": 9330900,
+            "Text": "Casting spells dispel incoming sorceries, using their power to retaliate with glintblades"
+          },
+          {
+            "ID": 9420000,
+            "Text": "Strong attack fires off a bundle of arrows"
+          },
+          {
+            "ID": 9990100,
+            "Text": "The Wylder\u0027s grief enhances strength and dexterity"
+          },
+          {
+            "ID": 9990200,
+            "Text": "The Guardian\u0027s grief enhances maximum HP and stamina"
+          },
+          {
+            "ID": 9990300,
+            "Text": "The Ironeye\u0027s grief enhances maximum stamina and dexterity"
+          },
+          {
+            "ID": 9990400,
+            "Text": "The Duchess\u0027 grief enhances dexterity and intelligence"
+          },
+          {
+            "ID": 9990500,
+            "Text": "The Raider\u0027s grief enhances maximum HP and strength"
+          },
+          {
+            "ID": 9990600,
+            "Text": "The Revenant\u0027s grief enhances faith and arcane"
+          },
+          {
+            "ID": 9990700,
+            "Text": "The Recluse\u0027s grief enhances maximum FP and intelligence"
+          },
+          {
+            "ID": 9990800,
+            "Text": "The Executor\u0027s grief enhances dexterity and arcane"
+          },
+          {
+            "ID": 18000000,
+            "Text": "Raises maximum HP"
+          },
+          {
+            "ID": 18010000,
+            "Text": "Raises maximum FP"
+          },
+          {
+            "ID": 18010100,
+            "Text": "Lowers FP consumption"
+          },
+          {
+            "ID": 18020000,
+            "Text": "Raises maximum stamina"
+          },
+          {
+            "ID": 18020200,
+            "Text": "Raises stamina recovery speed"
+          },
+          {
+            "ID": 18100000,
+            "Text": "Raises physical attack"
+          },
+          {
+            "ID": 18100500,
+            "Text": "Enhances attack power of magic, fire, lightning, and holy affinities"
+          },
+          {
+            "ID": 18120000,
+            "Text": "Attacks more likely to break stance of enemies"
+          },
+          {
+            "ID": 18200000,
+            "Text": "Boosts physical damage negation"
+          },
+          {
+            "ID": 18200500,
+            "Text": "Boosts magic, fire, lightning, and holy damage negation"
+          },
+          {
+            "ID": 18210700,
+            "Text": "Raises resistance to all ailments"
+          },
+          {
+            "ID": 18230000,
+            "Text": "Raises poise"
+          },
+          {
+            "ID": 18330103,
+            "Text": "Raises potency of sorceries and incantations"
+          },
+          {
+            "ID": 18330500,
+            "Text": "Extends spell effect duration"
+          },
+          {
+            "ID": 18330700,
+            "Text": "Dragon Communion incantations add anti-dragon effect to right hand armament"
+          },
+          {
+            "ID": 18350400,
+            "Text": "Parry to dispel incoming sorceries and incantations, retaliating with golden power"
+          },
+          {
+            "ID": 18420100,
+            "Text": "Guard counters trigger holy bursts"
+          },
+          {
+            "ID": 18420200,
+            "Text": "Activation summons a group of Those Lost in Death\nthat attack enemies"
+          },
+          {
+            "ID": 18430000,
+            "Text": "Enhances counterattacks unique to thrusting weapons"
+          },
+          {
+            "ID": 18440000,
+            "Text": "Boosts HP restoration from flasks"
+          },
+          {
+            "ID": 18500000,
+            "Text": "Increases number of runes obtained"
+          },
+          {
+            "ID": 18640000,
+            "Text": "Critical hits restore HP"
+          },
+          {
+            "ID": 18640100,
+            "Text": "Critical hits restore FP"
+          },
+          {
+            "ID": 18640200,
+            "Text": "Critical hits increase damage inflicted upon enemies"
+          },
+          {
+            "ID": 18650000,
+            "Text": "Successful guards restore HP"
+          },
+          {
+            "ID": 18650100,
+            "Text": "Successful guards restore FP"
+          },
+          {
+            "ID": 18660200,
+            "Text": "Armament inflicts blood loss after performing a critical hit"
+          },
+          {
+            "ID": 18660300,
+            "Text": "At low HP, create holy ground, slowly\nrestore HP, and improve defense"
+          },
+          {
+            "ID": 18700000,
+            "Text": "Poisoning or scarlet rot in vicinity continuously restores HP"
+          },
+          {
+            "ID": 18710000,
+            "Text": "Blood loss in vicinity increases attack power"
+          }
+        ],
+        "Version": 2,
+        "BigEndian": false,
+        "Unicode": true,
+        "Compression": 1
+      }
+    }
+  ]
+}

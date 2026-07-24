@@ -1,0 +1,1098 @@
+{
+  "Name": "Sumaries Permanent Buff",
+  "FmgWrappers": [
+    {
+      "Name": "PermanentBuffInfo.fmg",
+      "ID": 52,
+      "Fmg": {
+        "Name": "PermanentBuffInfo.fmg",
+        "Entries": [
+          {
+            "ID": 120300,
+            "Text": "Cheat death a single time"
+          },
+          {
+            "ID": 120301,
+            "Text": "Depleted until next contact with grace"
+          },
+          {
+            "ID": 1000000,
+            "Text": "A natural whetstone of high quality with a fine grain"
+          },
+          {
+            "ID": 1000001,
+            "Text": "A kernel of life that straddles the living and inanimate"
+          },
+          {
+            "ID": 1000002,
+            "Text": "Plant extract highly fit for repairing armaments"
+          },
+          {
+            "ID": 1000003,
+            "Text": "Last words of a scallywag apprentice"
+          },
+          {
+            "ID": 1000004,
+            "Text": "Altus flowers flush with nutrients and grace"
+          },
+          {
+            "ID": 1000005,
+            "Text": "A golden seed, found at the base of an illusory tree"
+          },
+          {
+            "ID": 1000006,
+            "Text": "A golden seed harboring a warm blessing"
+          },
+          {
+            "ID": 1000007,
+            "Text": "A crystallized form of the power of Night"
+          },
+          {
+            "ID": 1000008,
+            "Text": "A clear sign of the Nightlord\u0027s presence"
+          },
+          {
+            "ID": 1000009,
+            "Text": "A finely-crafted streamlined arrowhead"
+          },
+          {
+            "ID": 1000010,
+            "Text": "An invitation from the traitor"
+          },
+          {
+            "ID": 1000011,
+            "Text": "A fragment of the spear of Fulghor"
+          },
+          {
+            "ID": 1000012,
+            "Text": "A doll adored by a young child"
+          },
+          {
+            "ID": 1000013,
+            "Text": "A stone stake that opens a sealed-away lock"
+          },
+          {
+            "ID": 1000014,
+            "Text": "Annals detailing cursed weapons"
+          },
+          {
+            "ID": 1000015,
+            "Text": "A brooch imbued with potent magic"
+          },
+          {
+            "ID": 1000016,
+            "Text": "Blade fragment imbued with the power of Night"
+          },
+          {
+            "ID": 1000017,
+            "Text": "Power of Night that failed to acquire a host"
+          },
+          {
+            "ID": 1000018,
+            "Text": "An earring with a restored pin"
+          },
+          {
+            "ID": 1000019,
+            "Text": "Iron coins of a faraway land received from the Wylder"
+          },
+          {
+            "ID": 1000020,
+            "Text": "A hand-crafted charm that is somehow unsettling"
+          },
+          {
+            "ID": 1000021,
+            "Text": "A dubious ledger used by a merchant"
+          },
+          {
+            "ID": 1000022,
+            "Text": "A torn magic-warding braided cord"
+          },
+          {
+            "ID": 1000023,
+            "Text": null
+          },
+          {
+            "ID": 1000024,
+            "Text": "Necklace made from a thick rugged claw"
+          },
+          {
+            "ID": 1000025,
+            "Text": "A coin given by an all-or-nothing pirate "
+          },
+          {
+            "ID": 1000026,
+            "Text": "A medal adorning a doll resembling a young girl"
+          },
+          {
+            "ID": 1000027,
+            "Text": "Flatbread with a freshly baked aroma"
+          },
+          {
+            "ID": 1000028,
+            "Text": "Annals detailing cursed weapons"
+          },
+          {
+            "ID": 1000029,
+            "Text": null
+          },
+          {
+            "ID": 1000030,
+            "Text": "A scrap of paper with a note on the White Horn"
+          },
+          {
+            "ID": 1000031,
+            "Text": "An iron coin imbued with a small blessing"
+          },
+          {
+            "ID": 1000032,
+            "Text": "A cracked brooch bereft of its former magic"
+          },
+          {
+            "ID": 1000033,
+            "Text": "Small key featuring fine ornamentation"
+          },
+          {
+            "ID": 1000034,
+            "Text": "A scrap of paper detailing the \u0022New Night\u0022"
+          },
+          {
+            "ID": 1000035,
+            "Text": "A single earring belonging to the Wylder"
+          },
+          {
+            "ID": 1000036,
+            "Text": "A disturbing stone with a distinct lifelessness"
+          },
+          {
+            "ID": 1000100,
+            "Text": "An object found within the Primordial Nightlord"
+          },
+          {
+            "ID": 1000101,
+            "Text": "The qualities of the Nightlord"
+          },
+          {
+            "ID": 1000102,
+            "Text": "The qualities of the Nightlord"
+          },
+          {
+            "ID": 1000103,
+            "Text": "The qualities of the Nightlord"
+          },
+          {
+            "ID": 8000000,
+            "Text": "Maximum HP raised"
+          },
+          {
+            "ID": 8010000,
+            "Text": "Maximum FP raised"
+          },
+          {
+            "ID": 8010100,
+            "Text": "Lowers FP consumption"
+          },
+          {
+            "ID": 8020000,
+            "Text": "Maximum stamina raised"
+          },
+          {
+            "ID": 8020100,
+            "Text": "Lowers stamina consumption"
+          },
+          {
+            "ID": 8020200,
+            "Text": "Raises stamina recovery speed"
+          },
+          {
+            "ID": 8100000,
+            "Text": "Raises physical attack"
+          },
+          {
+            "ID": 8100500,
+            "Text": "Raises attacks of magic, fire, lightning, holy affinities"
+          },
+          {
+            "ID": 8100600,
+            "Text": "Raises attack power of slashing physical attacks"
+          },
+          {
+            "ID": 8100700,
+            "Text": "Raises attack power of striking physical attacks"
+          },
+          {
+            "ID": 8100800,
+            "Text": "Raises attack power of thrusting physical attacks"
+          },
+          {
+            "ID": 8100900,
+            "Text": "Raises attack power of standard physical attacks"
+          },
+          {
+            "ID": 8120000,
+            "Text": "Attacks more likely to break stance of enemies"
+          },
+          {
+            "ID": 8150000,
+            "Text": "Enhances attacks against blockers lifeforms born of falling stars"
+          },
+          {
+            "ID": 8150100,
+            "Text": "Enhances attacks against Those Who Live in Death"
+          },
+          {
+            "ID": 8150300,
+            "Text": "Enhances attacks against dragons"
+          },
+          {
+            "ID": 8160000,
+            "Text": "Raises attack power of daggers"
+          },
+          {
+            "ID": 8160100,
+            "Text": "Raises attack power of straight swords"
+          },
+          {
+            "ID": 8160200,
+            "Text": "Raises attack power of greatswords"
+          },
+          {
+            "ID": 8160300,
+            "Text": "Raises attack power of colossal swords"
+          },
+          {
+            "ID": 8160400,
+            "Text": "Raises attack power of curved swords"
+          },
+          {
+            "ID": 8160500,
+            "Text": "Raises attack power of curved greatswords"
+          },
+          {
+            "ID": 8160600,
+            "Text": "Raises attack power of katana"
+          },
+          {
+            "ID": 8160700,
+            "Text": "Raises attack power of twinblades"
+          },
+          {
+            "ID": 8160800,
+            "Text": "Raises attack power of thrusting swords"
+          },
+          {
+            "ID": 8160900,
+            "Text": "Raises attack power of heavy thrusting swords"
+          },
+          {
+            "ID": 8161000,
+            "Text": "Raises attack power of axes"
+          },
+          {
+            "ID": 8161100,
+            "Text": "Raises attack power of greataxes"
+          },
+          {
+            "ID": 8161200,
+            "Text": "Raises attack power of hammers"
+          },
+          {
+            "ID": 8161300,
+            "Text": "Raises attack power of great hammers"
+          },
+          {
+            "ID": 8161400,
+            "Text": "Raises attack power of flails"
+          },
+          {
+            "ID": 8161500,
+            "Text": "Raises attack power of spears"
+          },
+          {
+            "ID": 8161600,
+            "Text": "Raises attack power of pikes"
+          },
+          {
+            "ID": 8161700,
+            "Text": "Raises attack power of great spears"
+          },
+          {
+            "ID": 8161800,
+            "Text": "Raises attack power of halberds"
+          },
+          {
+            "ID": 8161900,
+            "Text": "Raises attack power of reapers"
+          },
+          {
+            "ID": 8162000,
+            "Text": "Raises attack power of fists"
+          },
+          {
+            "ID": 8162100,
+            "Text": "Raises attack power of claws"
+          },
+          {
+            "ID": 8162200,
+            "Text": "Raises attack power of whips"
+          },
+          {
+            "ID": 8162300,
+            "Text": "Raises attack power of colossal weapons"
+          },
+          {
+            "ID": 8162400,
+            "Text": "Raises attack power of bows"
+          },
+          {
+            "ID": 8200000,
+            "Text": "Boosts physical damage negation"
+          },
+          {
+            "ID": 8200500,
+            "Text": "Boosts magic, fire, lightning, and holy damage negation"
+          },
+          {
+            "ID": 8210700,
+            "Text": "Raises resistance to all ailments"
+          },
+          {
+            "ID": 8230000,
+            "Text": "Raises poise"
+          },
+          {
+            "ID": 8330103,
+            "Text": "Raises potency of sorceries and incantations"
+          },
+          {
+            "ID": 8330500,
+            "Text": "Extends spell effect duration"
+          },
+          {
+            "ID": 8330700,
+            "Text": "Dragon Communion incantations add anti-dragon effect to right hand armament"
+          },
+          {
+            "ID": 8330800,
+            "Text": "Boosts Stonedigger sorcery"
+          },
+          {
+            "ID": 8330900,
+            "Text": "Boosts Carian sword sorcery"
+          },
+          {
+            "ID": 8331000,
+            "Text": "Boosts Glintblade sorcery"
+          },
+          {
+            "ID": 8331100,
+            "Text": "Boosts invisibility sorcery"
+          },
+          {
+            "ID": 8331200,
+            "Text": "Boosts Crystalian sorcery"
+          },
+          {
+            "ID": 8331300,
+            "Text": "Boosts gravity sorcery"
+          },
+          {
+            "ID": 8331400,
+            "Text": "Boosts thorn sorcery"
+          },
+          {
+            "ID": 8331500,
+            "Text": "Boosts night sorcery"
+          },
+          {
+            "ID": 8331600,
+            "Text": "Boosts Fundamentalist incantations"
+          },
+          {
+            "ID": 8331700,
+            "Text": "Boosts Dragon Cult incantations"
+          },
+          {
+            "ID": 8331800,
+            "Text": "Boosts Giants\u0027 Flame incantations"
+          },
+          {
+            "ID": 8331900,
+            "Text": "Boosts godslayer incantations"
+          },
+          {
+            "ID": 8332000,
+            "Text": "Boosts bestial incantations"
+          },
+          {
+            "ID": 8332100,
+            "Text": "Boosts Frenzied Flame incantations"
+          },
+          {
+            "ID": 8332200,
+            "Text": "Boosts Dragon Communion incantations"
+          },
+          {
+            "ID": 8350100,
+            "Text": "Enhances charged skills"
+          },
+          {
+            "ID": 8350400,
+            "Text": "Parry to dispel incoming sorceries and incantations, retaliating with golden power"
+          },
+          {
+            "ID": 8360000,
+            "Text": "Faster auto-charging for Ultimate Art during combat"
+          },
+          {
+            "ID": 8370000,
+            "Text": "Shortens Character Skill cooldown time"
+          },
+          {
+            "ID": 8380000,
+            "Text": "Enhances roars and breath attacks"
+          },
+          {
+            "ID": 8390000,
+            "Text": "Raises potency of throwing pots"
+          },
+          {
+            "ID": 8400000,
+            "Text": "Raises potency of items employing perfume "
+          },
+          {
+            "ID": 8410000,
+            "Text": "Longer invincibility windows during evasive maneuvers"
+          },
+          {
+            "ID": 8410100,
+            "Text": "Evasive maneuvers strike surroundings with lightning"
+          },
+          {
+            "ID": 8420100,
+            "Text": "Guard counters trigger holy bursts"
+          },
+          {
+            "ID": 8420200,
+            "Text": "Activation summons a group of Those Lost in Death\nthat attack enemies"
+          },
+          {
+            "ID": 8430000,
+            "Text": "Enhances counterattacks unique to thrusting weapons"
+          },
+          {
+            "ID": 8440000,
+            "Text": "Boosts HP restoration from flasks"
+          },
+          {
+            "ID": 8440100,
+            "Text": "Flasks restore HP to self and nearby allies"
+          },
+          {
+            "ID": 8440200,
+            "Text": "Flask slowly restores HP and provides increased HP restoration"
+          },
+          {
+            "ID": 8450100,
+            "Text": "Produces ice storm at the starting point of surge sprint"
+          },
+          {
+            "ID": 8460000,
+            "Text": "Become difficult to spot and silence footsteps while walking"
+          },
+          {
+            "ID": 8460200,
+            "Text": "Causes the yellow flame of frenzy to\nviolently burst forth while walking"
+          },
+          {
+            "ID": 8460400,
+            "Text": "Summons a dark cloud of stars overhead while walking.\nThe cloud will release a violent deluge of star rain."
+          },
+          {
+            "ID": 8500000,
+            "Text": "Increases number of runes obtained"
+          },
+          {
+            "ID": 8500100,
+            "Text": "Gain 10000 runes"
+          },
+          {
+            "ID": 8500101,
+            "Text": "Gain 20000 runes"
+          },
+          {
+            "ID": 8500102,
+            "Text": "Gain 30000 runes"
+          },
+          {
+            "ID": 8530200,
+            "Text": "Creates glintblades which automatically attack nearby foes\nat regular intervals"
+          },
+          {
+            "ID": 8600101,
+            "Text": "Restores HP upon attacking enemies with a dagger"
+          },
+          {
+            "ID": 8600102,
+            "Text": "Restores HP upon attacking enemies with a straight sword"
+          },
+          {
+            "ID": 8600103,
+            "Text": "Restores HP upon attacking enemies with a greatsword"
+          },
+          {
+            "ID": 8600104,
+            "Text": "Restores HP upon attacking enemies with a colossal sword"
+          },
+          {
+            "ID": 8600105,
+            "Text": "Restores HP upon attacking enemies with a curved sword"
+          },
+          {
+            "ID": 8600106,
+            "Text": "Restores HP upon attacking enemies with a curved greatsword"
+          },
+          {
+            "ID": 8600107,
+            "Text": "Restores HP upon attacking enemies with a katana"
+          },
+          {
+            "ID": 8600108,
+            "Text": "Restores HP upon attacking enemies with a twinblade"
+          },
+          {
+            "ID": 8600109,
+            "Text": "Restores HP upon attacking enemies with a thrusting sword"
+          },
+          {
+            "ID": 8600110,
+            "Text": "Restores HP upon attacking enemies with a heavy thrusting sword"
+          },
+          {
+            "ID": 8600111,
+            "Text": "Restores HP upon attacking enemies with an axe"
+          },
+          {
+            "ID": 8600112,
+            "Text": "Restores HP upon attacking enemies with a greataxe"
+          },
+          {
+            "ID": 8600113,
+            "Text": "Restores HP upon attacking enemies with a hammer"
+          },
+          {
+            "ID": 8600114,
+            "Text": "Restores HP upon attacking enemies with a great Hammer"
+          },
+          {
+            "ID": 8600115,
+            "Text": "Restores HP upon attacking enemies with a flail"
+          },
+          {
+            "ID": 8600116,
+            "Text": "Restores HP upon attacking enemies with a spear"
+          },
+          {
+            "ID": 8600117,
+            "Text": "Restores HP upon attacking enemies with a pike"
+          },
+          {
+            "ID": 8600118,
+            "Text": "Restores HP upon attacking enemies with a great spear"
+          },
+          {
+            "ID": 8600119,
+            "Text": "Restores HP upon attacking enemies with a halberd"
+          },
+          {
+            "ID": 8600120,
+            "Text": "Restores HP upon attacking enemies with a reaper"
+          },
+          {
+            "ID": 8600121,
+            "Text": "Restores HP upon attacking enemies with a fist"
+          },
+          {
+            "ID": 8600122,
+            "Text": "Restores HP upon attacking enemies with a claw"
+          },
+          {
+            "ID": 8600123,
+            "Text": "Restores HP upon attacking enemies with a whip"
+          },
+          {
+            "ID": 8600124,
+            "Text": "Restores HP upon attacking enemies with a colossal weapon"
+          },
+          {
+            "ID": 8600125,
+            "Text": "Restores HP upon attacking enemies with a bow"
+          },
+          {
+            "ID": 8600201,
+            "Text": "Restores FP upon attacking enemies with a dagger"
+          },
+          {
+            "ID": 8600202,
+            "Text": "Restores FP upon attacking enemies with a straight sword"
+          },
+          {
+            "ID": 8600203,
+            "Text": "Restores FP upon attacking enemies with a greatsword"
+          },
+          {
+            "ID": 8600204,
+            "Text": "Restores FP upon attacking enemies with a colossal sword"
+          },
+          {
+            "ID": 8600205,
+            "Text": "Restores FP upon attacking enemies with a curved sword"
+          },
+          {
+            "ID": 8600206,
+            "Text": "Restores FP upon attacking enemies with a curved greatsword"
+          },
+          {
+            "ID": 8600207,
+            "Text": "Restores FP upon attacking enemies with a katana"
+          },
+          {
+            "ID": 8600208,
+            "Text": "Restores FP upon attacking enemies with a twinblade"
+          },
+          {
+            "ID": 8600209,
+            "Text": "Restores FP upon attacking enemies with a thrusting sword"
+          },
+          {
+            "ID": 8600210,
+            "Text": "Restores FP upon attacking enemies with a heavy thrusting sword"
+          },
+          {
+            "ID": 8600211,
+            "Text": "Restores FP upon attacking enemies with an axe"
+          },
+          {
+            "ID": 8600212,
+            "Text": "Restores FP upon attacking enemies with a greataxe"
+          },
+          {
+            "ID": 8600213,
+            "Text": "Restores FP upon attacking enemies with a hammer"
+          },
+          {
+            "ID": 8600214,
+            "Text": "Restores FP upon attacking enemies with a great hammer"
+          },
+          {
+            "ID": 8600215,
+            "Text": "Restores FP upon attacking enemies with a flail"
+          },
+          {
+            "ID": 8600216,
+            "Text": "Restores FP upon attacking enemies with a spear"
+          },
+          {
+            "ID": 8600217,
+            "Text": "Restores FP upon attacking enemies with a pike"
+          },
+          {
+            "ID": 8600218,
+            "Text": "Restores FP upon attacking enemies with a great spear"
+          },
+          {
+            "ID": 8600219,
+            "Text": "Restores FP upon attacking enemies with a halberd"
+          },
+          {
+            "ID": 8600220,
+            "Text": "Restores FP upon attacking enemies with a reaper"
+          },
+          {
+            "ID": 8600221,
+            "Text": "Restores FP upon attacking enemies with a fist"
+          },
+          {
+            "ID": 8600222,
+            "Text": "Restores FP upon attacking enemies with a claw"
+          },
+          {
+            "ID": 8600223,
+            "Text": "Restores FP upon attacking enemies with a whip"
+          },
+          {
+            "ID": 8600224,
+            "Text": "Restores FP upon attacking enemies with a colossal weapon"
+          },
+          {
+            "ID": 8600225,
+            "Text": "Restores FP upon attacking enemies with a bow"
+          },
+          {
+            "ID": 8600300,
+            "Text": "Attacked enemies die instantly on rare occasions"
+          },
+          {
+            "ID": 8610000,
+            "Text": "Successive attacks restore HP"
+          },
+          {
+            "ID": 8610100,
+            "Text": "Successive attacks restore FP"
+          },
+          {
+            "ID": 8610200,
+            "Text": "Raises attack power with successive attacks"
+          },
+          {
+            "ID": 8640000,
+            "Text": "Critical hits restore HP"
+          },
+          {
+            "ID": 8640100,
+            "Text": "Critical hits restore FP"
+          },
+          {
+            "ID": 8640200,
+            "Text": "Critical hits increase damage inflicted upon the same enemy"
+          },
+          {
+            "ID": 8650000,
+            "Text": "Successful guards restore HP"
+          },
+          {
+            "ID": 8650100,
+            "Text": "Successful guards restore FP"
+          },
+          {
+            "ID": 8660200,
+            "Text": "Armament inflicts blood loss and gains physical attack power after performing a critical hit"
+          },
+          {
+            "ID": 8660300,
+            "Text": "At low HP, create holy ground, slowly\nrestore HP, and improve defense"
+          },
+          {
+            "ID": 8660400,
+            "Text": "Critical hits restore all HP when HP is low"
+          },
+          {
+            "ID": 8680000,
+            "Text": "Increases attack power and defense for the caster and nearby allies"
+          },
+          {
+            "ID": 8680100,
+            "Text": "Enhances physical and fire-affinity attack power"
+          },
+          {
+            "ID": 8680200,
+            "Text": "Raises attack deflection and resistance to all ailments but reduces lightning damage negation"
+          },
+          {
+            "ID": 8680300,
+            "Text": "Boosts sorceries of those within a sigil"
+          },
+          {
+            "ID": 8700000,
+            "Text": "Poisoning or scarlet rot in vicinity continuously restores HP"
+          },
+          {
+            "ID": 8710000,
+            "Text": "Nearby blood loss increases attack power"
+          },
+          {
+            "ID": 8970000,
+            "Text": "Newly found Sites of Grace raise attack power"
+          },
+          {
+            "ID": 8970001,
+            "Text": null
+          },
+          {
+            "ID": 8970002,
+            "Text": null
+          },
+          {
+            "ID": 8970003,
+            "Text": null
+          },
+          {
+            "ID": 8970004,
+            "Text": null
+          },
+          {
+            "ID": 8970005,
+            "Text": null
+          },
+          {
+            "ID": 8970006,
+            "Text": null
+          },
+          {
+            "ID": 8970007,
+            "Text": null
+          },
+          {
+            "ID": 8970008,
+            "Text": null
+          },
+          {
+            "ID": 8970009,
+            "Text": null
+          },
+          {
+            "ID": 8970010,
+            "Text": "Attacks obtain a great amount of runes from enemies on rare occasions"
+          },
+          {
+            "ID": 8970011,
+            "Text": null
+          },
+          {
+            "ID": 8970012,
+            "Text": null
+          },
+          {
+            "ID": 8970013,
+            "Text": null
+          },
+          {
+            "ID": 8970014,
+            "Text": null
+          },
+          {
+            "ID": 8970015,
+            "Text": null
+          },
+          {
+            "ID": 8970016,
+            "Text": null
+          },
+          {
+            "ID": 8970017,
+            "Text": null
+          },
+          {
+            "ID": 8970018,
+            "Text": null
+          },
+          {
+            "ID": 8970019,
+            "Text": null
+          },
+          {
+            "ID": 8970020,
+            "Text": "Using flask also restores FP"
+          },
+          {
+            "ID": 8970021,
+            "Text": null
+          },
+          {
+            "ID": 8970022,
+            "Text": null
+          },
+          {
+            "ID": 8970023,
+            "Text": null
+          },
+          {
+            "ID": 8970024,
+            "Text": null
+          },
+          {
+            "ID": 8970025,
+            "Text": null
+          },
+          {
+            "ID": 8970026,
+            "Text": null
+          },
+          {
+            "ID": 8970027,
+            "Text": null
+          },
+          {
+            "ID": 8970028,
+            "Text": null
+          },
+          {
+            "ID": 8970029,
+            "Text": null
+          },
+          {
+            "ID": 8970030,
+            "Text": "Enhances attack power depending on runes in possession"
+          },
+          {
+            "ID": 9990000,
+            "Text": "Faster auto-charging for Ultimate Art during combat"
+          },
+          {
+            "ID": 9990001,
+            "Text": null
+          },
+          {
+            "ID": 9990002,
+            "Text": null
+          },
+          {
+            "ID": 9990003,
+            "Text": null
+          },
+          {
+            "ID": 9990004,
+            "Text": null
+          },
+          {
+            "ID": 9990005,
+            "Text": null
+          },
+          {
+            "ID": 9990006,
+            "Text": null
+          },
+          {
+            "ID": 9990007,
+            "Text": null
+          },
+          {
+            "ID": 9990008,
+            "Text": null
+          },
+          {
+            "ID": 9990009,
+            "Text": null
+          },
+          {
+            "ID": 9990010,
+            "Text": "Rise from near-death, unaided, a single time and become\nmore powerful for a short time"
+          },
+          {
+            "ID": 9990011,
+            "Text": null
+          },
+          {
+            "ID": 9990012,
+            "Text": null
+          },
+          {
+            "ID": 9990013,
+            "Text": null
+          },
+          {
+            "ID": 9990014,
+            "Text": null
+          },
+          {
+            "ID": 9990015,
+            "Text": null
+          },
+          {
+            "ID": 9990016,
+            "Text": null
+          },
+          {
+            "ID": 9990017,
+            "Text": null
+          },
+          {
+            "ID": 9990018,
+            "Text": null
+          },
+          {
+            "ID": 9990019,
+            "Text": null
+          },
+          {
+            "ID": 9990020,
+            "Text": "Nullifies scarlet rot and increases max HP. Attacks after receiving damage partially recover HP."
+          },
+          {
+            "ID": 9990021,
+            "Text": null
+          },
+          {
+            "ID": 9990022,
+            "Text": null
+          },
+          {
+            "ID": 9990023,
+            "Text": null
+          },
+          {
+            "ID": 9990024,
+            "Text": null
+          },
+          {
+            "ID": 9990025,
+            "Text": null
+          },
+          {
+            "ID": 9990026,
+            "Text": null
+          },
+          {
+            "ID": 9990027,
+            "Text": null
+          },
+          {
+            "ID": 9990028,
+            "Text": null
+          },
+          {
+            "ID": 9990029,
+            "Text": null
+          },
+          {
+            "ID": 9990030,
+            "Text": "Halves frostbite damage and frost buildup.\nNearby frostbite boosts attack."
+          },
+          {
+            "ID": 9990031,
+            "Text": "Reduces damage caused by frostbite, as well as frost accumulation"
+          },
+          {
+            "ID": 9990032,
+            "Text": "Adds anti-dragon effect"
+          },
+          {
+            "ID": 9990033,
+            "Text": "Slows frost accumulation and adds anti-dragon effect"
+          },
+          {
+            "ID": 9990034,
+            "Text": "Slightly slows frost accumulation"
+          },
+          {
+            "ID": 9990035,
+            "Text": null
+          },
+          {
+            "ID": 9990036,
+            "Text": null
+          },
+          {
+            "ID": 9990037,
+            "Text": null
+          },
+          {
+            "ID": 9990038,
+            "Text": null
+          },
+          {
+            "ID": 9990039,
+            "Text": null
+          },
+          {
+            "ID": 9990040,
+            "Text": "Increases damage taken"
+          }
+        ],
+        "Version": 2,
+        "BigEndian": false,
+        "Unicode": true,
+        "Compression": 1
+      }
+    }
+  ]
+}

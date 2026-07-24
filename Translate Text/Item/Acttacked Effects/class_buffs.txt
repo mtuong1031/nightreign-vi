@@ -1,0 +1,96 @@
+[Wylder] Character Skill inflicts Blood Loss
+[Guardian] Character Skill Boosts Damage Negation of Nearby Allies
+[Ironeye] Character Skill Inflicts Heavy Poison Damage on Poisoned Enemies
+[Duchess] Use Character Skill for Brief Invulnerability
+[Raider] Hit With Character Skill to Reduce Enemy Attack Power
+[Revenant] Increased Max FP upon Ability Activation
+[Recluse] Collect Affinity Residues to Negate Affinity
+[Executor] Slowly Restore HP upon Ability Activation
+[Wylder] Improved Mind, Reduced Vigor
+[Wylder] Improved Intelligence and Faith, Reduced Strength and Dexterity
+[Guardian] Improved Strength and Dexterity, Reduced Vigor
+[Guardian] Improved Mind and Faith, Reduced Vigor
+[Ironeye] Improved Arcane, Reduced Dexterity
+[Ironeye] Improved Vigor and Strength, Reduced Dexterity
+[Duchess] Improved Vigor and Strength, Reduced Mind
+[Duchess] Improved Mind and Faith, Reduced Intelligence
+[Raider] Improved Mind and Intelligence, Reduced Vigor and Endurance
+[Raider] Improved Arcane, Reduced Vigor
+[Revenant] Improved Vigor and Endurance, Reduced Mind
+[Revenant] Improved Strength, Reduced Faith
+[Recluse] Improved Vigor, Endurance, and Dexterity, Reduced Intelligence and Faith
+[Recluse] Improved Intelligence and Faith, Reduced Mind
+[Executor] Improved Vigor and Endurance, Reduced Arcane
+[Executor] Improved Dexterity and Arcane, Reduced Vigor
+[Guardian] Improved Character Skill range
+[Wylder] Art activation spreads fire in area
+[Duchess] Reprise events upon nearby enemies by landing the final blow of a chain attack with dagger
+[Raider] Character Skill damage up, damage negation
+impaired during use
+[Revenant] Expend own HP to fully heal nearby allies
+when activating Art
+[Guardian] Increased duration for Character Skill
+[Guardian] Damage negation for allies improved when
+using Ultimate Art
+[Revenant] Trigger ghostflame explosion during
+Ultimate Art activation
+[Guardian] Restores allies' HP when Character Skill
+is used
+[Wylder] Character Skill inflicts Blood Loss
+[Guardian] Creates whirlwind when charging halberd
+attacks
+[Executor] Roaring restores HP while Art is active
+[Guardian] Character Skill inflicts Holy damage
+[Guardian] Slowly restores nearby allies' HP
+while Art is active
+[Wylder] Standard attacks enhanced with fiery
+follow-ups when using Character Skill (greatsword only)
+[Wylder] Impaired damage negation, improved attack
+power & stamina after Art activation
+[Revenant] Strengthens family and allies when Ultimate Art is activated
+[Raider] Damage taken while using Character Skill
+improves attack power and stamina
+[Wylder] Reduced cooldown time for Character Skill
+[Duchess] Become difficult to spot and silence
+footsteps after landing critical from behind
+[Wylder] Improved attack power
+when Character Skill is activated
+[Wylder] Art gauge greatly filled when ability is
+activated
+[Duchess] Defeating enemies while Art is active ups
+attack power
+[Recluse] Collecting affinity residue activates
+Terra Magica
+[Recluse] Suffer blood loss and increase attack
+power upon Art activation
+[Wylder] Improved attack power when ability is
+activated
+[Wylder] +1 additional Character Skill use
+[Guardian] Become the target of enemy aggression
+when ability is activated
+[Guardian] Successful guards send out shockwaves while
+ability is active
+[Duchess] Duration of Ultimate Art extended
+[Raider] Permanently increase attack power when
+performing Character Skill's final attack
+[Recluse] Extends duration of blood sigils
+[Recluse] Collecting 4 Affinity Residues Improves
+Affinity Attack Power
+[Recluse] Activating Ultimate Art raises Max HP
+[Executor] Attack power up while Ultimate Art is
+active
+[Executor] Improves effect of ability but lowers
+resistance to status ailments
+[Executor] Character Skill Boosts Attack but Lowers Damage Negation While Attacking
+[Executor] While Character Skill is active,
+unlocking use of cursed sword restores HP
+[Ironeye] Art Charge Activation Adds Poison Effect
+[Ironeye] Boosts thrusting counterattacks after executing Art
+[Revenant] Power up while fighting alongside family
+[Ironeye] +1 additional Character Skill use
+[Ironeye] Extends duration of weak point
+[Duchess] Improved Character Skill Attack Power
+[Duchess] Character Skill inflicts sleep upon
+enemies
+[Raider] Duration of Ultimate Art extended
+[Revenant] Ability activation chance increased

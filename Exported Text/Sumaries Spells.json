@@ -1,0 +1,4930 @@
+{
+  "Name": "Sumaries Spells",
+  "FmgWrappers": [
+    {
+      "Name": "MagicInfo.fmg",
+      "ID": 28,
+      "Fmg": {
+        "Name": "MagicInfo.fmg",
+        "Entries": [
+          {
+            "ID": 4000,
+            "Text": "Launches magical projectiles at foes.\nThis sorcery can be cast repeatedly and while in motion."
+          },
+          {
+            "ID": 4001,
+            "Text": "Launches large magical projectiles at foes.\nThis sorcery can be cast repeatedly and while in motion."
+          },
+          {
+            "ID": 4002,
+            "Text": null
+          },
+          {
+            "ID": 4003,
+            "Text": null
+          },
+          {
+            "ID": 4004,
+            "Text": null
+          },
+          {
+            "ID": 4005,
+            "Text": null
+          },
+          {
+            "ID": 4006,
+            "Text": null
+          },
+          {
+            "ID": 4007,
+            "Text": null
+          },
+          {
+            "ID": 4008,
+            "Text": null
+          },
+          {
+            "ID": 4009,
+            "Text": null
+          },
+          {
+            "ID": 4010,
+            "Text": "Launches swift magical projectiles at foes.\nThis sorcery can be used without delay after performing another action."
+          },
+          {
+            "ID": 4011,
+            "Text": null
+          },
+          {
+            "ID": 4012,
+            "Text": null
+          },
+          {
+            "ID": 4013,
+            "Text": null
+          },
+          {
+            "ID": 4014,
+            "Text": null
+          },
+          {
+            "ID": 4015,
+            "Text": null
+          },
+          {
+            "ID": 4016,
+            "Text": null
+          },
+          {
+            "ID": 4017,
+            "Text": null
+          },
+          {
+            "ID": 4018,
+            "Text": null
+          },
+          {
+            "ID": 4019,
+            "Text": null
+          },
+          {
+            "ID": 4020,
+            "Text": "Fires a magical comet.\nThis sorcery can be cast repeatedly and while in motion. Charging enhances potency."
+          },
+          {
+            "ID": 4021,
+            "Text": "Fires a great magical comet.\nThis sorcery can be cast repeatedly and while in motion. Charging enhances potency."
+          },
+          {
+            "ID": 4022,
+            "Text": null
+          },
+          {
+            "ID": 4023,
+            "Text": null
+          },
+          {
+            "ID": 4024,
+            "Text": null
+          },
+          {
+            "ID": 4025,
+            "Text": null
+          },
+          {
+            "ID": 4026,
+            "Text": null
+          },
+          {
+            "ID": 4027,
+            "Text": null
+          },
+          {
+            "ID": 4028,
+            "Text": null
+          },
+          {
+            "ID": 4029,
+            "Text": null
+          },
+          {
+            "ID": 4030,
+            "Text": "Fires twin projectiles that form a spiral as they travel. This sorcery can be cast repeatedly and while in motion.\nCharging enhances potency."
+          },
+          {
+            "ID": 4031,
+            "Text": null
+          },
+          {
+            "ID": 4032,
+            "Text": null
+          },
+          {
+            "ID": 4033,
+            "Text": null
+          },
+          {
+            "ID": 4034,
+            "Text": null
+          },
+          {
+            "ID": 4035,
+            "Text": null
+          },
+          {
+            "ID": 4036,
+            "Text": null
+          },
+          {
+            "ID": 4037,
+            "Text": null
+          },
+          {
+            "ID": 4038,
+            "Text": null
+          },
+          {
+            "ID": 4039,
+            "Text": null
+          },
+          {
+            "ID": 4040,
+            "Text": "Fires three magic shooting stars.\nThis sorcery can be cast while in motion. Charging enhances potency."
+          },
+          {
+            "ID": 4041,
+            "Text": null
+          },
+          {
+            "ID": 4042,
+            "Text": null
+          },
+          {
+            "ID": 4043,
+            "Text": null
+          },
+          {
+            "ID": 4044,
+            "Text": null
+          },
+          {
+            "ID": 4045,
+            "Text": null
+          },
+          {
+            "ID": 4046,
+            "Text": null
+          },
+          {
+            "ID": 4047,
+            "Text": null
+          },
+          {
+            "ID": 4048,
+            "Text": null
+          },
+          {
+            "ID": 4049,
+            "Text": null
+          },
+          {
+            "ID": 4050,
+            "Text": "Fires six magic shooting stars.\nThis sorcery can be cast while in motion. Charging enhances potency."
+          },
+          {
+            "ID": 4051,
+            "Text": null
+          },
+          {
+            "ID": 4052,
+            "Text": null
+          },
+          {
+            "ID": 4053,
+            "Text": null
+          },
+          {
+            "ID": 4054,
+            "Text": null
+          },
+          {
+            "ID": 4055,
+            "Text": null
+          },
+          {
+            "ID": 4056,
+            "Text": null
+          },
+          {
+            "ID": 4057,
+            "Text": null
+          },
+          {
+            "ID": 4058,
+            "Text": null
+          },
+          {
+            "ID": 4059,
+            "Text": null
+          },
+          {
+            "ID": 4060,
+            "Text": "Fires a volley of glintstone crystal shards.\nCharging increases potency."
+          },
+          {
+            "ID": 4061,
+            "Text": null
+          },
+          {
+            "ID": 4062,
+            "Text": null
+          },
+          {
+            "ID": 4063,
+            "Text": null
+          },
+          {
+            "ID": 4064,
+            "Text": null
+          },
+          {
+            "ID": 4065,
+            "Text": null
+          },
+          {
+            "ID": 4066,
+            "Text": null
+          },
+          {
+            "ID": 4067,
+            "Text": null
+          },
+          {
+            "ID": 4068,
+            "Text": null
+          },
+          {
+            "ID": 4069,
+            "Text": null
+          },
+          {
+            "ID": 4070,
+            "Text": "Fires a horizontal arc of magic that spreads outward.\nThis sorcery can be cast repeatedly and while in motion."
+          },
+          {
+            "ID": 4071,
+            "Text": null
+          },
+          {
+            "ID": 4072,
+            "Text": null
+          },
+          {
+            "ID": 4073,
+            "Text": null
+          },
+          {
+            "ID": 4074,
+            "Text": null
+          },
+          {
+            "ID": 4075,
+            "Text": null
+          },
+          {
+            "ID": 4076,
+            "Text": null
+          },
+          {
+            "ID": 4077,
+            "Text": null
+          },
+          {
+            "ID": 4078,
+            "Text": null
+          },
+          {
+            "ID": 4079,
+            "Text": null
+          },
+          {
+            "ID": 4080,
+            "Text": "Lobs an explosive magic projectile that flies in an arc.\nCharging enhances potency."
+          },
+          {
+            "ID": 4081,
+            "Text": null
+          },
+          {
+            "ID": 4082,
+            "Text": null
+          },
+          {
+            "ID": 4083,
+            "Text": null
+          },
+          {
+            "ID": 4084,
+            "Text": null
+          },
+          {
+            "ID": 4085,
+            "Text": null
+          },
+          {
+            "ID": 4086,
+            "Text": null
+          },
+          {
+            "ID": 4087,
+            "Text": null
+          },
+          {
+            "ID": 4088,
+            "Text": null
+          },
+          {
+            "ID": 4089,
+            "Text": null
+          },
+          {
+            "ID": 4090,
+            "Text": "Fires a burst of glintstone crystal shards.\nThis sorcery can be cast repeatedly and while in motion. Charging increases potency."
+          },
+          {
+            "ID": 4091,
+            "Text": null
+          },
+          {
+            "ID": 4092,
+            "Text": null
+          },
+          {
+            "ID": 4093,
+            "Text": null
+          },
+          {
+            "ID": 4094,
+            "Text": null
+          },
+          {
+            "ID": 4095,
+            "Text": null
+          },
+          {
+            "ID": 4096,
+            "Text": null
+          },
+          {
+            "ID": 4097,
+            "Text": null
+          },
+          {
+            "ID": 4098,
+            "Text": null
+          },
+          {
+            "ID": 4099,
+            "Text": null
+          },
+          {
+            "ID": 4100,
+            "Text": "Pierce the ground and create a magical shockwave.\nAllows one follow-up attack."
+          },
+          {
+            "ID": 4101,
+            "Text": null
+          },
+          {
+            "ID": 4102,
+            "Text": null
+          },
+          {
+            "ID": 4103,
+            "Text": null
+          },
+          {
+            "ID": 4104,
+            "Text": null
+          },
+          {
+            "ID": 4105,
+            "Text": null
+          },
+          {
+            "ID": 4106,
+            "Text": null
+          },
+          {
+            "ID": 4107,
+            "Text": null
+          },
+          {
+            "ID": 4108,
+            "Text": null
+          },
+          {
+            "ID": 4109,
+            "Text": null
+          },
+          {
+            "ID": 4110,
+            "Text": "Pierce the ground and create a massive magical shockwave.\nHold to keep a magic ferrule oriented forwards that can be smashed into enemies."
+          },
+          {
+            "ID": 4111,
+            "Text": null
+          },
+          {
+            "ID": 4112,
+            "Text": null
+          },
+          {
+            "ID": 4113,
+            "Text": null
+          },
+          {
+            "ID": 4114,
+            "Text": null
+          },
+          {
+            "ID": 4115,
+            "Text": null
+          },
+          {
+            "ID": 4116,
+            "Text": null
+          },
+          {
+            "ID": 4117,
+            "Text": null
+          },
+          {
+            "ID": 4118,
+            "Text": null
+          },
+          {
+            "ID": 4119,
+            "Text": null
+          },
+          {
+            "ID": 4120,
+            "Text": "Creates a magical greathammer and slams it down.\nAllows one follow-up attack."
+          },
+          {
+            "ID": 4121,
+            "Text": null
+          },
+          {
+            "ID": 4122,
+            "Text": null
+          },
+          {
+            "ID": 4123,
+            "Text": null
+          },
+          {
+            "ID": 4124,
+            "Text": null
+          },
+          {
+            "ID": 4125,
+            "Text": null
+          },
+          {
+            "ID": 4126,
+            "Text": null
+          },
+          {
+            "ID": 4127,
+            "Text": null
+          },
+          {
+            "ID": 4128,
+            "Text": null
+          },
+          {
+            "ID": 4129,
+            "Text": null
+          },
+          {
+            "ID": 4130,
+            "Text": "Draws an academy sigil upon the ground, boosting the magic attacks of those within."
+          },
+          {
+            "ID": 4131,
+            "Text": null
+          },
+          {
+            "ID": 4132,
+            "Text": null
+          },
+          {
+            "ID": 4133,
+            "Text": null
+          },
+          {
+            "ID": 4134,
+            "Text": null
+          },
+          {
+            "ID": 4135,
+            "Text": null
+          },
+          {
+            "ID": 4136,
+            "Text": null
+          },
+          {
+            "ID": 4137,
+            "Text": null
+          },
+          {
+            "ID": 4138,
+            "Text": null
+          },
+          {
+            "ID": 4139,
+            "Text": null
+          },
+          {
+            "ID": 4140,
+            "Text": "Creates a small, floating star light that illuminates surroundings.\nThis sorcery can be cast while in motion."
+          },
+          {
+            "ID": 4200,
+            "Text": "Fires a tremendous comet.\nHold to continue releasing the sorcery\u0027s power."
+          },
+          {
+            "ID": 4201,
+            "Text": null
+          },
+          {
+            "ID": 4202,
+            "Text": null
+          },
+          {
+            "ID": 4203,
+            "Text": null
+          },
+          {
+            "ID": 4204,
+            "Text": null
+          },
+          {
+            "ID": 4205,
+            "Text": null
+          },
+          {
+            "ID": 4206,
+            "Text": null
+          },
+          {
+            "ID": 4207,
+            "Text": null
+          },
+          {
+            "ID": 4208,
+            "Text": null
+          },
+          {
+            "ID": 4209,
+            "Text": null
+          },
+          {
+            "ID": 4210,
+            "Text": "Releases a violent deluge of star rain for a time.\nThis sorcery can be cast while in motion. Charging increases potency."
+          },
+          {
+            "ID": 4211,
+            "Text": null
+          },
+          {
+            "ID": 4212,
+            "Text": null
+          },
+          {
+            "ID": 4213,
+            "Text": null
+          },
+          {
+            "ID": 4214,
+            "Text": null
+          },
+          {
+            "ID": 4215,
+            "Text": null
+          },
+          {
+            "ID": 4216,
+            "Text": null
+          },
+          {
+            "ID": 4217,
+            "Text": null
+          },
+          {
+            "ID": 4218,
+            "Text": null
+          },
+          {
+            "ID": 4219,
+            "Text": null
+          },
+          {
+            "ID": 4220,
+            "Text": "Fires twelve dark shooting stars.\nThis sorcery can be cast while in motion. Charging increases potency."
+          },
+          {
+            "ID": 4300,
+            "Text": "Creates a defensive arch of magic glintblades overhead, which automatically attack nearby foes.\nThis sorcery can be cast while in motion."
+          },
+          {
+            "ID": 4301,
+            "Text": "Creates a defensive arch of numerous magic glintblades overhead, which automatically attack nearby foes.\nThis sorcery can be used cast while in motion."
+          },
+          {
+            "ID": 4302,
+            "Text": "Creates a defensive arch of larger magic glintblades overhead, which automatically attack nearby foes."
+          },
+          {
+            "ID": 4360,
+            "Text": "Uses the caster as a vessel to incarnate a full moon, then sends it floating toward foes.\nThe full moon dispels all sorcery that touches it, and temporarily reduces magic damage negation for those it strikes."
+          },
+          {
+            "ID": 4361,
+            "Text": "Uses the caster as a vessel to incarnate a cold, dark moon, then sends it floating toward foes.\nThe dark moon dispels all sorcery that touches it, and temporarily reduces magic damage negation for those it strikes."
+          },
+          {
+            "ID": 4362,
+            "Text": null
+          },
+          {
+            "ID": 4363,
+            "Text": null
+          },
+          {
+            "ID": 4364,
+            "Text": null
+          },
+          {
+            "ID": 4365,
+            "Text": null
+          },
+          {
+            "ID": 4366,
+            "Text": null
+          },
+          {
+            "ID": 4367,
+            "Text": null
+          },
+          {
+            "ID": 4368,
+            "Text": null
+          },
+          {
+            "ID": 4369,
+            "Text": null
+          },
+          {
+            "ID": 4370,
+            "Text": "Summons a mass of magic that fires projectiles.\nThis sorcery can be cast while in motion. Charging extends duration."
+          },
+          {
+            "ID": 4371,
+            "Text": null
+          },
+          {
+            "ID": 4372,
+            "Text": null
+          },
+          {
+            "ID": 4373,
+            "Text": null
+          },
+          {
+            "ID": 4374,
+            "Text": null
+          },
+          {
+            "ID": 4375,
+            "Text": null
+          },
+          {
+            "ID": 4376,
+            "Text": null
+          },
+          {
+            "ID": 4377,
+            "Text": null
+          },
+          {
+            "ID": 4378,
+            "Text": null
+          },
+          {
+            "ID": 4379,
+            "Text": null
+          },
+          {
+            "ID": 4380,
+            "Text": "Creates a magic greatbow and fires a great arrow.\nCharging enhances potency. Hold to keep the great arrow nocked."
+          },
+          {
+            "ID": 4381,
+            "Text": "Creates a magic greatbow and fires four great arrows simultaneously.\nCharging enhances potency. Hold to keep the great arrows nocked."
+          },
+          {
+            "ID": 4382,
+            "Text": null
+          },
+          {
+            "ID": 4383,
+            "Text": null
+          },
+          {
+            "ID": 4384,
+            "Text": null
+          },
+          {
+            "ID": 4385,
+            "Text": null
+          },
+          {
+            "ID": 4386,
+            "Text": null
+          },
+          {
+            "ID": 4387,
+            "Text": null
+          },
+          {
+            "ID": 4388,
+            "Text": null
+          },
+          {
+            "ID": 4389,
+            "Text": null
+          },
+          {
+            "ID": 4390,
+            "Text": "Creates a sigil overhead, from which an enemy-seeking glintblade appears after a brief delay.\nThis sorcery can be used while in motion. Charging increases the delay."
+          },
+          {
+            "ID": 4391,
+            "Text": null
+          },
+          {
+            "ID": 4392,
+            "Text": null
+          },
+          {
+            "ID": 4393,
+            "Text": null
+          },
+          {
+            "ID": 4394,
+            "Text": null
+          },
+          {
+            "ID": 4395,
+            "Text": null
+          },
+          {
+            "ID": 4396,
+            "Text": null
+          },
+          {
+            "ID": 4397,
+            "Text": null
+          },
+          {
+            "ID": 4398,
+            "Text": null
+          },
+          {
+            "ID": 4399,
+            "Text": null
+          },
+          {
+            "ID": 4400,
+            "Text": "Launches a mass of cold magic.\nThis sorcery can be cast repeatedly and while in motion."
+          },
+          {
+            "ID": 4401,
+            "Text": null
+          },
+          {
+            "ID": 4402,
+            "Text": null
+          },
+          {
+            "ID": 4403,
+            "Text": null
+          },
+          {
+            "ID": 4404,
+            "Text": null
+          },
+          {
+            "ID": 4405,
+            "Text": null
+          },
+          {
+            "ID": 4406,
+            "Text": null
+          },
+          {
+            "ID": 4407,
+            "Text": null
+          },
+          {
+            "ID": 4408,
+            "Text": null
+          },
+          {
+            "ID": 4409,
+            "Text": null
+          },
+          {
+            "ID": 4410,
+            "Text": "Creates a freezing tornado surrounding the caster.\nCharging enhances potency."
+          },
+          {
+            "ID": 4411,
+            "Text": null
+          },
+          {
+            "ID": 4412,
+            "Text": null
+          },
+          {
+            "ID": 4413,
+            "Text": null
+          },
+          {
+            "ID": 4414,
+            "Text": null
+          },
+          {
+            "ID": 4415,
+            "Text": null
+          },
+          {
+            "ID": 4416,
+            "Text": null
+          },
+          {
+            "ID": 4417,
+            "Text": null
+          },
+          {
+            "ID": 4418,
+            "Text": null
+          },
+          {
+            "ID": 4419,
+            "Text": null
+          },
+          {
+            "ID": 4420,
+            "Text": "Releases a cold mist before the caster.\nThis sorcery can be cast while in motion. Charging enhances range of the mist."
+          },
+          {
+            "ID": 4421,
+            "Text": null
+          },
+          {
+            "ID": 4422,
+            "Text": null
+          },
+          {
+            "ID": 4423,
+            "Text": null
+          },
+          {
+            "ID": 4424,
+            "Text": null
+          },
+          {
+            "ID": 4425,
+            "Text": null
+          },
+          {
+            "ID": 4426,
+            "Text": null
+          },
+          {
+            "ID": 4427,
+            "Text": null
+          },
+          {
+            "ID": 4428,
+            "Text": null
+          },
+          {
+            "ID": 4429,
+            "Text": null
+          },
+          {
+            "ID": 4430,
+            "Text": "Conjures a magic greatsword and then delivers a sweeping blow.\nThis sorcery can be cast repeatedly."
+          },
+          {
+            "ID": 4431,
+            "Text": "Conjures a cold magic greatsword and delivers a sweeping blow. At the same time, it launches a blade-like projectile of frost.\nThis sorcery can be cast repeatedly."
+          },
+          {
+            "ID": 4432,
+            "Text": null
+          },
+          {
+            "ID": 4433,
+            "Text": null
+          },
+          {
+            "ID": 4434,
+            "Text": null
+          },
+          {
+            "ID": 4435,
+            "Text": null
+          },
+          {
+            "ID": 4436,
+            "Text": null
+          },
+          {
+            "ID": 4437,
+            "Text": null
+          },
+          {
+            "ID": 4438,
+            "Text": null
+          },
+          {
+            "ID": 4439,
+            "Text": null
+          },
+          {
+            "ID": 4440,
+            "Text": "Conjures a magic sword and delivers a swift sweeping slash. \nThis sorcery can be used without delay after performing another action."
+          },
+          {
+            "ID": 4441,
+            "Text": null
+          },
+          {
+            "ID": 4442,
+            "Text": null
+          },
+          {
+            "ID": 4443,
+            "Text": null
+          },
+          {
+            "ID": 4444,
+            "Text": null
+          },
+          {
+            "ID": 4445,
+            "Text": null
+          },
+          {
+            "ID": 4446,
+            "Text": null
+          },
+          {
+            "ID": 4447,
+            "Text": null
+          },
+          {
+            "ID": 4448,
+            "Text": null
+          },
+          {
+            "ID": 4449,
+            "Text": null
+          },
+          {
+            "ID": 4450,
+            "Text": "Conjures a magic greatsword to impale foes.\nCharging lengthens the initial step in."
+          },
+          {
+            "ID": 4451,
+            "Text": null
+          },
+          {
+            "ID": 4452,
+            "Text": null
+          },
+          {
+            "ID": 4453,
+            "Text": null
+          },
+          {
+            "ID": 4454,
+            "Text": null
+          },
+          {
+            "ID": 4455,
+            "Text": null
+          },
+          {
+            "ID": 4456,
+            "Text": null
+          },
+          {
+            "ID": 4457,
+            "Text": null
+          },
+          {
+            "ID": 4458,
+            "Text": null
+          },
+          {
+            "ID": 4459,
+            "Text": null
+          },
+          {
+            "ID": 4460,
+            "Text": "Enchants armament held in the right hand with magic-affinity attacks.\nThis sorcery can be cast while in motion.\n\nCan only be cast with the left hand."
+          },
+          {
+            "ID": 4461,
+            "Text": null
+          },
+          {
+            "ID": 4462,
+            "Text": null
+          },
+          {
+            "ID": 4463,
+            "Text": null
+          },
+          {
+            "ID": 4464,
+            "Text": null
+          },
+          {
+            "ID": 4465,
+            "Text": null
+          },
+          {
+            "ID": 4466,
+            "Text": null
+          },
+          {
+            "ID": 4467,
+            "Text": null
+          },
+          {
+            "ID": 4468,
+            "Text": null
+          },
+          {
+            "ID": 4469,
+            "Text": null
+          },
+          {
+            "ID": 4470,
+            "Text": "Enchants shield held in the left hand with additional damage negation.\nThis sorcery can be cast while in motion.\n\nCan only be cast with the right hand."
+          },
+          {
+            "ID": 4471,
+            "Text": null
+          },
+          {
+            "ID": 4472,
+            "Text": null
+          },
+          {
+            "ID": 4473,
+            "Text": null
+          },
+          {
+            "ID": 4474,
+            "Text": null
+          },
+          {
+            "ID": 4475,
+            "Text": null
+          },
+          {
+            "ID": 4476,
+            "Text": null
+          },
+          {
+            "ID": 4477,
+            "Text": null
+          },
+          {
+            "ID": 4478,
+            "Text": null
+          },
+          {
+            "ID": 4479,
+            "Text": null
+          },
+          {
+            "ID": 4480,
+            "Text": "Alleviates buildup of sleep and madness.\nThis sorcery can be cast while in motion."
+          },
+          {
+            "ID": 4481,
+            "Text": null
+          },
+          {
+            "ID": 4482,
+            "Text": null
+          },
+          {
+            "ID": 4483,
+            "Text": null
+          },
+          {
+            "ID": 4484,
+            "Text": null
+          },
+          {
+            "ID": 4485,
+            "Text": null
+          },
+          {
+            "ID": 4486,
+            "Text": null
+          },
+          {
+            "ID": 4487,
+            "Text": null
+          },
+          {
+            "ID": 4488,
+            "Text": null
+          },
+          {
+            "ID": 4489,
+            "Text": null
+          },
+          {
+            "ID": 4490,
+            "Text": "Enchants armament held in the right hand with frost.\nThis sorcery can be cast while in motion.\n\nCan only be cast with the left hand."
+          },
+          {
+            "ID": 4491,
+            "Text": null
+          },
+          {
+            "ID": 4492,
+            "Text": null
+          },
+          {
+            "ID": 4493,
+            "Text": null
+          },
+          {
+            "ID": 4494,
+            "Text": null
+          },
+          {
+            "ID": 4495,
+            "Text": null
+          },
+          {
+            "ID": 4496,
+            "Text": null
+          },
+          {
+            "ID": 4497,
+            "Text": null
+          },
+          {
+            "ID": 4498,
+            "Text": null
+          },
+          {
+            "ID": 4499,
+            "Text": null
+          },
+          {
+            "ID": 4500,
+            "Text": "Creates a mass of crystal, then shatters it in a forward burst.\nCharging enhances potency."
+          },
+          {
+            "ID": 4501,
+            "Text": null
+          },
+          {
+            "ID": 4502,
+            "Text": null
+          },
+          {
+            "ID": 4503,
+            "Text": null
+          },
+          {
+            "ID": 4504,
+            "Text": null
+          },
+          {
+            "ID": 4505,
+            "Text": null
+          },
+          {
+            "ID": 4506,
+            "Text": null
+          },
+          {
+            "ID": 4507,
+            "Text": null
+          },
+          {
+            "ID": 4508,
+            "Text": null
+          },
+          {
+            "ID": 4509,
+            "Text": null
+          },
+          {
+            "ID": 4510,
+            "Text": "Creates a mass of crystal, then shatters it to scour a violent rain of crystal shards."
+          },
+          {
+            "ID": 4511,
+            "Text": null
+          },
+          {
+            "ID": 4512,
+            "Text": null
+          },
+          {
+            "ID": 4513,
+            "Text": null
+          },
+          {
+            "ID": 4514,
+            "Text": null
+          },
+          {
+            "ID": 4515,
+            "Text": null
+          },
+          {
+            "ID": 4516,
+            "Text": null
+          },
+          {
+            "ID": 4517,
+            "Text": null
+          },
+          {
+            "ID": 4518,
+            "Text": null
+          },
+          {
+            "ID": 4519,
+            "Text": null
+          },
+          {
+            "ID": 4520,
+            "Text": "Creates a mass of crystal, then fires off shards in rapid succession.\nHold to continue firing shards."
+          },
+          {
+            "ID": 4600,
+            "Text": "Launches a projectile from a distance removed from the caster, so as to strike the enemy from behind.\nThis sorcery can be cast repeatedly."
+          },
+          {
+            "ID": 4601,
+            "Text": null
+          },
+          {
+            "ID": 4602,
+            "Text": null
+          },
+          {
+            "ID": 4603,
+            "Text": null
+          },
+          {
+            "ID": 4604,
+            "Text": null
+          },
+          {
+            "ID": 4605,
+            "Text": null
+          },
+          {
+            "ID": 4606,
+            "Text": null
+          },
+          {
+            "ID": 4607,
+            "Text": null
+          },
+          {
+            "ID": 4608,
+            "Text": null
+          },
+          {
+            "ID": 4609,
+            "Text": null
+          },
+          {
+            "ID": 4610,
+            "Text": "Swiftly fires a semi-invisible projectile.\nThis sorcery can be used without delay after performing another action."
+          },
+          {
+            "ID": 4611,
+            "Text": null
+          },
+          {
+            "ID": 4612,
+            "Text": null
+          },
+          {
+            "ID": 4613,
+            "Text": null
+          },
+          {
+            "ID": 4614,
+            "Text": null
+          },
+          {
+            "ID": 4615,
+            "Text": null
+          },
+          {
+            "ID": 4616,
+            "Text": null
+          },
+          {
+            "ID": 4617,
+            "Text": null
+          },
+          {
+            "ID": 4618,
+            "Text": null
+          },
+          {
+            "ID": 4619,
+            "Text": null
+          },
+          {
+            "ID": 4620,
+            "Text": "Fires a semi-invisible magic comet.\nThis sorcery can be cast repeatedly and while in motion. Charging enhances potency."
+          },
+          {
+            "ID": 4621,
+            "Text": null
+          },
+          {
+            "ID": 4622,
+            "Text": null
+          },
+          {
+            "ID": 4623,
+            "Text": null
+          },
+          {
+            "ID": 4624,
+            "Text": null
+          },
+          {
+            "ID": 4625,
+            "Text": null
+          },
+          {
+            "ID": 4626,
+            "Text": null
+          },
+          {
+            "ID": 4627,
+            "Text": null
+          },
+          {
+            "ID": 4628,
+            "Text": null
+          },
+          {
+            "ID": 4629,
+            "Text": null
+          },
+          {
+            "ID": 4630,
+            "Text": "Creates a magic forcefield that deflects sorceries and incantations.\nHold to continuously create barriers."
+          },
+          {
+            "ID": 4631,
+            "Text": null
+          },
+          {
+            "ID": 4632,
+            "Text": null
+          },
+          {
+            "ID": 4633,
+            "Text": null
+          },
+          {
+            "ID": 4634,
+            "Text": null
+          },
+          {
+            "ID": 4635,
+            "Text": null
+          },
+          {
+            "ID": 4636,
+            "Text": null
+          },
+          {
+            "ID": 4637,
+            "Text": null
+          },
+          {
+            "ID": 4638,
+            "Text": null
+          },
+          {
+            "ID": 4639,
+            "Text": null
+          },
+          {
+            "ID": 4640,
+            "Text": "Dispels incoming sorceries and incantations, using their power to retaliate with glintblades."
+          },
+          {
+            "ID": 4641,
+            "Text": null
+          },
+          {
+            "ID": 4642,
+            "Text": null
+          },
+          {
+            "ID": 4643,
+            "Text": null
+          },
+          {
+            "ID": 4644,
+            "Text": null
+          },
+          {
+            "ID": 4645,
+            "Text": null
+          },
+          {
+            "ID": 4646,
+            "Text": null
+          },
+          {
+            "ID": 4647,
+            "Text": null
+          },
+          {
+            "ID": 4648,
+            "Text": null
+          },
+          {
+            "ID": 4649,
+            "Text": null
+          },
+          {
+            "ID": 4650,
+            "Text": "Creates a space of darkness that draws in sorceries and incantations.\nThis sorcery can be cast while in motion."
+          },
+          {
+            "ID": 4651,
+            "Text": null
+          },
+          {
+            "ID": 4652,
+            "Text": null
+          },
+          {
+            "ID": 4653,
+            "Text": null
+          },
+          {
+            "ID": 4654,
+            "Text": null
+          },
+          {
+            "ID": 4655,
+            "Text": null
+          },
+          {
+            "ID": 4656,
+            "Text": null
+          },
+          {
+            "ID": 4657,
+            "Text": null
+          },
+          {
+            "ID": 4658,
+            "Text": null
+          },
+          {
+            "ID": 4659,
+            "Text": null
+          },
+          {
+            "ID": 4660,
+            "Text": "Enchants armament held in right hand, making it completely invisible.\nThis sorcery can be cast while in motion.\n\nCan only be cast with the left hand."
+          },
+          {
+            "ID": 4661,
+            "Text": null
+          },
+          {
+            "ID": 4662,
+            "Text": null
+          },
+          {
+            "ID": 4663,
+            "Text": null
+          },
+          {
+            "ID": 4664,
+            "Text": null
+          },
+          {
+            "ID": 4665,
+            "Text": null
+          },
+          {
+            "ID": 4666,
+            "Text": null
+          },
+          {
+            "ID": 4667,
+            "Text": null
+          },
+          {
+            "ID": 4668,
+            "Text": null
+          },
+          {
+            "ID": 4669,
+            "Text": null
+          },
+          {
+            "ID": 4670,
+            "Text": "Makes the caster semi-invisible.\nThis sorcery can be cast while in motion."
+          },
+          {
+            "ID": 4700,
+            "Text": "Summons a void that emits a rain of small meteorites.\nHold to continue the effect."
+          },
+          {
+            "ID": 4701,
+            "Text": "Summons a void that emits a hail of meteorites.\nHold to continue the effect."
+          },
+          {
+            "ID": 4702,
+            "Text": null
+          },
+          {
+            "ID": 4703,
+            "Text": null
+          },
+          {
+            "ID": 4704,
+            "Text": null
+          },
+          {
+            "ID": 4705,
+            "Text": null
+          },
+          {
+            "ID": 4706,
+            "Text": null
+          },
+          {
+            "ID": 4707,
+            "Text": null
+          },
+          {
+            "ID": 4708,
+            "Text": null
+          },
+          {
+            "ID": 4709,
+            "Text": null
+          },
+          {
+            "ID": 4710,
+            "Text": "Pulls a clump of rocks from the earth and sends them flying."
+          },
+          {
+            "ID": 4711,
+            "Text": null
+          },
+          {
+            "ID": 4712,
+            "Text": null
+          },
+          {
+            "ID": 4713,
+            "Text": null
+          },
+          {
+            "ID": 4714,
+            "Text": null
+          },
+          {
+            "ID": 4715,
+            "Text": null
+          },
+          {
+            "ID": 4716,
+            "Text": null
+          },
+          {
+            "ID": 4717,
+            "Text": null
+          },
+          {
+            "ID": 4718,
+            "Text": null
+          },
+          {
+            "ID": 4719,
+            "Text": null
+          },
+          {
+            "ID": 4720,
+            "Text": "Fires a gravitational force. Those struck by it will be pulled toward the caster.\nCharging enhances potency."
+          },
+          {
+            "ID": 4721,
+            "Text": "Fires numerous gravitational projectiles. Any foes struck will be pulled toward the caster.\nCharging enhances potency."
+          },
+          {
+            "ID": 4800,
+            "Text": "Fires a lump of magma that explodes on contact.\nCharging enhances potency."
+          },
+          {
+            "ID": 4801,
+            "Text": null
+          },
+          {
+            "ID": 4802,
+            "Text": null
+          },
+          {
+            "ID": 4803,
+            "Text": null
+          },
+          {
+            "ID": 4804,
+            "Text": null
+          },
+          {
+            "ID": 4805,
+            "Text": null
+          },
+          {
+            "ID": 4806,
+            "Text": null
+          },
+          {
+            "ID": 4807,
+            "Text": null
+          },
+          {
+            "ID": 4808,
+            "Text": null
+          },
+          {
+            "ID": 4809,
+            "Text": null
+          },
+          {
+            "ID": 4810,
+            "Text": "Conjures a surge of magma from the earth, covering the area.\nCharging extends the surge of magma."
+          },
+          {
+            "ID": 4811,
+            "Text": null
+          },
+          {
+            "ID": 4812,
+            "Text": null
+          },
+          {
+            "ID": 4813,
+            "Text": null
+          },
+          {
+            "ID": 4814,
+            "Text": null
+          },
+          {
+            "ID": 4815,
+            "Text": null
+          },
+          {
+            "ID": 4816,
+            "Text": null
+          },
+          {
+            "ID": 4817,
+            "Text": null
+          },
+          {
+            "ID": 4818,
+            "Text": null
+          },
+          {
+            "ID": 4819,
+            "Text": null
+          },
+          {
+            "ID": 4820,
+            "Text": "Fires a lump of magma that explodes a short delay after hitting the target.\nCharging enhances potency and further delays the explosion."
+          },
+          {
+            "ID": 4821,
+            "Text": null
+          },
+          {
+            "ID": 4822,
+            "Text": null
+          },
+          {
+            "ID": 4823,
+            "Text": null
+          },
+          {
+            "ID": 4824,
+            "Text": null
+          },
+          {
+            "ID": 4825,
+            "Text": null
+          },
+          {
+            "ID": 4826,
+            "Text": null
+          },
+          {
+            "ID": 4827,
+            "Text": null
+          },
+          {
+            "ID": 4828,
+            "Text": null
+          },
+          {
+            "ID": 4829,
+            "Text": null
+          },
+          {
+            "ID": 4830,
+            "Text": "Summons searing spirits that create a series of explosions after a delay."
+          },
+          {
+            "ID": 4900,
+            "Text": "Wounds the caster with thorns of sin, creating bloodthorns.\nThis sorcery can be cast repeatedly, up to three times."
+          },
+          {
+            "ID": 4901,
+            "Text": null
+          },
+          {
+            "ID": 4902,
+            "Text": null
+          },
+          {
+            "ID": 4903,
+            "Text": null
+          },
+          {
+            "ID": 4904,
+            "Text": null
+          },
+          {
+            "ID": 4905,
+            "Text": null
+          },
+          {
+            "ID": 4906,
+            "Text": null
+          },
+          {
+            "ID": 4907,
+            "Text": null
+          },
+          {
+            "ID": 4908,
+            "Text": null
+          },
+          {
+            "ID": 4909,
+            "Text": null
+          },
+          {
+            "ID": 4910,
+            "Text": "Wounds the caster with thorns of punishment, sending a trail of bloodthorns running over the ground.\nThis sorcery can be cast repeatedly."
+          },
+          {
+            "ID": 5000,
+            "Text": "Summons vengeful spirits that chase down foes.\nCharging enhances potency."
+          },
+          {
+            "ID": 5001,
+            "Text": "Summons a horde of vengeful spirits that chase down foes. Charging enhances potency."
+          },
+          {
+            "ID": 5002,
+            "Text": null
+          },
+          {
+            "ID": 5003,
+            "Text": null
+          },
+          {
+            "ID": 5004,
+            "Text": null
+          },
+          {
+            "ID": 5005,
+            "Text": null
+          },
+          {
+            "ID": 5006,
+            "Text": null
+          },
+          {
+            "ID": 5007,
+            "Text": null
+          },
+          {
+            "ID": 5008,
+            "Text": null
+          },
+          {
+            "ID": 5009,
+            "Text": null
+          },
+          {
+            "ID": 5010,
+            "Text": "Triggers an explosion of ghostflame that burns the surrounding area."
+          },
+          {
+            "ID": 5011,
+            "Text": null
+          },
+          {
+            "ID": 5012,
+            "Text": null
+          },
+          {
+            "ID": 5013,
+            "Text": null
+          },
+          {
+            "ID": 5014,
+            "Text": null
+          },
+          {
+            "ID": 5015,
+            "Text": null
+          },
+          {
+            "ID": 5016,
+            "Text": null
+          },
+          {
+            "ID": 5017,
+            "Text": null
+          },
+          {
+            "ID": 5018,
+            "Text": null
+          },
+          {
+            "ID": 5019,
+            "Text": null
+          },
+          {
+            "ID": 5020,
+            "Text": "Creates a deathly mist before the caster, which inflicts Death blight upon those who enter.\nThis sorcery can be cast while in motion. Charging enhances range of the mist."
+          },
+          {
+            "ID": 5021,
+            "Text": null
+          },
+          {
+            "ID": 5022,
+            "Text": null
+          },
+          {
+            "ID": 5023,
+            "Text": null
+          },
+          {
+            "ID": 5024,
+            "Text": null
+          },
+          {
+            "ID": 5025,
+            "Text": null
+          },
+          {
+            "ID": 5026,
+            "Text": null
+          },
+          {
+            "ID": 5027,
+            "Text": null
+          },
+          {
+            "ID": 5028,
+            "Text": null
+          },
+          {
+            "ID": 5029,
+            "Text": null
+          },
+          {
+            "ID": 5030,
+            "Text": "Summons a group of Those Lost in Death.\nThree skeletons will appear some distance from the caster and attack foes before disappearing."
+          },
+          {
+            "ID": 5031,
+            "Text": null
+          },
+          {
+            "ID": 5032,
+            "Text": null
+          },
+          {
+            "ID": 5033,
+            "Text": null
+          },
+          {
+            "ID": 5034,
+            "Text": null
+          },
+          {
+            "ID": 5035,
+            "Text": null
+          },
+          {
+            "ID": 5036,
+            "Text": null
+          },
+          {
+            "ID": 5037,
+            "Text": null
+          },
+          {
+            "ID": 5038,
+            "Text": null
+          },
+          {
+            "ID": 5039,
+            "Text": null
+          },
+          {
+            "ID": 5040,
+            "Text": "Strikes surroundings with a storm of Death lightning.\nInflicts Death blight upon foes.\nCharging extends duration of the storm."
+          },
+          {
+            "ID": 5100,
+            "Text": "Launches several small magical bubbles.\nCharging increases the delay before the bubbles pop."
+          },
+          {
+            "ID": 5101,
+            "Text": null
+          },
+          {
+            "ID": 5102,
+            "Text": null
+          },
+          {
+            "ID": 5103,
+            "Text": null
+          },
+          {
+            "ID": 5104,
+            "Text": null
+          },
+          {
+            "ID": 5105,
+            "Text": null
+          },
+          {
+            "ID": 5106,
+            "Text": null
+          },
+          {
+            "ID": 5107,
+            "Text": null
+          },
+          {
+            "ID": 5108,
+            "Text": null
+          },
+          {
+            "ID": 5109,
+            "Text": null
+          },
+          {
+            "ID": 5110,
+            "Text": "Launches a gigantic magical bubble.\nCharging increases the delay before the bubble pops."
+          },
+          {
+            "ID": 5500,
+            "Text": "Glintstone Pebble"
+          },
+          {
+            "ID": 5501,
+            "Text": null
+          },
+          {
+            "ID": 5502,
+            "Text": null
+          },
+          {
+            "ID": 5503,
+            "Text": null
+          },
+          {
+            "ID": 5504,
+            "Text": null
+          },
+          {
+            "ID": 5505,
+            "Text": null
+          },
+          {
+            "ID": 5506,
+            "Text": null
+          },
+          {
+            "ID": 5507,
+            "Text": null
+          },
+          {
+            "ID": 5508,
+            "Text": null
+          },
+          {
+            "ID": 5509,
+            "Text": null
+          },
+          {
+            "ID": 5510,
+            "Text": "Glintstone Arc"
+          },
+          {
+            "ID": 6000,
+            "Text": "Momentarily sparks flame from the caster\u0027s hand.\nThis incantation can be cast without delay after performing another action."
+          },
+          {
+            "ID": 6001,
+            "Text": "Momentarily sparks roaring flame from the caster\u0027s hand.\nCharging enhances potency."
+          },
+          {
+            "ID": 6002,
+            "Text": null
+          },
+          {
+            "ID": 6003,
+            "Text": null
+          },
+          {
+            "ID": 6004,
+            "Text": null
+          },
+          {
+            "ID": 6005,
+            "Text": null
+          },
+          {
+            "ID": 6006,
+            "Text": null
+          },
+          {
+            "ID": 6007,
+            "Text": null
+          },
+          {
+            "ID": 6008,
+            "Text": null
+          },
+          {
+            "ID": 6009,
+            "Text": null
+          },
+          {
+            "ID": 6010,
+            "Text": "Throws a ball of raging fire.\nCharging enhances potency and causes the ball of fire to explode."
+          },
+          {
+            "ID": 6011,
+            "Text": null
+          },
+          {
+            "ID": 6012,
+            "Text": null
+          },
+          {
+            "ID": 6013,
+            "Text": null
+          },
+          {
+            "ID": 6014,
+            "Text": null
+          },
+          {
+            "ID": 6015,
+            "Text": null
+          },
+          {
+            "ID": 6016,
+            "Text": null
+          },
+          {
+            "ID": 6017,
+            "Text": null
+          },
+          {
+            "ID": 6018,
+            "Text": null
+          },
+          {
+            "ID": 6019,
+            "Text": null
+          },
+          {
+            "ID": 6020,
+            "Text": "Hurls several balls of fire at once.\nCharging enhances potency and causes the balls of fire to explode."
+          },
+          {
+            "ID": 6021,
+            "Text": null
+          },
+          {
+            "ID": 6022,
+            "Text": null
+          },
+          {
+            "ID": 6023,
+            "Text": null
+          },
+          {
+            "ID": 6024,
+            "Text": null
+          },
+          {
+            "ID": 6025,
+            "Text": null
+          },
+          {
+            "ID": 6026,
+            "Text": null
+          },
+          {
+            "ID": 6027,
+            "Text": null
+          },
+          {
+            "ID": 6028,
+            "Text": null
+          },
+          {
+            "ID": 6029,
+            "Text": null
+          },
+          {
+            "ID": 6030,
+            "Text": "Creates a spiraling stream of fire that burns the area before the caster.\nCharging enhances potency and reach."
+          },
+          {
+            "ID": 6031,
+            "Text": null
+          },
+          {
+            "ID": 6032,
+            "Text": null
+          },
+          {
+            "ID": 6033,
+            "Text": null
+          },
+          {
+            "ID": 6034,
+            "Text": null
+          },
+          {
+            "ID": 6035,
+            "Text": null
+          },
+          {
+            "ID": 6036,
+            "Text": null
+          },
+          {
+            "ID": 6037,
+            "Text": null
+          },
+          {
+            "ID": 6038,
+            "Text": null
+          },
+          {
+            "ID": 6039,
+            "Text": null
+          },
+          {
+            "ID": 6040,
+            "Text": "Creates a fire within that burns away toxins.\nAlleviates poison and scarlet rot buildup and cures these ailments."
+          },
+          {
+            "ID": 6041,
+            "Text": null
+          },
+          {
+            "ID": 6042,
+            "Text": null
+          },
+          {
+            "ID": 6043,
+            "Text": null
+          },
+          {
+            "ID": 6044,
+            "Text": null
+          },
+          {
+            "ID": 6045,
+            "Text": null
+          },
+          {
+            "ID": 6046,
+            "Text": null
+          },
+          {
+            "ID": 6047,
+            "Text": null
+          },
+          {
+            "ID": 6048,
+            "Text": null
+          },
+          {
+            "ID": 6049,
+            "Text": null
+          },
+          {
+            "ID": 6050,
+            "Text": "Creates a fire within that enhances physical and fire-affinity attack power."
+          },
+          {
+            "ID": 6051,
+            "Text": null
+          },
+          {
+            "ID": 6052,
+            "Text": null
+          },
+          {
+            "ID": 6053,
+            "Text": null
+          },
+          {
+            "ID": 6054,
+            "Text": null
+          },
+          {
+            "ID": 6055,
+            "Text": null
+          },
+          {
+            "ID": 6056,
+            "Text": null
+          },
+          {
+            "ID": 6057,
+            "Text": null
+          },
+          {
+            "ID": 6058,
+            "Text": null
+          },
+          {
+            "ID": 6059,
+            "Text": null
+          },
+          {
+            "ID": 6060,
+            "Text": "Creates a fire within that greatly increases fire damage negation."
+          },
+          {
+            "ID": 6100,
+            "Text": "Hurls a massive ball of raging fire.\nCharging enhances potency and causes the ball of fire to explode."
+          },
+          {
+            "ID": 6101,
+            "Text": null
+          },
+          {
+            "ID": 6102,
+            "Text": null
+          },
+          {
+            "ID": 6103,
+            "Text": null
+          },
+          {
+            "ID": 6104,
+            "Text": null
+          },
+          {
+            "ID": 6105,
+            "Text": null
+          },
+          {
+            "ID": 6106,
+            "Text": null
+          },
+          {
+            "ID": 6107,
+            "Text": null
+          },
+          {
+            "ID": 6108,
+            "Text": null
+          },
+          {
+            "ID": 6109,
+            "Text": null
+          },
+          {
+            "ID": 6110,
+            "Text": "Releases a ball of raging fire said to be inhabited by a fell god. The fireball floats toward enemies and explodes, setting them ablaze."
+          },
+          {
+            "ID": 6111,
+            "Text": null
+          },
+          {
+            "ID": 6112,
+            "Text": null
+          },
+          {
+            "ID": 6113,
+            "Text": null
+          },
+          {
+            "ID": 6114,
+            "Text": null
+          },
+          {
+            "ID": 6115,
+            "Text": null
+          },
+          {
+            "ID": 6116,
+            "Text": null
+          },
+          {
+            "ID": 6117,
+            "Text": null
+          },
+          {
+            "ID": 6118,
+            "Text": null
+          },
+          {
+            "ID": 6119,
+            "Text": null
+          },
+          {
+            "ID": 6120,
+            "Text": "Raises a series of flame pillars around the caster.\nCharging further increases the number of flame pillars."
+          },
+          {
+            "ID": 6210,
+            "Text": "Throws a ball of raging black fire.\nCharging enhances potency and causes the fireball to explode."
+          },
+          {
+            "ID": 6211,
+            "Text": null
+          },
+          {
+            "ID": 6212,
+            "Text": null
+          },
+          {
+            "ID": 6213,
+            "Text": null
+          },
+          {
+            "ID": 6214,
+            "Text": null
+          },
+          {
+            "ID": 6215,
+            "Text": null
+          },
+          {
+            "ID": 6216,
+            "Text": null
+          },
+          {
+            "ID": 6217,
+            "Text": null
+          },
+          {
+            "ID": 6218,
+            "Text": null
+          },
+          {
+            "ID": 6219,
+            "Text": null
+          },
+          {
+            "ID": 6220,
+            "Text": "Creates a stream of fire to burn the area before the caster.\nThis incantation can be cast while in motion. Hold to maintain the effect."
+          },
+          {
+            "ID": 6221,
+            "Text": null
+          },
+          {
+            "ID": 6222,
+            "Text": null
+          },
+          {
+            "ID": 6223,
+            "Text": null
+          },
+          {
+            "ID": 6224,
+            "Text": null
+          },
+          {
+            "ID": 6225,
+            "Text": null
+          },
+          {
+            "ID": 6226,
+            "Text": null
+          },
+          {
+            "ID": 6227,
+            "Text": null
+          },
+          {
+            "ID": 6228,
+            "Text": null
+          },
+          {
+            "ID": 6229,
+            "Text": null
+          },
+          {
+            "ID": 6230,
+            "Text": "Sweeps a wide area before the caster with black flame.\nCharging enhances range."
+          },
+          {
+            "ID": 6231,
+            "Text": null
+          },
+          {
+            "ID": 6232,
+            "Text": null
+          },
+          {
+            "ID": 6233,
+            "Text": null
+          },
+          {
+            "ID": 6234,
+            "Text": null
+          },
+          {
+            "ID": 6235,
+            "Text": null
+          },
+          {
+            "ID": 6236,
+            "Text": null
+          },
+          {
+            "ID": 6237,
+            "Text": null
+          },
+          {
+            "ID": 6238,
+            "Text": null
+          },
+          {
+            "ID": 6239,
+            "Text": null
+          },
+          {
+            "ID": 6240,
+            "Text": "Summons a circle of black flame pillars around the caster.\nCharging increases the size of the circle."
+          },
+          {
+            "ID": 6241,
+            "Text": null
+          },
+          {
+            "ID": 6242,
+            "Text": null
+          },
+          {
+            "ID": 6243,
+            "Text": null
+          },
+          {
+            "ID": 6244,
+            "Text": null
+          },
+          {
+            "ID": 6245,
+            "Text": null
+          },
+          {
+            "ID": 6246,
+            "Text": null
+          },
+          {
+            "ID": 6247,
+            "Text": null
+          },
+          {
+            "ID": 6248,
+            "Text": null
+          },
+          {
+            "ID": 6249,
+            "Text": null
+          },
+          {
+            "ID": 6250,
+            "Text": "Engulfs armament held in the right hand with black flame.\nThis incantation can be cast without delay after performing another action.\n\nCan only be cast with the left hand."
+          },
+          {
+            "ID": 6251,
+            "Text": null
+          },
+          {
+            "ID": 6252,
+            "Text": null
+          },
+          {
+            "ID": 6253,
+            "Text": null
+          },
+          {
+            "ID": 6254,
+            "Text": null
+          },
+          {
+            "ID": 6255,
+            "Text": null
+          },
+          {
+            "ID": 6256,
+            "Text": null
+          },
+          {
+            "ID": 6257,
+            "Text": null
+          },
+          {
+            "ID": 6258,
+            "Text": null
+          },
+          {
+            "ID": 6259,
+            "Text": null
+          },
+          {
+            "ID": 6260,
+            "Text": "Summons black fire within, increasing physical damage negation. However, sacred flasks and other such forms of HP restoration are impaired."
+          },
+          {
+            "ID": 6261,
+            "Text": null
+          },
+          {
+            "ID": 6262,
+            "Text": null
+          },
+          {
+            "ID": 6263,
+            "Text": null
+          },
+          {
+            "ID": 6264,
+            "Text": null
+          },
+          {
+            "ID": 6265,
+            "Text": null
+          },
+          {
+            "ID": 6266,
+            "Text": null
+          },
+          {
+            "ID": 6267,
+            "Text": null
+          },
+          {
+            "ID": 6268,
+            "Text": null
+          },
+          {
+            "ID": 6269,
+            "Text": null
+          },
+          {
+            "ID": 6270,
+            "Text": "Thrust out belly with gusto to produce a shockwave that knocks back nearby foes.\nCharging enhances potency, knocking enemies into the air."
+          },
+          {
+            "ID": 6300,
+            "Text": "Creates bloodflame lacerations before the caster, which explode in an instant.\nThis incantation can be cast repeatedly."
+          },
+          {
+            "ID": 6301,
+            "Text": null
+          },
+          {
+            "ID": 6302,
+            "Text": null
+          },
+          {
+            "ID": 6303,
+            "Text": null
+          },
+          {
+            "ID": 6304,
+            "Text": null
+          },
+          {
+            "ID": 6305,
+            "Text": null
+          },
+          {
+            "ID": 6306,
+            "Text": null
+          },
+          {
+            "ID": 6307,
+            "Text": null
+          },
+          {
+            "ID": 6308,
+            "Text": null
+          },
+          {
+            "ID": 6309,
+            "Text": null
+          },
+          {
+            "ID": 6310,
+            "Text": "Scatter the bloodflame of the Formless Mother frontwards to set the area ablaze.\nThis incantation can be cast while in motion."
+          },
+          {
+            "ID": 6311,
+            "Text": null
+          },
+          {
+            "ID": 6312,
+            "Text": null
+          },
+          {
+            "ID": 6313,
+            "Text": null
+          },
+          {
+            "ID": 6314,
+            "Text": null
+          },
+          {
+            "ID": 6315,
+            "Text": null
+          },
+          {
+            "ID": 6316,
+            "Text": null
+          },
+          {
+            "ID": 6317,
+            "Text": null
+          },
+          {
+            "ID": 6318,
+            "Text": null
+          },
+          {
+            "ID": 6319,
+            "Text": null
+          },
+          {
+            "ID": 6320,
+            "Text": "Engulfs armament held in the right hand with bloodflame.\nThis incantation can be cast while in motion.\n\nCan only be cast with the left hand."
+          },
+          {
+            "ID": 6321,
+            "Text": null
+          },
+          {
+            "ID": 6322,
+            "Text": null
+          },
+          {
+            "ID": 6323,
+            "Text": null
+          },
+          {
+            "ID": 6324,
+            "Text": null
+          },
+          {
+            "ID": 6325,
+            "Text": null
+          },
+          {
+            "ID": 6326,
+            "Text": null
+          },
+          {
+            "ID": 6327,
+            "Text": null
+          },
+          {
+            "ID": 6328,
+            "Text": null
+          },
+          {
+            "ID": 6329,
+            "Text": null
+          },
+          {
+            "ID": 6330,
+            "Text": "Greatly increases magic damage negation for the caster and nearby allies.\nHold to continue praying and delay activation."
+          },
+          {
+            "ID": 6331,
+            "Text": null
+          },
+          {
+            "ID": 6332,
+            "Text": null
+          },
+          {
+            "ID": 6333,
+            "Text": null
+          },
+          {
+            "ID": 6334,
+            "Text": null
+          },
+          {
+            "ID": 6335,
+            "Text": null
+          },
+          {
+            "ID": 6336,
+            "Text": null
+          },
+          {
+            "ID": 6337,
+            "Text": null
+          },
+          {
+            "ID": 6338,
+            "Text": null
+          },
+          {
+            "ID": 6339,
+            "Text": null
+          },
+          {
+            "ID": 6340,
+            "Text": "Increase damage negation for all affinities except physical, for both the caster and nearby allies.\nHold to continue praying and delay activation."
+          },
+          {
+            "ID": 6400,
+            "Text": "Produces a shockwave that knocks back nearby foes.\nCharging increases the size of the shockwave."
+          },
+          {
+            "ID": 6401,
+            "Text": null
+          },
+          {
+            "ID": 6402,
+            "Text": null
+          },
+          {
+            "ID": 6403,
+            "Text": null
+          },
+          {
+            "ID": 6404,
+            "Text": null
+          },
+          {
+            "ID": 6405,
+            "Text": null
+          },
+          {
+            "ID": 6406,
+            "Text": null
+          },
+          {
+            "ID": 6407,
+            "Text": null
+          },
+          {
+            "ID": 6408,
+            "Text": null
+          },
+          {
+            "ID": 6409,
+            "Text": null
+          },
+          {
+            "ID": 6410,
+            "Text": "Produces a golden shockwave that knocks back nearby foes.\nCharging increases the size of the shockwave."
+          },
+          {
+            "ID": 6411,
+            "Text": null
+          },
+          {
+            "ID": 6412,
+            "Text": null
+          },
+          {
+            "ID": 6413,
+            "Text": null
+          },
+          {
+            "ID": 6414,
+            "Text": null
+          },
+          {
+            "ID": 6415,
+            "Text": null
+          },
+          {
+            "ID": 6416,
+            "Text": null
+          },
+          {
+            "ID": 6417,
+            "Text": null
+          },
+          {
+            "ID": 6418,
+            "Text": null
+          },
+          {
+            "ID": 6419,
+            "Text": null
+          },
+          {
+            "ID": 6420,
+            "Text": "Heals a small amount of HP.\nThis incantation can be cast while in motion."
+          },
+          {
+            "ID": 6421,
+            "Text": "Heals HP for the caster and nearby allies.\nHold to continue praying and delay activation."
+          },
+          {
+            "ID": 6422,
+            "Text": "Greatly heals HP for the caster and nearby allies.\nHold to continue praying and delay activation."
+          },
+          {
+            "ID": 6423,
+            "Text": "Heals a massive amount of HP for the caster and nearby allies.\nHold to continue praying and delay activation."
+          },
+          {
+            "ID": 6424,
+            "Text": "Heals a vast amount of HP for the caster and nearby allies.\nHold to continue praying and delay activation."
+          },
+          {
+            "ID": 6425,
+            "Text": null
+          },
+          {
+            "ID": 6426,
+            "Text": null
+          },
+          {
+            "ID": 6427,
+            "Text": null
+          },
+          {
+            "ID": 6428,
+            "Text": null
+          },
+          {
+            "ID": 6429,
+            "Text": null
+          },
+          {
+            "ID": 6430,
+            "Text": "Grants a blessing to the caster and nearby allies, gradually restoring HP.\nHold to continue praying and delay activation."
+          },
+          {
+            "ID": 6431,
+            "Text": "Grants a greater blessing to the caster and nearby allies, gradually restoring a large amount of HP.\nHold to continue praying and delay activation."
+          },
+          {
+            "ID": 6432,
+            "Text": null
+          },
+          {
+            "ID": 6433,
+            "Text": null
+          },
+          {
+            "ID": 6434,
+            "Text": null
+          },
+          {
+            "ID": 6435,
+            "Text": null
+          },
+          {
+            "ID": 6436,
+            "Text": null
+          },
+          {
+            "ID": 6437,
+            "Text": null
+          },
+          {
+            "ID": 6438,
+            "Text": null
+          },
+          {
+            "ID": 6439,
+            "Text": null
+          },
+          {
+            "ID": 6440,
+            "Text": "Alleviates poison buildup and cures poison.\nThis incantation can be cast while in motion."
+          },
+          {
+            "ID": 6441,
+            "Text": "Alleviates buildup of poison, blood loss, and sleep for the caster and nearby allies.\nAdditionally, cures poison."
+          },
+          {
+            "ID": 6442,
+            "Text": null
+          },
+          {
+            "ID": 6443,
+            "Text": null
+          },
+          {
+            "ID": 6444,
+            "Text": null
+          },
+          {
+            "ID": 6445,
+            "Text": null
+          },
+          {
+            "ID": 6446,
+            "Text": null
+          },
+          {
+            "ID": 6447,
+            "Text": null
+          },
+          {
+            "ID": 6448,
+            "Text": null
+          },
+          {
+            "ID": 6449,
+            "Text": null
+          },
+          {
+            "ID": 6450,
+            "Text": "Increases fire damage negation.\nThis incantation can be cast while in motion."
+          },
+          {
+            "ID": 6451,
+            "Text": null
+          },
+          {
+            "ID": 6452,
+            "Text": null
+          },
+          {
+            "ID": 6453,
+            "Text": null
+          },
+          {
+            "ID": 6454,
+            "Text": null
+          },
+          {
+            "ID": 6455,
+            "Text": null
+          },
+          {
+            "ID": 6456,
+            "Text": null
+          },
+          {
+            "ID": 6457,
+            "Text": null
+          },
+          {
+            "ID": 6458,
+            "Text": null
+          },
+          {
+            "ID": 6459,
+            "Text": null
+          },
+          {
+            "ID": 6460,
+            "Text": "Increases magic damage negation.\nThis incantation can be cast while in motion."
+          },
+          {
+            "ID": 6461,
+            "Text": null
+          },
+          {
+            "ID": 6462,
+            "Text": null
+          },
+          {
+            "ID": 6463,
+            "Text": null
+          },
+          {
+            "ID": 6464,
+            "Text": null
+          },
+          {
+            "ID": 6465,
+            "Text": null
+          },
+          {
+            "ID": 6466,
+            "Text": null
+          },
+          {
+            "ID": 6467,
+            "Text": null
+          },
+          {
+            "ID": 6468,
+            "Text": null
+          },
+          {
+            "ID": 6469,
+            "Text": null
+          },
+          {
+            "ID": 6470,
+            "Text": "Increases lightning damage negation.\nThis incantation can be cast while in motion."
+          },
+          {
+            "ID": 6471,
+            "Text": null
+          },
+          {
+            "ID": 6472,
+            "Text": null
+          },
+          {
+            "ID": 6473,
+            "Text": null
+          },
+          {
+            "ID": 6474,
+            "Text": null
+          },
+          {
+            "ID": 6475,
+            "Text": null
+          },
+          {
+            "ID": 6476,
+            "Text": null
+          },
+          {
+            "ID": 6477,
+            "Text": null
+          },
+          {
+            "ID": 6478,
+            "Text": null
+          },
+          {
+            "ID": 6479,
+            "Text": null
+          },
+          {
+            "ID": 6480,
+            "Text": "Increases holy damage negation.\nThis incantation can be cast while in motion."
+          },
+          {
+            "ID": 6481,
+            "Text": null
+          },
+          {
+            "ID": 6482,
+            "Text": null
+          },
+          {
+            "ID": 6483,
+            "Text": null
+          },
+          {
+            "ID": 6484,
+            "Text": null
+          },
+          {
+            "ID": 6485,
+            "Text": null
+          },
+          {
+            "ID": 6486,
+            "Text": null
+          },
+          {
+            "ID": 6487,
+            "Text": null
+          },
+          {
+            "ID": 6488,
+            "Text": null
+          },
+          {
+            "ID": 6489,
+            "Text": null
+          },
+          {
+            "ID": 6490,
+            "Text": "Greatly increases holy damage negation for the caster and nearby allies.\nHold to continue praying and delay activation."
+          },
+          {
+            "ID": 6491,
+            "Text": null
+          },
+          {
+            "ID": 6492,
+            "Text": null
+          },
+          {
+            "ID": 6493,
+            "Text": null
+          },
+          {
+            "ID": 6494,
+            "Text": null
+          },
+          {
+            "ID": 6495,
+            "Text": null
+          },
+          {
+            "ID": 6496,
+            "Text": null
+          },
+          {
+            "ID": 6497,
+            "Text": null
+          },
+          {
+            "ID": 6498,
+            "Text": null
+          },
+          {
+            "ID": 6499,
+            "Text": null
+          },
+          {
+            "ID": 6500,
+            "Text": "Releases a mist before the caster, dealing damage to all caught within, including the caster.\nThis sorcery can be cast while in motion."
+          },
+          {
+            "ID": 6501,
+            "Text": null
+          },
+          {
+            "ID": 6502,
+            "Text": null
+          },
+          {
+            "ID": 6503,
+            "Text": null
+          },
+          {
+            "ID": 6504,
+            "Text": null
+          },
+          {
+            "ID": 6505,
+            "Text": null
+          },
+          {
+            "ID": 6506,
+            "Text": null
+          },
+          {
+            "ID": 6507,
+            "Text": null
+          },
+          {
+            "ID": 6508,
+            "Text": null
+          },
+          {
+            "ID": 6509,
+            "Text": null
+          },
+          {
+            "ID": 6510,
+            "Text": "Completely silences the footsteps of the caster.\nAdditionally, reduces the sound produced by falling.\nThis incantation can be cast while in motion."
+          },
+          {
+            "ID": 6511,
+            "Text": null
+          },
+          {
+            "ID": 6512,
+            "Text": null
+          },
+          {
+            "ID": 6513,
+            "Text": null
+          },
+          {
+            "ID": 6514,
+            "Text": null
+          },
+          {
+            "ID": 6515,
+            "Text": null
+          },
+          {
+            "ID": 6516,
+            "Text": null
+          },
+          {
+            "ID": 6517,
+            "Text": null
+          },
+          {
+            "ID": 6518,
+            "Text": null
+          },
+          {
+            "ID": 6519,
+            "Text": null
+          },
+          {
+            "ID": 6520,
+            "Text": "Creates a pale gold shadow before the caster, luring foes of human build.\nThis incantation can be cast while in motion."
+          },
+          {
+            "ID": 6521,
+            "Text": null
+          },
+          {
+            "ID": 6522,
+            "Text": null
+          },
+          {
+            "ID": 6523,
+            "Text": null
+          },
+          {
+            "ID": 6524,
+            "Text": null
+          },
+          {
+            "ID": 6525,
+            "Text": null
+          },
+          {
+            "ID": 6526,
+            "Text": null
+          },
+          {
+            "ID": 6527,
+            "Text": null
+          },
+          {
+            "ID": 6528,
+            "Text": null
+          },
+          {
+            "ID": 6529,
+            "Text": null
+          },
+          {
+            "ID": 6530,
+            "Text": "Creates a veil of darkness that conceals the caster.\nThis incantation can be cast while in motion."
+          },
+          {
+            "ID": 6600,
+            "Text": "Increases attack power and damage negation for the caster and nearby allies.\nHold to continue praying and delay activation."
+          },
+          {
+            "ID": 6700,
+            "Text": "Produces a ring of light and fires it forwards. The ring of light returns to a position close to the caster before disappearing.\nThis incantation can be cast repeatedly."
+          },
+          {
+            "ID": 6701,
+            "Text": "Produces three rings of light and fires them forwards. The rings of light return to a position close to the caster before disappearing.\nThis incantation can be cast repeatedly."
+          },
+          {
+            "ID": 6702,
+            "Text": null
+          },
+          {
+            "ID": 6703,
+            "Text": null
+          },
+          {
+            "ID": 6704,
+            "Text": null
+          },
+          {
+            "ID": 6705,
+            "Text": null
+          },
+          {
+            "ID": 6706,
+            "Text": null
+          },
+          {
+            "ID": 6707,
+            "Text": null
+          },
+          {
+            "ID": 6708,
+            "Text": null
+          },
+          {
+            "ID": 6709,
+            "Text": null
+          },
+          {
+            "ID": 6710,
+            "Text": "Produces a golden ring of light and fires it across a wide area.\nCharging enhances range."
+          },
+          {
+            "ID": 6711,
+            "Text": null
+          },
+          {
+            "ID": 6712,
+            "Text": null
+          },
+          {
+            "ID": 6713,
+            "Text": null
+          },
+          {
+            "ID": 6714,
+            "Text": null
+          },
+          {
+            "ID": 6715,
+            "Text": null
+          },
+          {
+            "ID": 6716,
+            "Text": null
+          },
+          {
+            "ID": 6717,
+            "Text": null
+          },
+          {
+            "ID": 6718,
+            "Text": null
+          },
+          {
+            "ID": 6719,
+            "Text": null
+          },
+          {
+            "ID": 6720,
+            "Text": "Creates a stream of golden shooting stars that assail the area."
+          },
+          {
+            "ID": 6721,
+            "Text": null
+          },
+          {
+            "ID": 6722,
+            "Text": null
+          },
+          {
+            "ID": 6723,
+            "Text": null
+          },
+          {
+            "ID": 6724,
+            "Text": null
+          },
+          {
+            "ID": 6725,
+            "Text": null
+          },
+          {
+            "ID": 6726,
+            "Text": null
+          },
+          {
+            "ID": 6727,
+            "Text": null
+          },
+          {
+            "ID": 6728,
+            "Text": null
+          },
+          {
+            "ID": 6729,
+            "Text": null
+          },
+          {
+            "ID": 6730,
+            "Text": "Heals all negative statuses and dispels special effects."
+          },
+          {
+            "ID": 6731,
+            "Text": null
+          },
+          {
+            "ID": 6732,
+            "Text": null
+          },
+          {
+            "ID": 6733,
+            "Text": null
+          },
+          {
+            "ID": 6734,
+            "Text": null
+          },
+          {
+            "ID": 6735,
+            "Text": null
+          },
+          {
+            "ID": 6736,
+            "Text": null
+          },
+          {
+            "ID": 6737,
+            "Text": null
+          },
+          {
+            "ID": 6738,
+            "Text": null
+          },
+          {
+            "ID": 6739,
+            "Text": null
+          },
+          {
+            "ID": 6740,
+            "Text": "Enchants shield held in the left hand with the light of regression, increasing all forms of non-physical damage negation and ailment resistance.\n\nThis incantation can only be cast with the right hand."
+          },
+          {
+            "ID": 6741,
+            "Text": null
+          },
+          {
+            "ID": 6742,
+            "Text": null
+          },
+          {
+            "ID": 6743,
+            "Text": null
+          },
+          {
+            "ID": 6744,
+            "Text": null
+          },
+          {
+            "ID": 6745,
+            "Text": null
+          },
+          {
+            "ID": 6746,
+            "Text": null
+          },
+          {
+            "ID": 6747,
+            "Text": null
+          },
+          {
+            "ID": 6748,
+            "Text": null
+          },
+          {
+            "ID": 6749,
+            "Text": null
+          },
+          {
+            "ID": 6750,
+            "Text": "Creates an image of Order, dealing holy damage to nearby foes.\nThis incantation is especially damaging to Those Who Live in Death. Any felled by this incantation cannot be revived."
+          },
+          {
+            "ID": 6751,
+            "Text": null
+          },
+          {
+            "ID": 6752,
+            "Text": null
+          },
+          {
+            "ID": 6753,
+            "Text": null
+          },
+          {
+            "ID": 6754,
+            "Text": null
+          },
+          {
+            "ID": 6755,
+            "Text": null
+          },
+          {
+            "ID": 6756,
+            "Text": null
+          },
+          {
+            "ID": 6757,
+            "Text": null
+          },
+          {
+            "ID": 6758,
+            "Text": null
+          },
+          {
+            "ID": 6759,
+            "Text": null
+          },
+          {
+            "ID": 6760,
+            "Text": "Automatically retaliate upon receiving a certain number of blows."
+          },
+          {
+            "ID": 6761,
+            "Text": null
+          },
+          {
+            "ID": 6762,
+            "Text": null
+          },
+          {
+            "ID": 6763,
+            "Text": null
+          },
+          {
+            "ID": 6764,
+            "Text": null
+          },
+          {
+            "ID": 6765,
+            "Text": null
+          },
+          {
+            "ID": 6766,
+            "Text": null
+          },
+          {
+            "ID": 6767,
+            "Text": null
+          },
+          {
+            "ID": 6768,
+            "Text": null
+          },
+          {
+            "ID": 6769,
+            "Text": null
+          },
+          {
+            "ID": 6770,
+            "Text": "Enchants armament held in the right hand with holy-affinity attacks. This incantation is especially damaging to Those Who Live in Death. Any felled by this incantation cannot be revived.\nCan only be cast with the left hand."
+          },
+          {
+            "ID": 6771,
+            "Text": null
+          },
+          {
+            "ID": 6772,
+            "Text": null
+          },
+          {
+            "ID": 6773,
+            "Text": null
+          },
+          {
+            "ID": 6774,
+            "Text": null
+          },
+          {
+            "ID": 6775,
+            "Text": null
+          },
+          {
+            "ID": 6776,
+            "Text": null
+          },
+          {
+            "ID": 6777,
+            "Text": null
+          },
+          {
+            "ID": 6778,
+            "Text": null
+          },
+          {
+            "ID": 6779,
+            "Text": null
+          },
+          {
+            "ID": 6780,
+            "Text": "Alleviates death blight buildup."
+          },
+          {
+            "ID": 6800,
+            "Text": "Swiftly flings a number of sharp rock shards.\nThis incantation can be cast without delay after performing another action."
+          },
+          {
+            "ID": 6801,
+            "Text": null
+          },
+          {
+            "ID": 6802,
+            "Text": null
+          },
+          {
+            "ID": 6803,
+            "Text": null
+          },
+          {
+            "ID": 6804,
+            "Text": null
+          },
+          {
+            "ID": 6805,
+            "Text": null
+          },
+          {
+            "ID": 6806,
+            "Text": null
+          },
+          {
+            "ID": 6807,
+            "Text": null
+          },
+          {
+            "ID": 6808,
+            "Text": null
+          },
+          {
+            "ID": 6809,
+            "Text": null
+          },
+          {
+            "ID": 6810,
+            "Text": "Hurls a boulder before the caster.\nThis incantation can be cast repeatedly."
+          },
+          {
+            "ID": 6811,
+            "Text": null
+          },
+          {
+            "ID": 6812,
+            "Text": null
+          },
+          {
+            "ID": 6813,
+            "Text": null
+          },
+          {
+            "ID": 6814,
+            "Text": null
+          },
+          {
+            "ID": 6815,
+            "Text": null
+          },
+          {
+            "ID": 6816,
+            "Text": null
+          },
+          {
+            "ID": 6817,
+            "Text": null
+          },
+          {
+            "ID": 6818,
+            "Text": null
+          },
+          {
+            "ID": 6819,
+            "Text": null
+          },
+          {
+            "ID": 6820,
+            "Text": "Creates beast claws that rend the land with shockwaves.\nCharging enhances potency."
+          },
+          {
+            "ID": 6821,
+            "Text": null
+          },
+          {
+            "ID": 6822,
+            "Text": null
+          },
+          {
+            "ID": 6823,
+            "Text": null
+          },
+          {
+            "ID": 6824,
+            "Text": null
+          },
+          {
+            "ID": 6825,
+            "Text": null
+          },
+          {
+            "ID": 6826,
+            "Text": null
+          },
+          {
+            "ID": 6827,
+            "Text": null
+          },
+          {
+            "ID": 6828,
+            "Text": null
+          },
+          {
+            "ID": 6829,
+            "Text": null
+          },
+          {
+            "ID": 6830,
+            "Text": "Creates beast claws that rend surroundings with shockwaves."
+          },
+          {
+            "ID": 6831,
+            "Text": null
+          },
+          {
+            "ID": 6832,
+            "Text": null
+          },
+          {
+            "ID": 6833,
+            "Text": null
+          },
+          {
+            "ID": 6834,
+            "Text": null
+          },
+          {
+            "ID": 6835,
+            "Text": null
+          },
+          {
+            "ID": 6836,
+            "Text": null
+          },
+          {
+            "ID": 6837,
+            "Text": null
+          },
+          {
+            "ID": 6838,
+            "Text": null
+          },
+          {
+            "ID": 6839,
+            "Text": null
+          },
+          {
+            "ID": 6840,
+            "Text": "Fills the body with bestial vigor, restoring HP over a period of time."
+          },
+          {
+            "ID": 6841,
+            "Text": null
+          },
+          {
+            "ID": 6842,
+            "Text": null
+          },
+          {
+            "ID": 6843,
+            "Text": null
+          },
+          {
+            "ID": 6844,
+            "Text": null
+          },
+          {
+            "ID": 6845,
+            "Text": null
+          },
+          {
+            "ID": 6846,
+            "Text": null
+          },
+          {
+            "ID": 6847,
+            "Text": null
+          },
+          {
+            "ID": 6848,
+            "Text": null
+          },
+          {
+            "ID": 6849,
+            "Text": null
+          },
+          {
+            "ID": 6850,
+            "Text": "Fills the body with bestial vigor, alleviating buildup of frost and blood loss."
+          },
+          {
+            "ID": 6900,
+            "Text": "Summons a lightning spear and hurls it before the caster.\nCharging causes a lightning bolt to strike the point of impact."
+          },
+          {
+            "ID": 6901,
+            "Text": null
+          },
+          {
+            "ID": 6902,
+            "Text": null
+          },
+          {
+            "ID": 6903,
+            "Text": null
+          },
+          {
+            "ID": 6904,
+            "Text": null
+          },
+          {
+            "ID": 6905,
+            "Text": null
+          },
+          {
+            "ID": 6906,
+            "Text": null
+          },
+          {
+            "ID": 6907,
+            "Text": null
+          },
+          {
+            "ID": 6908,
+            "Text": null
+          },
+          {
+            "ID": 6909,
+            "Text": null
+          },
+          {
+            "ID": 6910,
+            "Text": "Summons a red bolt of lightning that scatters and spreads around the surrounding area.\nCharging enhances the range of the lightning bolt."
+          },
+          {
+            "ID": 6911,
+            "Text": null
+          },
+          {
+            "ID": 6912,
+            "Text": null
+          },
+          {
+            "ID": 6913,
+            "Text": null
+          },
+          {
+            "ID": 6914,
+            "Text": null
+          },
+          {
+            "ID": 6915,
+            "Text": null
+          },
+          {
+            "ID": 6916,
+            "Text": null
+          },
+          {
+            "ID": 6917,
+            "Text": null
+          },
+          {
+            "ID": 6918,
+            "Text": null
+          },
+          {
+            "ID": 6919,
+            "Text": null
+          },
+          {
+            "ID": 6920,
+            "Text": "Summons a bolt of lightning that scatters and spreads around the surrounding area.\nThis incantation can be cast repeatedly."
+          },
+          {
+            "ID": 6921,
+            "Text": "Creates a spear of ice lightning and stabs it into the ground from above.\nOn impact, the spear will burst into trails of lightning advancing forwards."
+          },
+          {
+            "ID": 6922,
+            "Text": null
+          },
+          {
+            "ID": 6923,
+            "Text": null
+          },
+          {
+            "ID": 6924,
+            "Text": null
+          },
+          {
+            "ID": 6925,
+            "Text": null
+          },
+          {
+            "ID": 6926,
+            "Text": null
+          },
+          {
+            "ID": 6927,
+            "Text": null
+          },
+          {
+            "ID": 6928,
+            "Text": null
+          },
+          {
+            "ID": 6929,
+            "Text": null
+          },
+          {
+            "ID": 6930,
+            "Text": "Summons a bolt of lightning to strike foes from above.\nThis incantation can be cast repeatedly."
+          },
+          {
+            "ID": 6931,
+            "Text": null
+          },
+          {
+            "ID": 6932,
+            "Text": null
+          },
+          {
+            "ID": 6933,
+            "Text": null
+          },
+          {
+            "ID": 6934,
+            "Text": null
+          },
+          {
+            "ID": 6935,
+            "Text": null
+          },
+          {
+            "ID": 6936,
+            "Text": null
+          },
+          {
+            "ID": 6937,
+            "Text": null
+          },
+          {
+            "ID": 6938,
+            "Text": null
+          },
+          {
+            "ID": 6939,
+            "Text": null
+          },
+          {
+            "ID": 6940,
+            "Text": "Creates a spear of red lightning and stabs it into the ground from above.\nOn impact, the spear will burst into trails of lightning covering the area."
+          },
+          {
+            "ID": 6941,
+            "Text": "Summons two spears of red lightning and stabs them into the ground from above, one after another.\nOn impact, each spear will burst into trails of lightning covering the area."
+          },
+          {
+            "ID": 6942,
+            "Text": null
+          },
+          {
+            "ID": 6943,
+            "Text": null
+          },
+          {
+            "ID": 6944,
+            "Text": null
+          },
+          {
+            "ID": 6945,
+            "Text": null
+          },
+          {
+            "ID": 6946,
+            "Text": null
+          },
+          {
+            "ID": 6947,
+            "Text": null
+          },
+          {
+            "ID": 6948,
+            "Text": null
+          },
+          {
+            "ID": 6949,
+            "Text": null
+          },
+          {
+            "ID": 6950,
+            "Text": "Creates a red-lightning glaive and sweeps the area from above. This attack unleashes trails of lightning."
+          },
+          {
+            "ID": 6951,
+            "Text": null
+          },
+          {
+            "ID": 6952,
+            "Text": null
+          },
+          {
+            "ID": 6953,
+            "Text": null
+          },
+          {
+            "ID": 6954,
+            "Text": null
+          },
+          {
+            "ID": 6955,
+            "Text": null
+          },
+          {
+            "ID": 6956,
+            "Text": null
+          },
+          {
+            "ID": 6957,
+            "Text": null
+          },
+          {
+            "ID": 6958,
+            "Text": null
+          },
+          {
+            "ID": 6959,
+            "Text": null
+          },
+          {
+            "ID": 6960,
+            "Text": "Enchants armament held in the right hand with lightning-affinity attacks.\n\nThis incantation can only be cast with the left hand."
+          },
+          {
+            "ID": 6961,
+            "Text": null
+          },
+          {
+            "ID": 6962,
+            "Text": null
+          },
+          {
+            "ID": 6963,
+            "Text": null
+          },
+          {
+            "ID": 6964,
+            "Text": null
+          },
+          {
+            "ID": 6965,
+            "Text": null
+          },
+          {
+            "ID": 6966,
+            "Text": null
+          },
+          {
+            "ID": 6967,
+            "Text": null
+          },
+          {
+            "ID": 6968,
+            "Text": null
+          },
+          {
+            "ID": 6969,
+            "Text": null
+          },
+          {
+            "ID": 6970,
+            "Text": "Enchants armament held in the right hand with lightning-affinity attacks. However, lightning damage negation will be reduced.\n\nThis incantation can only be cast with the left hand."
+          },
+          {
+            "ID": 6971,
+            "Text": "Attacks become easier to deflect and resistance to all ailments is increased.\nHowever, lightning damage negation will be reduced."
+          },
+          {
+            "ID": 7000,
+            "Text": "Transforms caster into a dragon to spew flaming breath.\nCharging extends duration."
+          },
+          {
+            "ID": 7001,
+            "Text": "Transforms caster into a dragon to spew flaming breath from above.\nCharging extends duration. This incantation can be used while jumping."
+          },
+          {
+            "ID": 7002,
+            "Text": null
+          },
+          {
+            "ID": 7003,
+            "Text": null
+          },
+          {
+            "ID": 7004,
+            "Text": null
+          },
+          {
+            "ID": 7005,
+            "Text": null
+          },
+          {
+            "ID": 7006,
+            "Text": null
+          },
+          {
+            "ID": 7007,
+            "Text": null
+          },
+          {
+            "ID": 7008,
+            "Text": null
+          },
+          {
+            "ID": 7009,
+            "Text": null
+          },
+          {
+            "ID": 7010,
+            "Text": "Transforms caster into a wyrm to spew magma breath.\nAllows one follow-up attack."
+          },
+          {
+            "ID": 7011,
+            "Text": "Transforms caster into a great wyrm to spew a large volume of magma breath.\nAllows one follow-up attack."
+          },
+          {
+            "ID": 7012,
+            "Text": null
+          },
+          {
+            "ID": 7013,
+            "Text": null
+          },
+          {
+            "ID": 7014,
+            "Text": null
+          },
+          {
+            "ID": 7015,
+            "Text": null
+          },
+          {
+            "ID": 7016,
+            "Text": null
+          },
+          {
+            "ID": 7017,
+            "Text": null
+          },
+          {
+            "ID": 7018,
+            "Text": null
+          },
+          {
+            "ID": 7019,
+            "Text": null
+          },
+          {
+            "ID": 7020,
+            "Text": "Transforms caster into a dragon to spew icy breath.\nCharging extends duration."
+          },
+          {
+            "ID": 7021,
+            "Text": "Transforms caster into a dragon to spew icy breath from above.\nCharging extends duration. This incantation can be cast while jumping."
+          },
+          {
+            "ID": 7022,
+            "Text": null
+          },
+          {
+            "ID": 7023,
+            "Text": null
+          },
+          {
+            "ID": 7024,
+            "Text": null
+          },
+          {
+            "ID": 7025,
+            "Text": null
+          },
+          {
+            "ID": 7026,
+            "Text": null
+          },
+          {
+            "ID": 7027,
+            "Text": null
+          },
+          {
+            "ID": 7028,
+            "Text": null
+          },
+          {
+            "ID": 7029,
+            "Text": null
+          },
+          {
+            "ID": 7030,
+            "Text": "Transforms caster into a dragon to spew scarlet rot breath.\nCharging extends duration."
+          },
+          {
+            "ID": 7031,
+            "Text": "Transforms caster into a dragon to spew scarlet rot breath from above.\nCharging extends duration. This incantation can be cast while jumping."
+          },
+          {
+            "ID": 7032,
+            "Text": null
+          },
+          {
+            "ID": 7033,
+            "Text": null
+          },
+          {
+            "ID": 7034,
+            "Text": null
+          },
+          {
+            "ID": 7035,
+            "Text": null
+          },
+          {
+            "ID": 7036,
+            "Text": null
+          },
+          {
+            "ID": 7037,
+            "Text": null
+          },
+          {
+            "ID": 7038,
+            "Text": null
+          },
+          {
+            "ID": 7039,
+            "Text": null
+          },
+          {
+            "ID": 7040,
+            "Text": "Transforms caster into a dragon to spew magic breath.\nCharging extends duration."
+          },
+          {
+            "ID": 7041,
+            "Text": "Transforms caster into a dragon to spew magic breath from above.\nCharging extends duration. This incantation can be cast while jumping."
+          },
+          {
+            "ID": 7042,
+            "Text": null
+          },
+          {
+            "ID": 7043,
+            "Text": null
+          },
+          {
+            "ID": 7044,
+            "Text": null
+          },
+          {
+            "ID": 7045,
+            "Text": null
+          },
+          {
+            "ID": 7046,
+            "Text": null
+          },
+          {
+            "ID": 7047,
+            "Text": null
+          },
+          {
+            "ID": 7048,
+            "Text": null
+          },
+          {
+            "ID": 7049,
+            "Text": null
+          },
+          {
+            "ID": 7050,
+            "Text": "Transforms caster into the Dragonlord to spew golden breath from above.\nThis incantation can be cast while jumping."
+          },
+          {
+            "ID": 7051,
+            "Text": null
+          },
+          {
+            "ID": 7052,
+            "Text": null
+          },
+          {
+            "ID": 7053,
+            "Text": null
+          },
+          {
+            "ID": 7054,
+            "Text": null
+          },
+          {
+            "ID": 7055,
+            "Text": null
+          },
+          {
+            "ID": 7056,
+            "Text": null
+          },
+          {
+            "ID": 7057,
+            "Text": null
+          },
+          {
+            "ID": 7058,
+            "Text": null
+          },
+          {
+            "ID": 7059,
+            "Text": null
+          },
+          {
+            "ID": 7060,
+            "Text": "Transforms caster into a dragon to tear through foes with dragon claws.\nAllows one follow-up attack."
+          },
+          {
+            "ID": 7080,
+            "Text": "Transforms caster into a dragon to bite enemies before them."
+          },
+          {
+            "ID": 7081,
+            "Text": null
+          },
+          {
+            "ID": 7082,
+            "Text": null
+          },
+          {
+            "ID": 7083,
+            "Text": null
+          },
+          {
+            "ID": 7084,
+            "Text": null
+          },
+          {
+            "ID": 7085,
+            "Text": null
+          },
+          {
+            "ID": 7086,
+            "Text": null
+          },
+          {
+            "ID": 7087,
+            "Text": null
+          },
+          {
+            "ID": 7088,
+            "Text": null
+          },
+          {
+            "ID": 7089,
+            "Text": null
+          },
+          {
+            "ID": 7090,
+            "Text": "Transforms caster into a dragon to emit a terrible roar, reducing the attack power and damage negation of nearby enemies."
+          },
+          {
+            "ID": 7110,
+            "Text": null
+          },
+          {
+            "ID": 7111,
+            "Text": null
+          },
+          {
+            "ID": 7200,
+            "Text": "Secretes countless sticky threads, launching them forwards."
+          },
+          {
+            "ID": 7201,
+            "Text": null
+          },
+          {
+            "ID": 7202,
+            "Text": null
+          },
+          {
+            "ID": 7203,
+            "Text": null
+          },
+          {
+            "ID": 7204,
+            "Text": null
+          },
+          {
+            "ID": 7205,
+            "Text": null
+          },
+          {
+            "ID": 7206,
+            "Text": null
+          },
+          {
+            "ID": 7207,
+            "Text": null
+          },
+          {
+            "ID": 7208,
+            "Text": null
+          },
+          {
+            "ID": 7209,
+            "Text": null
+          },
+          {
+            "ID": 7210,
+            "Text": "Releases a swarm of bloodflies. The vile swarm deals damage and builds up onset of blood loss.\nThis incantation can be cast while in motion."
+          },
+          {
+            "ID": 7211,
+            "Text": null
+          },
+          {
+            "ID": 7212,
+            "Text": null
+          },
+          {
+            "ID": 7213,
+            "Text": null
+          },
+          {
+            "ID": 7214,
+            "Text": null
+          },
+          {
+            "ID": 7215,
+            "Text": null
+          },
+          {
+            "ID": 7216,
+            "Text": null
+          },
+          {
+            "ID": 7217,
+            "Text": null
+          },
+          {
+            "ID": 7218,
+            "Text": null
+          },
+          {
+            "ID": 7219,
+            "Text": null
+          },
+          {
+            "ID": 7220,
+            "Text": "Releases a poisonous mist before the caster.\nThis incantation can be cast while in motion."
+          },
+          {
+            "ID": 7221,
+            "Text": null
+          },
+          {
+            "ID": 7222,
+            "Text": null
+          },
+          {
+            "ID": 7223,
+            "Text": null
+          },
+          {
+            "ID": 7224,
+            "Text": null
+          },
+          {
+            "ID": 7225,
+            "Text": null
+          },
+          {
+            "ID": 7226,
+            "Text": null
+          },
+          {
+            "ID": 7227,
+            "Text": null
+          },
+          {
+            "ID": 7228,
+            "Text": null
+          },
+          {
+            "ID": 7229,
+            "Text": null
+          },
+          {
+            "ID": 7230,
+            "Text": "Enchants armament held in the right hand with poison.\nThis incantation can be cast while in motion.\n\nCan only be cast with the left hand."
+          },
+          {
+            "ID": 7231,
+            "Text": null
+          },
+          {
+            "ID": 7232,
+            "Text": null
+          },
+          {
+            "ID": 7233,
+            "Text": null
+          },
+          {
+            "ID": 7234,
+            "Text": null
+          },
+          {
+            "ID": 7235,
+            "Text": null
+          },
+          {
+            "ID": 7236,
+            "Text": null
+          },
+          {
+            "ID": 7237,
+            "Text": null
+          },
+          {
+            "ID": 7238,
+            "Text": null
+          },
+          {
+            "ID": 7239,
+            "Text": null
+          },
+          {
+            "ID": 7240,
+            "Text": "Creates a gigantic flower that blooms into an explosion of scarlet rot."
+          },
+          {
+            "ID": 7300,
+            "Text": "Latches onto foes, spreading the madness.\nThis incantation also causes buildup of madness in the caster, and is only effective for Nightfarers."
+          },
+          {
+            "ID": 7301,
+            "Text": null
+          },
+          {
+            "ID": 7302,
+            "Text": null
+          },
+          {
+            "ID": 7303,
+            "Text": null
+          },
+          {
+            "ID": 7304,
+            "Text": null
+          },
+          {
+            "ID": 7305,
+            "Text": null
+          },
+          {
+            "ID": 7306,
+            "Text": null
+          },
+          {
+            "ID": 7307,
+            "Text": null
+          },
+          {
+            "ID": 7308,
+            "Text": null
+          },
+          {
+            "ID": 7309,
+            "Text": null
+          },
+          {
+            "ID": 7310,
+            "Text": "Causes the yellow flame of frenzy to burst forth from the caster\u0027s eyes.\nCharging increases the range of the burst."
+          },
+          {
+            "ID": 7311,
+            "Text": "Causes the yellow flame of frenzy to violently burst forth from the caster\u0027s eyes.\nHold to continue channeling the flame. This incantation can be used while in motion."
+          },
+          {
+            "ID": 7312,
+            "Text": null
+          },
+          {
+            "ID": 7313,
+            "Text": null
+          },
+          {
+            "ID": 7314,
+            "Text": null
+          },
+          {
+            "ID": 7315,
+            "Text": null
+          },
+          {
+            "ID": 7316,
+            "Text": null
+          },
+          {
+            "ID": 7317,
+            "Text": null
+          },
+          {
+            "ID": 7318,
+            "Text": null
+          },
+          {
+            "ID": 7319,
+            "Text": null
+          },
+          {
+            "ID": 7320,
+            "Text": "Releases concentrated blasts of the yellow flame of frenzy from the caster\u0027s eyes.\nCharging enhances potency, enabling the blasts to penetrate the enemy\u0027s guard."
+          },
+          {
+            "ID": 7321,
+            "Text": null
+          },
+          {
+            "ID": 7322,
+            "Text": null
+          },
+          {
+            "ID": 7323,
+            "Text": null
+          },
+          {
+            "ID": 7324,
+            "Text": null
+          },
+          {
+            "ID": 7325,
+            "Text": null
+          },
+          {
+            "ID": 7326,
+            "Text": null
+          },
+          {
+            "ID": 7327,
+            "Text": null
+          },
+          {
+            "ID": 7328,
+            "Text": null
+          },
+          {
+            "ID": 7329,
+            "Text": null
+          },
+          {
+            "ID": 7330,
+            "Text": "Releases a maddening shriek that causes madness buildup in self and those nearby, making enemies more likely to target caster. Boosts attack power while lowering damage negation."
+          },
+          {
+            "ID": 7500,
+            "Text": "Creates a supple tail that sweeps through foes before the caster.\nCharging enhances potency."
+          },
+          {
+            "ID": 7501,
+            "Text": null
+          },
+          {
+            "ID": 7502,
+            "Text": null
+          },
+          {
+            "ID": 7503,
+            "Text": null
+          },
+          {
+            "ID": 7504,
+            "Text": null
+          },
+          {
+            "ID": 7505,
+            "Text": null
+          },
+          {
+            "ID": 7506,
+            "Text": null
+          },
+          {
+            "ID": 7507,
+            "Text": null
+          },
+          {
+            "ID": 7508,
+            "Text": null
+          },
+          {
+            "ID": 7509,
+            "Text": null
+          },
+          {
+            "ID": 7510,
+            "Text": "Creates a mighty horn on the caster\u0027s shoulder to gore foes from a low stance.\nCharging allows the caster to barrel into foes before delivering the final attack."
+          },
+          {
+            "ID": 7511,
+            "Text": null
+          },
+          {
+            "ID": 7512,
+            "Text": null
+          },
+          {
+            "ID": 7513,
+            "Text": null
+          },
+          {
+            "ID": 7514,
+            "Text": null
+          },
+          {
+            "ID": 7515,
+            "Text": null
+          },
+          {
+            "ID": 7516,
+            "Text": null
+          },
+          {
+            "ID": 7517,
+            "Text": null
+          },
+          {
+            "ID": 7518,
+            "Text": null
+          },
+          {
+            "ID": 7519,
+            "Text": null
+          },
+          {
+            "ID": 7520,
+            "Text": "Creates a throat pouch on the caster\u0027s neck, allowing them to spew fiery breath while walking.\nCharging increases duration of the breath."
+          },
+          {
+            "ID": 7521,
+            "Text": null
+          },
+          {
+            "ID": 7522,
+            "Text": null
+          },
+          {
+            "ID": 7523,
+            "Text": null
+          },
+          {
+            "ID": 7524,
+            "Text": null
+          },
+          {
+            "ID": 7525,
+            "Text": null
+          },
+          {
+            "ID": 7526,
+            "Text": null
+          },
+          {
+            "ID": 7527,
+            "Text": null
+          },
+          {
+            "ID": 7528,
+            "Text": null
+          },
+          {
+            "ID": 7529,
+            "Text": null
+          },
+          {
+            "ID": 7530,
+            "Text": "Creates an illusory black blade and emits a wave of light.\nThis can be followed up with one additional attack."
+          },
+          {
+            "ID": 7900,
+            "Text": "Sets both the caster and the surrounding area ablaze with raging flames. The caster\u0027s body will remain engulfed in flame for a while, burning them and any who draw near. Charging enhances potency."
+          },
+          {
+            "ID": 7901,
+            "Text": null
+          },
+          {
+            "ID": 7902,
+            "Text": null
+          },
+          {
+            "ID": 7903,
+            "Text": "Greatly increases lightning damage negation for the caster and nearby allies.\nHold to continue praying, delaying the effect."
+          },
+          {
+            "ID": 8100,
+            "Text": "Readying weapon gathers the power of the storm. Attacking unleashes the whirling tempest."
+          },
+          {
+            "ID": 8101,
+            "Text": "Readying weapon gathers the power of the storm. Attacking unleashes the whirling tempest."
+          },
+          {
+            "ID": 9999,
+            "Text": "Test"
+          }
+        ],
+        "Version": 2,
+        "BigEndian": false,
+        "Unicode": true,
+        "Compression": 1
+      }
+    }
+  ]
+}

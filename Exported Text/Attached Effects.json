@@ -1,0 +1,4502 @@
+{
+  "Name": "Attached Effects",
+  "FmgWrappers": [
+    {
+      "Name": "AttachEffectName.fmg",
+      "ID": 44,
+      "Fmg": {
+        "Name": "AttachEffectName.fmg",
+        "Entries": [
+          {
+            "ID": 1,
+            "Text": null
+          },
+          {
+            "ID": 2,
+            "Text": null
+          },
+          {
+            "ID": 3,
+            "Text": null
+          },
+          {
+            "ID": 100,
+            "Text": null
+          },
+          {
+            "ID": 310000,
+            "Text": "Increased Maximum HP"
+          },
+          {
+            "ID": 310100,
+            "Text": "Increased Maximum FP"
+          },
+          {
+            "ID": 310200,
+            "Text": "Increased Maximum Stamina"
+          },
+          {
+            "ID": 310400,
+            "Text": "Increased Maximum HP"
+          },
+          {
+            "ID": 310401,
+            "Text": "Increased Maximum Stamina"
+          },
+          {
+            "ID": 311000,
+            "Text": "Improved Item Discovery"
+          },
+          {
+            "ID": 311100,
+            "Text": "More Runes From Defeated Enemies"
+          },
+          {
+            "ID": 311500,
+            "Text": "Improved Stamina Recovery"
+          },
+          {
+            "ID": 311600,
+            "Text": "Improved Blood Loss Resistance"
+          },
+          {
+            "ID": 311601,
+            "Text": "Improved Frost Resistance"
+          },
+          {
+            "ID": 311700,
+            "Text": "Improved Poison Resistance"
+          },
+          {
+            "ID": 311701,
+            "Text": "Improved Rot Resistance"
+          },
+          {
+            "ID": 311800,
+            "Text": "Improved Sleep Resistance"
+          },
+          {
+            "ID": 311801,
+            "Text": "Improved Madness Resistance"
+          },
+          {
+            "ID": 311900,
+            "Text": "Improved Death Blight Resistance"
+          },
+          {
+            "ID": 312000,
+            "Text": "Improved Poison \u0026 Rot Resistance"
+          },
+          {
+            "ID": 312001,
+            "Text": "Improved Blood Loss \u0026 Frost Resistance"
+          },
+          {
+            "ID": 312002,
+            "Text": "Improved Sleep \u0026 Madness Resistance"
+          },
+          {
+            "ID": 312100,
+            "Text": "Improved Poise"
+          },
+          {
+            "ID": 312300,
+            "Text": "Improved Skill Attack Power"
+          },
+          {
+            "ID": 312500,
+            "Text": "Improved Dexterity"
+          },
+          {
+            "ID": 312501,
+            "Text": "Successive Attacks Boost Attack Power"
+          },
+          {
+            "ID": 320000,
+            "Text": "Improved Magic Attack Power"
+          },
+          {
+            "ID": 320001,
+            "Text": "Impaired Physical Damage Negation"
+          },
+          {
+            "ID": 320100,
+            "Text": "Improved Lightning Attack Power"
+          },
+          {
+            "ID": 320101,
+            "Text": "Impaired Physical Damage Negation"
+          },
+          {
+            "ID": 320200,
+            "Text": "Improved Fire Attack Power"
+          },
+          {
+            "ID": 320201,
+            "Text": "Impaired Physical Damage Negation"
+          },
+          {
+            "ID": 320300,
+            "Text": "Improved Holy Attack Power"
+          },
+          {
+            "ID": 320301,
+            "Text": "Impaired Physical Damage Negation"
+          },
+          {
+            "ID": 320400,
+            "Text": "Improved Attack Power at Low HP"
+          },
+          {
+            "ID": 320500,
+            "Text": "Improved Attack Power at Full HP"
+          },
+          {
+            "ID": 320600,
+            "Text": "Improved Thrusting Counterattack"
+          },
+          {
+            "ID": 320700,
+            "Text": "Improved Guard Breaking"
+          },
+          {
+            "ID": 320800,
+            "Text": "Successive Attacks Boost Attack Power"
+          },
+          {
+            "ID": 320900,
+            "Text": "Improved Critical Hits"
+          },
+          {
+            "ID": 321000,
+            "Text": "Projectile Damage Drop-Off Reduced"
+          },
+          {
+            "ID": 321200,
+            "Text": "Improved Chain Attack Finishers"
+          },
+          {
+            "ID": 321300,
+            "Text": "Improved Charge Attacks"
+          },
+          {
+            "ID": 321500,
+            "Text": "Improved Ranged Weapon Attacks"
+          },
+          {
+            "ID": 321600,
+            "Text": "Blood Loss in Vicinity Increases Attack Power"
+          },
+          {
+            "ID": 321700,
+            "Text": "Poison \u0026 Rot in Vicinity Increases Attack Power"
+          },
+          {
+            "ID": 321800,
+            "Text": "Improved Jump Attacks"
+          },
+          {
+            "ID": 321900,
+            "Text": "Improved Roar \u0026 Breath Attacks"
+          },
+          {
+            "ID": 322000,
+            "Text": "Improved Guard Counters"
+          },
+          {
+            "ID": 322100,
+            "Text": "Improved Throwing Pots"
+          },
+          {
+            "ID": 322200,
+            "Text": "Improved Perfuming Arts"
+          },
+          {
+            "ID": 330000,
+            "Text": "Improved Sorceries"
+          },
+          {
+            "ID": 330400,
+            "Text": "Improved Incantations"
+          },
+          {
+            "ID": 330600,
+            "Text": "Extended Spell Duration"
+          },
+          {
+            "ID": 330700,
+            "Text": "Improved Spell Casting Speed"
+          },
+          {
+            "ID": 330800,
+            "Text": "Reduced Spell FP Cost"
+          },
+          {
+            "ID": 330801,
+            "Text": "Reduced Maximum HP"
+          },
+          {
+            "ID": 330900,
+            "Text": "Improved Charged Spells \u0026 Skills"
+          },
+          {
+            "ID": 340000,
+            "Text": "Improved Physical Damage Negation"
+          },
+          {
+            "ID": 340100,
+            "Text": "Improved Magic Damage Negation"
+          },
+          {
+            "ID": 340200,
+            "Text": "Improved Fire Damage Negation"
+          },
+          {
+            "ID": 340300,
+            "Text": "Improved Lightning Damage Negation"
+          },
+          {
+            "ID": 340400,
+            "Text": "Improved Holy Damage Negation"
+          },
+          {
+            "ID": 340500,
+            "Text": "Improved Affinity Damage Negation"
+          },
+          {
+            "ID": 340700,
+            "Text": "Improved Dodging"
+          },
+          {
+            "ID": 340701,
+            "Text": "Impaired Damage Negation"
+          },
+          {
+            "ID": 340800,
+            "Text": "Improved Damage Negation at Low HP"
+          },
+          {
+            "ID": 340900,
+            "Text": "Improved Damage Negation at Full HP"
+          },
+          {
+            "ID": 341000,
+            "Text": "Improved Guarding Ability"
+          },
+          {
+            "ID": 350000,
+            "Text": "Improved Flask HP Restoration"
+          },
+          {
+            "ID": 350200,
+            "Text": "Continuous HP Recovery"
+          },
+          {
+            "ID": 350300,
+            "Text": "Defeating Enemies Restores HP"
+          },
+          {
+            "ID": 350400,
+            "Text": "Successive Attack HP Restoration"
+          },
+          {
+            "ID": 350500,
+            "Text": "Critical Hit HP Restoration"
+          },
+          {
+            "ID": 350600,
+            "Text": "Critical Hit FP Restoration"
+          },
+          {
+            "ID": 360200,
+            "Text": "Reduced Skill FP Cost"
+          },
+          {
+            "ID": 360700,
+            "Text": "No Rune Loss or Level Down Upon Death"
+          },
+          {
+            "ID": 361100,
+            "Text": "Defeating Enemies Restores FP"
+          },
+          {
+            "ID": 370000,
+            "Text": "Improved Item Discovery"
+          },
+          {
+            "ID": 370001,
+            "Text": "More Runes From Defeated Enemies"
+          },
+          {
+            "ID": 370002,
+            "Text": "Continuous HP Loss"
+          },
+          {
+            "ID": 6000800,
+            "Text": "Character Skill Cooldown Reduction \u002B4"
+          },
+          {
+            "ID": 6000801,
+            "Text": "Character Skill Cooldown Reduction \u002B5"
+          },
+          {
+            "ID": 6000900,
+            "Text": "Ultimate Art Auto Charge \u002B4"
+          },
+          {
+            "ID": 6000901,
+            "Text": "Ultimate Art Auto Charge \u002B5"
+          },
+          {
+            "ID": 6001000,
+            "Text": "Poise \u002B4"
+          },
+          {
+            "ID": 6001001,
+            "Text": "Poise \u002B5"
+          },
+          {
+            "ID": 6001400,
+            "Text": "Physical Attack Up \u002B4\n"
+          },
+          {
+            "ID": 6001401,
+            "Text": null
+          },
+          {
+            "ID": 6001500,
+            "Text": "Magic Attack Power Up \u002B3\n"
+          },
+          {
+            "ID": 6001501,
+            "Text": "Magic Attack Power Up \u002B4\n"
+          },
+          {
+            "ID": 6001600,
+            "Text": "Fire Attack Power Up \u002B3\n"
+          },
+          {
+            "ID": 6001601,
+            "Text": "Fire Attack Power Up \u002B4\n"
+          },
+          {
+            "ID": 6001700,
+            "Text": "Lightning Attack Power Up \u002B3\n"
+          },
+          {
+            "ID": 6001701,
+            "Text": "Lightning Attack Power Up \u002B4\n"
+          },
+          {
+            "ID": 6001800,
+            "Text": "Holy Attack Power Up \u002B3\n"
+          },
+          {
+            "ID": 6001801,
+            "Text": "Holy Attack Power Up \u002B4\n"
+          },
+          {
+            "ID": 6002600,
+            "Text": "Improved Magic Damage Negation \u002B1\n"
+          },
+          {
+            "ID": 6002601,
+            "Text": "Improved Magic Damage Negation \u002B2\n"
+          },
+          {
+            "ID": 6002700,
+            "Text": "Improved Fire Damage Negation \u002B1\n"
+          },
+          {
+            "ID": 6002701,
+            "Text": "Improved Fire Damage Negation \u002B2\n"
+          },
+          {
+            "ID": 6002800,
+            "Text": "Improved Lightning Damage Negation \u002B1\n"
+          },
+          {
+            "ID": 6002801,
+            "Text": "Improved Lightning Damage Negation \u002B2\n"
+          },
+          {
+            "ID": 6002900,
+            "Text": "Improved Holy Damage Negation \u002B1\n"
+          },
+          {
+            "ID": 6002901,
+            "Text": "Improved Holy Damage Negation \u002B2\n"
+          },
+          {
+            "ID": 6003000,
+            "Text": "Improved Poison Resistance \u002B1\n"
+          },
+          {
+            "ID": 6003001,
+            "Text": "Improved Poison Resistance \u002B2\n"
+          },
+          {
+            "ID": 6003100,
+            "Text": "Improved Blood Loss Resistance \u002B1\n"
+          },
+          {
+            "ID": 6003101,
+            "Text": "Improved Blood Loss Resistance \u002B2\n"
+          },
+          {
+            "ID": 6003200,
+            "Text": "Improved Sleep Resistance \u002B1\n"
+          },
+          {
+            "ID": 6003201,
+            "Text": "Improved Sleep Resistance \u002B2\n"
+          },
+          {
+            "ID": 6003300,
+            "Text": "Improved Death Blight Resistance \u002B1\n"
+          },
+          {
+            "ID": 6003301,
+            "Text": "Improved Death Blight Resistance \u002B2\n"
+          },
+          {
+            "ID": 6003400,
+            "Text": "Improved Rot Resistance \u002B1\n"
+          },
+          {
+            "ID": 6003401,
+            "Text": "Improved Rot Resistance \u002B2\n"
+          },
+          {
+            "ID": 6003500,
+            "Text": "Improved Frost Resistance \u002B1\n"
+          },
+          {
+            "ID": 6003501,
+            "Text": "Improved Frost Resistance \u002B2\n"
+          },
+          {
+            "ID": 6003600,
+            "Text": "Improved Madness Resistance \u002B1\n"
+          },
+          {
+            "ID": 6003601,
+            "Text": "Improved Madness Resistance \u002B2\n"
+          },
+          {
+            "ID": 6005600,
+            "Text": "Partial HP Restoration upon Post-Damage Attacks \u002B1\n"
+          },
+          {
+            "ID": 6005601,
+            "Text": "Partial HP Restoration upon Post-Damage Attacks \u002B2\n"
+          },
+          {
+            "ID": 6006000,
+            "Text": "Improved Stance-Breaking when Two-Handing \u002B1"
+          },
+          {
+            "ID": 6006001,
+            "Text": "Improved Stance-Breaking when Two-Handing \u002B2"
+          },
+          {
+            "ID": 6006100,
+            "Text": "Improved Stance-Breaking when Wielding Two Armaments \u002B1"
+          },
+          {
+            "ID": 6006101,
+            "Text": "Improved Stance-Breaking when Wielding Two Armaments \u002B2"
+          },
+          {
+            "ID": 6012300,
+            "Text": "Improved Damage Negation at Low HP \u002B1"
+          },
+          {
+            "ID": 6012301,
+            "Text": "Improved Damage Negation at Low HP \u002B2"
+          },
+          {
+            "ID": 6030200,
+            "Text": "HP restored when using medicinal boluses, etc. \u002B1\n"
+          },
+          {
+            "ID": 6030201,
+            "Text": "HP restored when using medicinal boluses, etc. \u002B2\n"
+          },
+          {
+            "ID": 6030600,
+            "Text": "Successful guarding fills more of the Art gauge \u002B1\n"
+          },
+          {
+            "ID": 6030601,
+            "Text": "Successful guarding fills more of the Art gauge \u002B2\n"
+          },
+          {
+            "ID": 6030800,
+            "Text": "Critical hits fill more of the Art gauge \u002B1\n"
+          },
+          {
+            "ID": 6030801,
+            "Text": "Critical hits fill more of the Art gauge \u002B2\n"
+          },
+          {
+            "ID": 6030900,
+            "Text": "Physical attack power increases after using grease items \u002B1\n"
+          },
+          {
+            "ID": 6030901,
+            "Text": "Physical attack power increases after using grease items \u002B2\n"
+          },
+          {
+            "ID": 6031900,
+            "Text": "Critical Hits Earn Runes \u002B1"
+          },
+          {
+            "ID": 6031901,
+            "Text": "Critical Hits Earn Runes \u002B2"
+          },
+          {
+            "ID": 6032200,
+            "Text": "Taking attacks improves attack power \u002B1"
+          },
+          {
+            "ID": 6032201,
+            "Text": "Taking attacks improves attack power \u002B2"
+          },
+          {
+            "ID": 6035100,
+            "Text": "Critical Hit Boosts Stamina Recovery Speed \u002B1"
+          },
+          {
+            "ID": 6035101,
+            "Text": "Critical Hit Boosts Stamina Recovery Speed \u002B2"
+          },
+          {
+            "ID": 6040000,
+            "Text": "Improved Initial Standard Attack \u002B1"
+          },
+          {
+            "ID": 6040001,
+            "Text": "Improved Initial Standard Attack \u002B2"
+          },
+          {
+            "ID": 6040100,
+            "Text": "Improved Guard Counters \u002B1\n"
+          },
+          {
+            "ID": 6040101,
+            "Text": "Improved Guard Counters \u002B2\n"
+          },
+          {
+            "ID": 6040300,
+            "Text": "Improved Throwing Pot Damage \u002B1"
+          },
+          {
+            "ID": 6040301,
+            "Text": "Improved Throwing Pot Damage \u002B2"
+          },
+          {
+            "ID": 6040400,
+            "Text": "Improved Throwing Knife Damage \u002B1"
+          },
+          {
+            "ID": 6040401,
+            "Text": "Improved Throwing Knife Damage \u002B2"
+          },
+          {
+            "ID": 6040500,
+            "Text": "Improved Glintstone and Gravity Stone Damage \u002B1"
+          },
+          {
+            "ID": 6040501,
+            "Text": "Improved Glintstone and Gravity Stone Damage \u002B2"
+          },
+          {
+            "ID": 6043000,
+            "Text": "Improved Roar \u0026 Breath Attacks \u002B1"
+          },
+          {
+            "ID": 6043001,
+            "Text": "Improved Roar \u0026 Breath Attacks \u002B2"
+          },
+          {
+            "ID": 6043100,
+            "Text": "Improved Perfuming Arts \u002B1"
+          },
+          {
+            "ID": 6043101,
+            "Text": "Improved Perfuming Arts \u002B2"
+          },
+          {
+            "ID": 6060300,
+            "Text": "Max HP increased for each great enemy defeated at a Great Church."
+          },
+          {
+            "ID": 6060400,
+            "Text": "Runes and Item Discovery increased for each great enemy defeated at a Fort"
+          },
+          {
+            "ID": 6060500,
+            "Text": "Arcane increased for each great enemy defeated at a Ruin"
+          },
+          {
+            "ID": 6060600,
+            "Text": "Max stamina increased for each great enemy defeated at a Great Encampment"
+          },
+          {
+            "ID": 6090000,
+            "Text": "Defeating enemies fills more of the Art gauge \u002B1\n"
+          },
+          {
+            "ID": 6090001,
+            "Text": "Defeating enemies fills more of the Art gauge \u002B2\n"
+          },
+          {
+            "ID": 6160000,
+            "Text": "HP Restoration upon Thrusting Counterattack \u002B1\n"
+          },
+          {
+            "ID": 6160001,
+            "Text": "HP Restoration upon Thrusting Counterattack \u002B2\n"
+          },
+          {
+            "ID": 6260000,
+            "Text": "Attack power up when facing poison-afflicted enemy \u002B1\n"
+          },
+          {
+            "ID": 6260001,
+            "Text": "Attack power up when facing poison-afflicted enemy \u002B2\n"
+          },
+          {
+            "ID": 6260300,
+            "Text": "Attack power up when facing scarlet rot-afflicted enemy \u002B1\n"
+          },
+          {
+            "ID": 6260301,
+            "Text": "Attack power up when facing scarlet rot-afflicted enemy \u002B2\n"
+          },
+          {
+            "ID": 6260400,
+            "Text": "Attack power up when facing frostbite-afflicted enemy \u002B1\n"
+          },
+          {
+            "ID": 6260401,
+            "Text": "Attack power up when facing frostbite-afflicted enemy \u002B2\n"
+          },
+          {
+            "ID": 6500000,
+            "Text": "[Wylder] Character Skill inflicts Blood Loss"
+          },
+          {
+            "ID": 6500100,
+            "Text": "[Guardian] Character Skill Boosts Damage Negation of Nearby Allies"
+          },
+          {
+            "ID": 6500200,
+            "Text": "[Ironeye] Character Skill Inflicts Heavy Poison Damage on Poisoned Enemies"
+          },
+          {
+            "ID": 6500300,
+            "Text": "[Duchess] Use Character Skill for Brief Invulnerability"
+          },
+          {
+            "ID": 6500400,
+            "Text": "[Raider] Hit With Character Skill to Reduce Enemy Attack Power"
+          },
+          {
+            "ID": 6500500,
+            "Text": "[Revenant] Increased Max FP upon Ability Activation"
+          },
+          {
+            "ID": 6500600,
+            "Text": "[Recluse] Collect Affinity Residues to Negate Affinity"
+          },
+          {
+            "ID": 6500700,
+            "Text": "[Executor] Slowly Restore HP upon Ability Activation"
+          },
+          {
+            "ID": 6600000,
+            "Text": "Sleep in Vicinity Improves Attack Power\n"
+          },
+          {
+            "ID": 6600001,
+            "Text": "Sleep in Vicinity Improves Attack Power \u002B1\n"
+          },
+          {
+            "ID": 6600002,
+            "Text": "Sleep in Vicinity Improves Attack Power \u002B2\n"
+          },
+          {
+            "ID": 6600100,
+            "Text": "Madness in Vicinity Improves Attack Power\n"
+          },
+          {
+            "ID": 6600101,
+            "Text": "Madness in Vicinity Improves Attack Power \u002B1\n"
+          },
+          {
+            "ID": 6600102,
+            "Text": "Madness in Vicinity Improves Attack Power \u002B2\n"
+          },
+          {
+            "ID": 6610400,
+            "Text": "Increased Maximum HP\n"
+          },
+          {
+            "ID": 6610500,
+            "Text": "Increased Maximum FP\n"
+          },
+          {
+            "ID": 6610600,
+            "Text": "Increased Maximum Stamina\n"
+          },
+          {
+            "ID": 6610700,
+            "Text": "Reduced FP Consumption"
+          },
+          {
+            "ID": 6610701,
+            "Text": "Reduced FP Consumption \u002B1"
+          },
+          {
+            "ID": 6610702,
+            "Text": "Reduced FP Consumption \u002B2"
+          },
+          {
+            "ID": 6610800,
+            "Text": "Improved Affinity Attack Power"
+          },
+          {
+            "ID": 6610801,
+            "Text": "Improved Affinity Attack Power \u002B1\n"
+          },
+          {
+            "ID": 6610802,
+            "Text": "Improved Affinity Attack Power \u002B2\n"
+          },
+          {
+            "ID": 6611000,
+            "Text": "Improved Physical Damage Negation"
+          },
+          {
+            "ID": 6611001,
+            "Text": "Improved Physical Damage Negation \u002B1\n"
+          },
+          {
+            "ID": 6611002,
+            "Text": "Improved Physical Damage Negation \u002B2\n"
+          },
+          {
+            "ID": 6611100,
+            "Text": "Improved Affinity Damage Negation"
+          },
+          {
+            "ID": 6611101,
+            "Text": "Improved Affinity Damage Negation \u002B1\n"
+          },
+          {
+            "ID": 6611102,
+            "Text": "Improved Affinity Damage Negation \u002B2\n"
+          },
+          {
+            "ID": 6611200,
+            "Text": "Improved Sorceries"
+          },
+          {
+            "ID": 6611201,
+            "Text": "Improved Sorceries \u002B1\n"
+          },
+          {
+            "ID": 6611202,
+            "Text": "Improved Sorceries \u002B2\n"
+          },
+          {
+            "ID": 6611300,
+            "Text": "Improved Incantations"
+          },
+          {
+            "ID": 6611301,
+            "Text": "Improved Incantations \u002B1\n"
+          },
+          {
+            "ID": 6611302,
+            "Text": "Improved Incantations \u002B2\n"
+          },
+          {
+            "ID": 6611400,
+            "Text": "Improved Flask HP Restoration"
+          },
+          {
+            "ID": 6621000,
+            "Text": "Crimsonspill Crystal Tear in possession at start of expedition"
+          },
+          {
+            "ID": 6621100,
+            "Text": "Crimson Crystal Tear in possession at start of expedition"
+          },
+          {
+            "ID": 6621200,
+            "Text": "Cerulean Crystal Tear in possession at start of expedition"
+          },
+          {
+            "ID": 6621300,
+            "Text": "Speckled Hardtear in possession at start of expedition"
+          },
+          {
+            "ID": 6621400,
+            "Text": "Crimson Bubbletear in possession at start of expedition"
+          },
+          {
+            "ID": 6621500,
+            "Text": "Opaline Bubbletear in possession at start of expedition"
+          },
+          {
+            "ID": 6621600,
+            "Text": "Crimsonburst Crystal Tear in possession at start of expedition"
+          },
+          {
+            "ID": 6621700,
+            "Text": "Greenburst Crystal Tear in possession at start of expedition"
+          },
+          {
+            "ID": 6621800,
+            "Text": "Opaline Hardtear in possession at start of expedition"
+          },
+          {
+            "ID": 6621900,
+            "Text": "Thorny Cracked Tear in possession at start of expedition"
+          },
+          {
+            "ID": 6622000,
+            "Text": "Spiked Cracked Tear in possession at start of expedition"
+          },
+          {
+            "ID": 6622100,
+            "Text": "Windy Crystal Tear in possession at start of expedition"
+          },
+          {
+            "ID": 6622200,
+            "Text": "Ruptured Crystal Tear in possession at start of expedition"
+          },
+          {
+            "ID": 6622300,
+            "Text": "Leaden Hardtear in possession at start of expedition"
+          },
+          {
+            "ID": 6622400,
+            "Text": "Twiggy Cracked Tear in possession at start of expedition"
+          },
+          {
+            "ID": 6622500,
+            "Text": "Crimsonwhorl Bubbletear in possession at start of expedition"
+          },
+          {
+            "ID": 6622600,
+            "Text": "Cerulean Hidden Tear in possession at start of expedition"
+          },
+          {
+            "ID": 6622700,
+            "Text": "Stonebarb Cracked Tear in possession at start of expedition"
+          },
+          {
+            "ID": 6622800,
+            "Text": "Flame-Shrouding Cracked Tear in possession at start of expedition"
+          },
+          {
+            "ID": 6622900,
+            "Text": "Magic-Shrouding Cracked Tear in possession at start of expedition"
+          },
+          {
+            "ID": 6623000,
+            "Text": "Lightning-Shrouding Cracked Tear in possession at start of expedition"
+          },
+          {
+            "ID": 6623100,
+            "Text": "Holy-Shrouding Cracked Tear in possession at start of expedition"
+          },
+          {
+            "ID": 6624000,
+            "Text": "Uplifting Aromatic in possession at start of expedition"
+          },
+          {
+            "ID": 6624100,
+            "Text": "Spark Aromatic in possession at start of expedition"
+          },
+          {
+            "ID": 6624200,
+            "Text": "Ironjar Aromatic in possession at start of expedition"
+          },
+          {
+            "ID": 6624300,
+            "Text": "Bloodboil Aromatic in possession at start of expedition"
+          },
+          {
+            "ID": 6624400,
+            "Text": "Poison Spraymist in possession at start of expedition"
+          },
+          {
+            "ID": 6624500,
+            "Text": "Acid Spraymist in possession at start of expedition"
+          },
+          {
+            "ID": 6630000,
+            "Text": "Dormant Power Helps Discover Daggers"
+          },
+          {
+            "ID": 6630100,
+            "Text": "Dormant Power Helps Discover Straight Swords"
+          },
+          {
+            "ID": 6630200,
+            "Text": "Dormant Power Helps Discover Greatswords"
+          },
+          {
+            "ID": 6630300,
+            "Text": "Dormant Power Helps Discover Colossal Swords"
+          },
+          {
+            "ID": 6630400,
+            "Text": "Dormant Power Helps Discover Curved Swords"
+          },
+          {
+            "ID": 6630500,
+            "Text": "Dormant Power Helps Discover Curved Greatswords"
+          },
+          {
+            "ID": 6630600,
+            "Text": "Dormant Power Helps Discover Katana"
+          },
+          {
+            "ID": 6630700,
+            "Text": "Dormant Power Helps Discover Twinblades"
+          },
+          {
+            "ID": 6630800,
+            "Text": "Dormant Power Helps Discover Thrusting Swords"
+          },
+          {
+            "ID": 6630900,
+            "Text": "Dormant Power Helps Discover Heavy Thrusting Swords"
+          },
+          {
+            "ID": 6631000,
+            "Text": "Dormant Power Helps Discover Axes"
+          },
+          {
+            "ID": 6631100,
+            "Text": "Dormant Power Helps Discover Greataxes"
+          },
+          {
+            "ID": 6631200,
+            "Text": "Dormant Power Helps Discover Hammers"
+          },
+          {
+            "ID": 6631300,
+            "Text": "Dormant Power Helps Discover Great Hammers"
+          },
+          {
+            "ID": 6631400,
+            "Text": "Dormant Power Helps Discover Flails"
+          },
+          {
+            "ID": 6631500,
+            "Text": "Dormant Power Helps Discover Spears"
+          },
+          {
+            "ID": 6631600,
+            "Text": "Dormant Power Helps Discover Great Spears"
+          },
+          {
+            "ID": 6631700,
+            "Text": "Dormant Power Helps Discover Halberds"
+          },
+          {
+            "ID": 6631800,
+            "Text": "Dormant Power Helps Discover Reapers"
+          },
+          {
+            "ID": 6631900,
+            "Text": "Dormant Power Helps Discover Fists"
+          },
+          {
+            "ID": 6632000,
+            "Text": "Dormant Power Helps Discover Claws"
+          },
+          {
+            "ID": 6632100,
+            "Text": "Dormant Power Helps Discover Whips"
+          },
+          {
+            "ID": 6632200,
+            "Text": "Dormant Power Helps Discover Colossal Weapons"
+          },
+          {
+            "ID": 6632300,
+            "Text": "Dormant Power Helps Discover Bows"
+          },
+          {
+            "ID": 6632400,
+            "Text": "Dormant Power Helps Discover Greatbows"
+          },
+          {
+            "ID": 6632500,
+            "Text": "Dormant Power Helps Discover Crossbows"
+          },
+          {
+            "ID": 6632600,
+            "Text": "Dormant Power Helps Discover Ballistas"
+          },
+          {
+            "ID": 6632700,
+            "Text": "Dormant Power Helps Discover Small Shields"
+          },
+          {
+            "ID": 6632800,
+            "Text": "Dormant Power Helps Discover Medium Shields"
+          },
+          {
+            "ID": 6632900,
+            "Text": "Dormant Power Helps Discover Greatshields"
+          },
+          {
+            "ID": 6633000,
+            "Text": "Dormant Power Helps Discover Staves"
+          },
+          {
+            "ID": 6633100,
+            "Text": "Dormant Power Helps Discover Sacred Seals"
+          },
+          {
+            "ID": 6633200,
+            "Text": "Dormant Power Helps Discover Torches"
+          },
+          {
+            "ID": 6640000,
+            "Text": "[Wylder] Improved Mind, Reduced Vigor"
+          },
+          {
+            "ID": 6640100,
+            "Text": "[Wylder] Improved Intelligence and Faith, Reduced Strength and Dexterity"
+          },
+          {
+            "ID": 6641000,
+            "Text": "[Guardian] Improved Strength and Dexterity, Reduced Vigor"
+          },
+          {
+            "ID": 6641100,
+            "Text": "[Guardian] Improved Mind and Faith, Reduced Vigor"
+          },
+          {
+            "ID": 6642000,
+            "Text": "[Ironeye] Improved Arcane, Reduced Dexterity"
+          },
+          {
+            "ID": 6642100,
+            "Text": "[Ironeye] Improved Vigor and Strength, Reduced Dexterity"
+          },
+          {
+            "ID": 6643000,
+            "Text": "[Duchess] Improved Vigor and Strength, Reduced Mind"
+          },
+          {
+            "ID": 6643100,
+            "Text": "[Duchess] Improved Mind and Faith, Reduced Intelligence"
+          },
+          {
+            "ID": 6644000,
+            "Text": "[Raider] Improved Mind and Intelligence, Reduced Vigor and Endurance"
+          },
+          {
+            "ID": 6644100,
+            "Text": "[Raider] Improved Arcane, Reduced Vigor"
+          },
+          {
+            "ID": 6645000,
+            "Text": "[Revenant] Improved Vigor and Endurance, Reduced Mind"
+          },
+          {
+            "ID": 6645100,
+            "Text": "[Revenant] Improved Strength, Reduced Faith"
+          },
+          {
+            "ID": 6646000,
+            "Text": "[Recluse] Improved Vigor, Endurance, and Dexterity, Reduced Intelligence and Faith"
+          },
+          {
+            "ID": 6646100,
+            "Text": "[Recluse] Improved Intelligence and Faith, Reduced Mind"
+          },
+          {
+            "ID": 6647000,
+            "Text": "[Executor] Improved Vigor and Endurance, Reduced Arcane"
+          },
+          {
+            "ID": 6647100,
+            "Text": "[Executor] Improved Dexterity and Arcane, Reduced Vigor"
+          },
+          {
+            "ID": 6800000,
+            "Text": "Reduced Vigor"
+          },
+          {
+            "ID": 6800200,
+            "Text": "Reduced Endurance"
+          },
+          {
+            "ID": 6810100,
+            "Text": "Impaired Damage Negation"
+          },
+          {
+            "ID": 6820000,
+            "Text": "Taking Damage Causes Poison Buildup"
+          },
+          {
+            "ID": 6820100,
+            "Text": "Taking Damage Causes Rot Buildup"
+          },
+          {
+            "ID": 6820200,
+            "Text": "Taking Damage Causes Frost Buildup"
+          },
+          {
+            "ID": 6820300,
+            "Text": "Taking Damage Causes Blood Loss Buildup"
+          },
+          {
+            "ID": 6820400,
+            "Text": "Taking Damage Causes Madness Buildup"
+          },
+          {
+            "ID": 6820500,
+            "Text": "Taking Damage Causes Sleep Buildup"
+          },
+          {
+            "ID": 6820600,
+            "Text": "Taking Damage Causes Death Buildup"
+          },
+          {
+            "ID": 6830000,
+            "Text": "Reduced Strength and Intelligence"
+          },
+          {
+            "ID": 6830100,
+            "Text": "Reduced Dexterity and Faith"
+          },
+          {
+            "ID": 6830200,
+            "Text": "Reduced Intelligence and Dexterity"
+          },
+          {
+            "ID": 6830300,
+            "Text": "Reduced Faith and Strength"
+          },
+          {
+            "ID": 6830400,
+            "Text": "Reduced Vigor and Arcane"
+          },
+          {
+            "ID": 6840000,
+            "Text": "Reduced Rune Acquisition"
+          },
+          {
+            "ID": 6840100,
+            "Text": "Reduced Flask HP Restoration"
+          },
+          {
+            "ID": 6840200,
+            "Text": "Ultimate Art Charging Impaired"
+          },
+          {
+            "ID": 6850000,
+            "Text": "Impaired Physical Damage Negation"
+          },
+          {
+            "ID": 6850100,
+            "Text": "Impaired Affinity Damage Negation"
+          },
+          {
+            "ID": 6850200,
+            "Text": "All Resistances Down"
+          },
+          {
+            "ID": 6850300,
+            "Text": "Reduced Flask HP Restoration"
+          },
+          {
+            "ID": 6850400,
+            "Text": "Surge Sprinting Drains More Stamina"
+          },
+          {
+            "ID": 6850500,
+            "Text": "Continuous HP Loss"
+          },
+          {
+            "ID": 6850600,
+            "Text": "Increased Drain on Stamina for Evasion"
+          },
+          {
+            "ID": 6850700,
+            "Text": "Reduced Damage Negation After Evading"
+          },
+          {
+            "ID": 6850800,
+            "Text": "Repeated Evasions Lower Damage Negation"
+          },
+          {
+            "ID": 6850900,
+            "Text": "Reduced Damage Negation for Flask Usages"
+          },
+          {
+            "ID": 6851000,
+            "Text": "Sleep Buildup for Flask Usages"
+          },
+          {
+            "ID": 6851100,
+            "Text": "Madness Buildup for Flask Usages"
+          },
+          {
+            "ID": 6851200,
+            "Text": "Lower Attack When Below Max HP"
+          },
+          {
+            "ID": 6851300,
+            "Text": "Poison Buildup When Below Max HP"
+          },
+          {
+            "ID": 6851400,
+            "Text": "Rot Buildup When Below Max HP"
+          },
+          {
+            "ID": 6851500,
+            "Text": "Max HP Reduces Attack Power"
+          },
+          {
+            "ID": 6851600,
+            "Text": "Near Death Spills Flask"
+          },
+          {
+            "ID": 6851700,
+            "Text": "Near Death Reduces Max HP"
+          },
+          {
+            "ID": 7000000,
+            "Text": "Vigor \u002B1"
+          },
+          {
+            "ID": 7000001,
+            "Text": "Vigor \u002B2"
+          },
+          {
+            "ID": 7000002,
+            "Text": "Vigor \u002B3"
+          },
+          {
+            "ID": 7000090,
+            "Text": "Increased Maximum HP"
+          },
+          {
+            "ID": 7000091,
+            "Text": null
+          },
+          {
+            "ID": 7000092,
+            "Text": null
+          },
+          {
+            "ID": 7000093,
+            "Text": null
+          },
+          {
+            "ID": 7000094,
+            "Text": null
+          },
+          {
+            "ID": 7000095,
+            "Text": null
+          },
+          {
+            "ID": 7000096,
+            "Text": null
+          },
+          {
+            "ID": 7000097,
+            "Text": null
+          },
+          {
+            "ID": 7000098,
+            "Text": null
+          },
+          {
+            "ID": 7000099,
+            "Text": null
+          },
+          {
+            "ID": 7000100,
+            "Text": "Mind \u002B1"
+          },
+          {
+            "ID": 7000101,
+            "Text": "Mind \u002B2"
+          },
+          {
+            "ID": 7000102,
+            "Text": "Mind \u002B3"
+          },
+          {
+            "ID": 7000190,
+            "Text": "Increased Maximum FP"
+          },
+          {
+            "ID": 7000191,
+            "Text": null
+          },
+          {
+            "ID": 7000192,
+            "Text": null
+          },
+          {
+            "ID": 7000193,
+            "Text": null
+          },
+          {
+            "ID": 7000194,
+            "Text": null
+          },
+          {
+            "ID": 7000195,
+            "Text": null
+          },
+          {
+            "ID": 7000196,
+            "Text": null
+          },
+          {
+            "ID": 7000197,
+            "Text": null
+          },
+          {
+            "ID": 7000198,
+            "Text": null
+          },
+          {
+            "ID": 7000199,
+            "Text": null
+          },
+          {
+            "ID": 7000200,
+            "Text": "Endurance \u002B1"
+          },
+          {
+            "ID": 7000201,
+            "Text": "Endurance \u002B2"
+          },
+          {
+            "ID": 7000202,
+            "Text": "Endurance \u002B3"
+          },
+          {
+            "ID": 7000290,
+            "Text": "Increased Maximum Stamina"
+          },
+          {
+            "ID": 7000291,
+            "Text": null
+          },
+          {
+            "ID": 7000292,
+            "Text": null
+          },
+          {
+            "ID": 7000293,
+            "Text": null
+          },
+          {
+            "ID": 7000294,
+            "Text": null
+          },
+          {
+            "ID": 7000295,
+            "Text": null
+          },
+          {
+            "ID": 7000296,
+            "Text": null
+          },
+          {
+            "ID": 7000297,
+            "Text": null
+          },
+          {
+            "ID": 7000298,
+            "Text": null
+          },
+          {
+            "ID": 7000299,
+            "Text": null
+          },
+          {
+            "ID": 7000300,
+            "Text": "Strength \u002B1"
+          },
+          {
+            "ID": 7000301,
+            "Text": "Strength \u002B2"
+          },
+          {
+            "ID": 7000302,
+            "Text": "Strength \u002B3"
+          },
+          {
+            "ID": 7000400,
+            "Text": "Dexterity \u002B1"
+          },
+          {
+            "ID": 7000401,
+            "Text": "Dexterity \u002B2"
+          },
+          {
+            "ID": 7000402,
+            "Text": "Dexterity \u002B3"
+          },
+          {
+            "ID": 7000500,
+            "Text": "Intelligence \u002B1"
+          },
+          {
+            "ID": 7000501,
+            "Text": "Intelligence \u002B2"
+          },
+          {
+            "ID": 7000502,
+            "Text": "Intelligence \u002B3"
+          },
+          {
+            "ID": 7000600,
+            "Text": "Faith \u002B1"
+          },
+          {
+            "ID": 7000601,
+            "Text": "Faith \u002B2"
+          },
+          {
+            "ID": 7000602,
+            "Text": "Faith \u002B3"
+          },
+          {
+            "ID": 7000700,
+            "Text": "Arcane \u002B1"
+          },
+          {
+            "ID": 7000701,
+            "Text": "Arcane \u002B2"
+          },
+          {
+            "ID": 7000702,
+            "Text": "Arcane \u002B3"
+          },
+          {
+            "ID": 7000800,
+            "Text": "Character Skill Cooldown Reduction \u002B1"
+          },
+          {
+            "ID": 7000801,
+            "Text": "Character Skill Cooldown Reduction \u002B2"
+          },
+          {
+            "ID": 7000802,
+            "Text": "Character Skill Cooldown Reduction \u002B3"
+          },
+          {
+            "ID": 7000900,
+            "Text": "Ultimate Art Auto Charge \u002B1"
+          },
+          {
+            "ID": 7000901,
+            "Text": "Ultimate Art Auto Charge \u002B2"
+          },
+          {
+            "ID": 7000902,
+            "Text": "Ultimate Art Auto Charge \u002B3"
+          },
+          {
+            "ID": 7001000,
+            "Text": "Poise \u002B1"
+          },
+          {
+            "ID": 7001001,
+            "Text": "Poise \u002B2"
+          },
+          {
+            "ID": 7001002,
+            "Text": "Poise \u002B3"
+          },
+          {
+            "ID": 7001400,
+            "Text": "Physical Attack Up\n"
+          },
+          {
+            "ID": 7001401,
+            "Text": "Physical Attack Up \u002B1"
+          },
+          {
+            "ID": 7001402,
+            "Text": "Physical Attack Up \u002B2"
+          },
+          {
+            "ID": 7001403,
+            "Text": "Physical Attack Up \u002B3\n"
+          },
+          {
+            "ID": 7001500,
+            "Text": "Magic Attack Power Up"
+          },
+          {
+            "ID": 7001501,
+            "Text": "Magic Attack Power Up \u002B1"
+          },
+          {
+            "ID": 7001502,
+            "Text": "Magic Attack Power Up \u002B2"
+          },
+          {
+            "ID": 7001600,
+            "Text": "Fire Attack Power Up"
+          },
+          {
+            "ID": 7001601,
+            "Text": "Fire Attack Power Up \u002B1"
+          },
+          {
+            "ID": 7001602,
+            "Text": "Fire Attack Power Up \u002B2"
+          },
+          {
+            "ID": 7001700,
+            "Text": "Lightning Attack Power Up"
+          },
+          {
+            "ID": 7001701,
+            "Text": "Lightning Attack Power Up \u002B1"
+          },
+          {
+            "ID": 7001702,
+            "Text": "Lightning Attack Power Up \u002B2"
+          },
+          {
+            "ID": 7001800,
+            "Text": "Holy Attack Power Up"
+          },
+          {
+            "ID": 7001801,
+            "Text": "Holy Attack Power Up \u002B1"
+          },
+          {
+            "ID": 7001802,
+            "Text": "Holy Attack Power Up \u002B2"
+          },
+          {
+            "ID": 7001900,
+            "Text": "Attacks Inflict Poison"
+          },
+          {
+            "ID": 7001901,
+            "Text": "Attacks Inflict Poison \u002B1"
+          },
+          {
+            "ID": 7001902,
+            "Text": "Attacks Inflict Poison \u002B2"
+          },
+          {
+            "ID": 7002000,
+            "Text": "Attacks Inflict Blood Loss"
+          },
+          {
+            "ID": 7002001,
+            "Text": "Attacks Inflict Blood Loss \u002B1"
+          },
+          {
+            "ID": 7002002,
+            "Text": "Attacks Inflict Blood Loss \u002B2"
+          },
+          {
+            "ID": 7002100,
+            "Text": "Attacks Inflict Sleep"
+          },
+          {
+            "ID": 7002101,
+            "Text": "Attacks Inflict Sleep \u002B1"
+          },
+          {
+            "ID": 7002102,
+            "Text": "Attacks Inflict Sleep \u002B2"
+          },
+          {
+            "ID": 7002103,
+            "Text": "Attacks Inflict Sleep \u002B3"
+          },
+          {
+            "ID": 7002200,
+            "Text": "Attacks Inflict Death Blight"
+          },
+          {
+            "ID": 7002300,
+            "Text": "Attacks Inflict Scarlet Rot"
+          },
+          {
+            "ID": 7002301,
+            "Text": "Attacks Inflict Scarlet Rot \u002B1"
+          },
+          {
+            "ID": 7002302,
+            "Text": "Attacks Inflict Scarlet Rot \u002B2"
+          },
+          {
+            "ID": 7002400,
+            "Text": "Attacks Inflict Frost"
+          },
+          {
+            "ID": 7002401,
+            "Text": "Attacks Inflict Frost \u002B1"
+          },
+          {
+            "ID": 7002402,
+            "Text": "Attacks Inflict Frost \u002B2"
+          },
+          {
+            "ID": 7002403,
+            "Text": "Attacks Inflict Frost \u002B3"
+          },
+          {
+            "ID": 7002500,
+            "Text": "Attacks Inflict Madness"
+          },
+          {
+            "ID": 7002600,
+            "Text": "Magic Damage Negation Up"
+          },
+          {
+            "ID": 7002700,
+            "Text": "Fire Damage Negation Up"
+          },
+          {
+            "ID": 7002800,
+            "Text": "Lightning Damage Negation Up"
+          },
+          {
+            "ID": 7002900,
+            "Text": "Holy Damage Negation Up"
+          },
+          {
+            "ID": 7003000,
+            "Text": "Improved Poison Resistance"
+          },
+          {
+            "ID": 7003100,
+            "Text": "Improved Blood Loss Resistance"
+          },
+          {
+            "ID": 7003200,
+            "Text": "Improved Sleep Resistance"
+          },
+          {
+            "ID": 7003300,
+            "Text": "Improved Death Blight Resistance"
+          },
+          {
+            "ID": 7003400,
+            "Text": "Improved Rot Resistance"
+          },
+          {
+            "ID": 7003500,
+            "Text": "Improved Frost Resistance"
+          },
+          {
+            "ID": 7003600,
+            "Text": "Improved Madness Resistance"
+          },
+          {
+            "ID": 7005600,
+            "Text": "Partial HP Restoration upon Post-Damage Attacks"
+          },
+          {
+            "ID": 7010000,
+            "Text": "[Guardian] Improved Character Skill range"
+          },
+          {
+            "ID": 7010200,
+            "Text": "Flask Also Heals Allies"
+          },
+          {
+            "ID": 7010500,
+            "Text": "[Wylder] Art activation spreads fire in area"
+          },
+          {
+            "ID": 7010700,
+            "Text": "[Duchess] Reprise events upon nearby enemies by landing the final blow of a chain attack with dagger"
+          },
+          {
+            "ID": 7010800,
+            "Text": "[Raider] Character Skill damage up, damage negation\nimpaired during use"
+          },
+          {
+            "ID": 7010900,
+            "Text": "[Revenant] Expend own HP to fully heal nearby allies\nwhen activating Art"
+          },
+          {
+            "ID": 7011000,
+            "Text": "[Guardian] Increased duration for Character Skill"
+          },
+          {
+            "ID": 7011100,
+            "Text": "[Guardian] Damage negation for allies improved when\nusing Ultimate Art"
+          },
+          {
+            "ID": 7011200,
+            "Text": "[Revenant] Trigger ghostflame explosion during\nUltimate Art activation"
+          },
+          {
+            "ID": 7011400,
+            "Text": "[Guardian] Restores allies\u0027 HP when Character Skill\nis used"
+          },
+          {
+            "ID": 7011500,
+            "Text": "[Wylder] Character Skill inflicts Blood Loss"
+          },
+          {
+            "ID": 7011600,
+            "Text": "[Guardian] Creates whirlwind when charging halberd\nattacks"
+          },
+          {
+            "ID": 7011700,
+            "Text": "[Executor] Roaring restores HP while Art is active"
+          },
+          {
+            "ID": 7011900,
+            "Text": "[Guardian] Character Skill inflicts Holy damage"
+          },
+          {
+            "ID": 7012000,
+            "Text": "[Guardian] Slowly restores nearby allies\u0027 HP\nwhile Art is active"
+          },
+          {
+            "ID": 7012200,
+            "Text": "Slowly restore HP for self and nearby allies when HP\nis low"
+          },
+          {
+            "ID": 7012300,
+            "Text": "Improved Damage Negation at Low HP"
+          },
+          {
+            "ID": 7012400,
+            "Text": "Strong Attack Creates Wide Wave of Heat"
+          },
+          {
+            "ID": 7012500,
+            "Text": "Jumping Conjures Magic Projectiles"
+          },
+          {
+            "ID": 7012600,
+            "Text": "Attack Boost from Nearby Allies"
+          },
+          {
+            "ID": 7012700,
+            "Text": "Guard Counters Cast Light Pillar"
+          },
+          {
+            "ID": 7020000,
+            "Text": "[Wylder] Standard attacks enhanced with fiery\nfollow-ups when using Character Skill (greatsword only)"
+          },
+          {
+            "ID": 7030000,
+            "Text": "Improved Poise Near Totem Stela"
+          },
+          {
+            "ID": 7030200,
+            "Text": "HP restored when using medicinal boluses, etc."
+          },
+          {
+            "ID": 7030500,
+            "Text": "[Wylder] Impaired damage negation, improved attack\npower \u0026 stamina after Art activation"
+          },
+          {
+            "ID": 7030600,
+            "Text": "Successful guarding fills more of the Art gauge"
+          },
+          {
+            "ID": 7030700,
+            "Text": "Draw enemy attention while guarding"
+          },
+          {
+            "ID": 7030800,
+            "Text": "Critical hits fill more of the Art gauge"
+          },
+          {
+            "ID": 7030900,
+            "Text": "Physical attack power increases after using grease items"
+          },
+          {
+            "ID": 7031200,
+            "Text": "[Revenant] Strengthens family and allies when Ultimate Art is activated"
+          },
+          {
+            "ID": 7031300,
+            "Text": "[Raider] Damage taken while using Character Skill\nimproves attack power and stamina"
+          },
+          {
+            "ID": 7031400,
+            "Text": "[Wylder] Reduced cooldown time for Character Skill"
+          },
+          {
+            "ID": 7031600,
+            "Text": "Performing consecutive successful guards\nimproves guard ability and deflects big attacks"
+          },
+          {
+            "ID": 7031700,
+            "Text": "Shockwave Produced From Successful Guarding"
+          },
+          {
+            "ID": 7031800,
+            "Text": "[Duchess] Become difficult to spot and silence\nfootsteps after landing critical from behind"
+          },
+          {
+            "ID": 7031900,
+            "Text": "Critical Hits Earn Runes"
+          },
+          {
+            "ID": 7032200,
+            "Text": "Taking attacks improves attack power"
+          },
+          {
+            "ID": 7032300,
+            "Text": "[Wylder] Improved attack power\nwhen Character Skill is activated"
+          },
+          {
+            "ID": 7032400,
+            "Text": "[Wylder] Art gauge greatly filled when ability is\nactivated"
+          },
+          {
+            "ID": 7032700,
+            "Text": "[Duchess] Defeating enemies while Art is active ups\nattack power"
+          },
+          {
+            "ID": 7032800,
+            "Text": "[Recluse] Collecting affinity residue activates\nTerra Magica"
+          },
+          {
+            "ID": 7032900,
+            "Text": "[Recluse] Suffer blood loss and increase attack\npower upon Art activation"
+          },
+          {
+            "ID": 7033000,
+            "Text": "[Wylder] Improved attack power when ability is\nactivated"
+          },
+          {
+            "ID": 7033100,
+            "Text": null
+          },
+          {
+            "ID": 7033200,
+            "Text": "[Wylder] \u002B1 additional Character Skill use"
+          },
+          {
+            "ID": 7033300,
+            "Text": "[Guardian] Become the target of enemy aggression\nwhen ability is activated"
+          },
+          {
+            "ID": 7033400,
+            "Text": "[Guardian] Successful guards send out shockwaves while\nability is active"
+          },
+          {
+            "ID": 7033600,
+            "Text": "[Duchess] Duration of Ultimate Art extended"
+          },
+          {
+            "ID": 7033700,
+            "Text": "Colossal armaments are coated in rock\nwhen performing charged attacks"
+          },
+          {
+            "ID": 7033800,
+            "Text": "[Raider] Permanently increase attack power when\nperforming Character Skill\u0027s final attack"
+          },
+          {
+            "ID": 7033900,
+            "Text": "[Recluse] Extends duration of blood sigils"
+          },
+          {
+            "ID": 7034000,
+            "Text": "[Recluse] Collecting 4 Affinity Residues Improves\nAffinity Attack Power"
+          },
+          {
+            "ID": 7034100,
+            "Text": "[Recluse] Activating Ultimate Art raises Max HP"
+          },
+          {
+            "ID": 7034200,
+            "Text": "[Executor] Attack power up while Ultimate Art is\nactive"
+          },
+          {
+            "ID": 7034300,
+            "Text": "[Executor] Improves effect of ability but lowers\nresistance to status ailments"
+          },
+          {
+            "ID": 7034400,
+            "Text": "[Executor] Character Skill Boosts Attack but Lowers Damage Negation While Attacking"
+          },
+          {
+            "ID": 7034500,
+            "Text": "[Executor] While Character Skill is active,\nunlocking use of cursed sword restores HP"
+          },
+          {
+            "ID": 7034600,
+            "Text": "[Ironeye] Art Charge Activation Adds Poison Effect"
+          },
+          {
+            "ID": 7034700,
+            "Text": "[Ironeye] Boosts thrusting counterattacks after executing Art"
+          },
+          {
+            "ID": 7034800,
+            "Text": "Fire Critical Hit Grants Max Stamina Boost"
+          },
+          {
+            "ID": 7034900,
+            "Text": "Critical Hit HP Restoration"
+          },
+          {
+            "ID": 7035000,
+            "Text": "Critical Hit Adds Lightning Effect"
+          },
+          {
+            "ID": 7035100,
+            "Text": "Critical Hit Boosts Stamina Recovery Speed"
+          },
+          {
+            "ID": 7035200,
+            "Text": "Consecutive Guards Harden Skin"
+          },
+          {
+            "ID": 7035300,
+            "Text": "Critical Hit Creates Sleep Mist"
+          },
+          {
+            "ID": 7035400,
+            "Text": "Gesture \u0022Crossed Legs\u0022 Builds Up Madness"
+          },
+          {
+            "ID": 7035500,
+            "Text": "Madness Continually Recovers FP"
+          },
+          {
+            "ID": 7035600,
+            "Text": "Surge Sprint Landings Split Earth"
+          },
+          {
+            "ID": 7035700,
+            "Text": "Switching Weapons Adds an Affinity Attack"
+          },
+          {
+            "ID": 7035800,
+            "Text": "Boosts Attack Power of Added Affinity Attacks"
+          },
+          {
+            "ID": 7035900,
+            "Text": "Switching Weapons Boosts Attack Power"
+          },
+          {
+            "ID": 7040000,
+            "Text": "Improved Initial Standard Attack"
+          },
+          {
+            "ID": 7040100,
+            "Text": "Improved Guard Counters"
+          },
+          {
+            "ID": 7040200,
+            "Text": "Improved Critical Hits"
+          },
+          {
+            "ID": 7040290,
+            "Text": "Improved Critical Hits \u002B1"
+          },
+          {
+            "ID": 7040291,
+            "Text": null
+          },
+          {
+            "ID": 7040292,
+            "Text": null
+          },
+          {
+            "ID": 7040293,
+            "Text": null
+          },
+          {
+            "ID": 7040294,
+            "Text": null
+          },
+          {
+            "ID": 7040295,
+            "Text": null
+          },
+          {
+            "ID": 7040296,
+            "Text": null
+          },
+          {
+            "ID": 7040297,
+            "Text": null
+          },
+          {
+            "ID": 7040298,
+            "Text": null
+          },
+          {
+            "ID": 7040299,
+            "Text": null
+          },
+          {
+            "ID": 7040300,
+            "Text": "Improved Throwing Pot Damage"
+          },
+          {
+            "ID": 7040400,
+            "Text": "Improved Throwing Knife Damage"
+          },
+          {
+            "ID": 7040500,
+            "Text": "Improved Glintstone and Gravity Stone Damage"
+          },
+          {
+            "ID": 7043200,
+            "Text": "Improved Stonedigger Sorcery"
+          },
+          {
+            "ID": 7043300,
+            "Text": "Improved Carian Sword Sorcery"
+          },
+          {
+            "ID": 7043400,
+            "Text": "Improved Glintblade Sorcery"
+          },
+          {
+            "ID": 7043500,
+            "Text": "Improved Invisibility Sorcery"
+          },
+          {
+            "ID": 7043600,
+            "Text": "Improved Crystalian sorcery"
+          },
+          {
+            "ID": 7043700,
+            "Text": "Improved Gravity Sorcery"
+          },
+          {
+            "ID": 7043800,
+            "Text": "Improved Thorn Sorcery"
+          },
+          {
+            "ID": 7043900,
+            "Text": "Improved Night Sorcery"
+          },
+          {
+            "ID": 7044000,
+            "Text": "Improved Fundamentalist Incantations"
+          },
+          {
+            "ID": 7044100,
+            "Text": "Improved Dragon Cult Incantations"
+          },
+          {
+            "ID": 7044200,
+            "Text": "Improved Giants\u0027 Flame Incantations"
+          },
+          {
+            "ID": 7044300,
+            "Text": "Improved Godslayer Incantations"
+          },
+          {
+            "ID": 7044400,
+            "Text": "Improved Bestial Incantations"
+          },
+          {
+            "ID": 7044500,
+            "Text": "Improved Frenzied Flame Incantations"
+          },
+          {
+            "ID": 7044600,
+            "Text": "Improved Dragon Communion Incantations"
+          },
+          {
+            "ID": 7050000,
+            "Text": "Raised stamina recovery for nearby allies, but not\nfor self"
+          },
+          {
+            "ID": 7050100,
+            "Text": "Items confer effect to all nearby allies"
+          },
+          {
+            "ID": 7060000,
+            "Text": "Attack power increased for each evergaol prisoner defeated"
+          },
+          {
+            "ID": 7060100,
+            "Text": "Max FP increased for each Sorcerer\u0027s Rise unlocked"
+          },
+          {
+            "ID": 7060200,
+            "Text": "Attack power increased for each Night Invader defeated"
+          },
+          {
+            "ID": 7070000,
+            "Text": "Treasure marked upon map"
+          },
+          {
+            "ID": 7080000,
+            "Text": "Improved Attack Power with 3\u002B Daggers Equipped"
+          },
+          {
+            "ID": 7080100,
+            "Text": "Improved Attack Power with 3\u002B Straight Swords Equipped"
+          },
+          {
+            "ID": 7080200,
+            "Text": "Improved Attack Power with 3\u002B Greatswords Equipped"
+          },
+          {
+            "ID": 7080300,
+            "Text": "Improved Attack Power with 3\u002B Colossal Swords Equipped"
+          },
+          {
+            "ID": 7080400,
+            "Text": "Improved Attack Power with 3\u002B Curved Swords Equipped"
+          },
+          {
+            "ID": 7080500,
+            "Text": "Improved Attack Power with 3\u002B Curved Greatswords Equipped"
+          },
+          {
+            "ID": 7080600,
+            "Text": "Improved Attack Power with 3\u002B Katana Equipped"
+          },
+          {
+            "ID": 7080700,
+            "Text": "Improved Attack Power with 3\u002B Twinblades Equipped"
+          },
+          {
+            "ID": 7080800,
+            "Text": "Improved Attack Power with 3\u002B Thrusting Swords Equipped"
+          },
+          {
+            "ID": 7080900,
+            "Text": "Improved Attack Power with 3\u002B Heavy Thrusting Swords Equipped"
+          },
+          {
+            "ID": 7081000,
+            "Text": "Improved Attack Power with 3\u002B Axes Equipped"
+          },
+          {
+            "ID": 7081100,
+            "Text": "Improved Attack Power with 3\u002B Greataxes Equipped"
+          },
+          {
+            "ID": 7081200,
+            "Text": "Improved Attack Power with 3\u002B Hammers Equipped"
+          },
+          {
+            "ID": 7081300,
+            "Text": "Improved Attack Power with 3\u002B Great Hammers Equipped"
+          },
+          {
+            "ID": 7081400,
+            "Text": "Improved Attack Power with 3\u002B Flails Equipped"
+          },
+          {
+            "ID": 7081500,
+            "Text": "Improved Attack Power with 3\u002B Spears Equipped"
+          },
+          {
+            "ID": 7081700,
+            "Text": "Improved Attack Power with 3\u002B Great Spears Equipped"
+          },
+          {
+            "ID": 7081800,
+            "Text": "Improved Attack Power with 3\u002B Halberds Equipped"
+          },
+          {
+            "ID": 7081900,
+            "Text": "Improved Attack Power with 3\u002B Reapers Equipped"
+          },
+          {
+            "ID": 7082000,
+            "Text": "Improved Attack Power with 3\u002B Fists Equipped"
+          },
+          {
+            "ID": 7082100,
+            "Text": "Improved Attack Power with 3\u002B Claws Equipped"
+          },
+          {
+            "ID": 7082200,
+            "Text": "Improved Attack Power with 3\u002B Whips Equipped"
+          },
+          {
+            "ID": 7082300,
+            "Text": "Improved Attack Power with 3\u002B Colossal Weapons Equipped"
+          },
+          {
+            "ID": 7082400,
+            "Text": "Improved Attack Power with 3\u002B Bows Equipped"
+          },
+          {
+            "ID": 7082500,
+            "Text": "Max FP Up with 3\u002B Staves Equipped"
+          },
+          {
+            "ID": 7082600,
+            "Text": "Max FP Up with 3\u002B Sacred Seals Equipped"
+          },
+          {
+            "ID": 7082700,
+            "Text": "Max HP Up with 3\u002B Small Shields Equipped"
+          },
+          {
+            "ID": 7082800,
+            "Text": "Max HP Up with 3\u002B Medium Shields Equipped"
+          },
+          {
+            "ID": 7082900,
+            "Text": "Max HP Up with 3\u002B Greatshields Equipped"
+          },
+          {
+            "ID": 7090000,
+            "Text": "Defeating enemies fills more of the Art gauge"
+          },
+          {
+            "ID": 7090100,
+            "Text": "Defeating enemies restores HP for allies but not for\nself"
+          },
+          {
+            "ID": 7090300,
+            "Text": "Defeating enemies near Totem Stela restores HP"
+          },
+          {
+            "ID": 7100000,
+            "Text": "Critical hits deal huge damage on poisoned enemies"
+          },
+          {
+            "ID": 7100100,
+            "Text": "Stamina Recovery upon Landing Attacks"
+          },
+          {
+            "ID": 7100190,
+            "Text": "Stamina Recovery upon Landing Attacks \u002B1"
+          },
+          {
+            "ID": 7110000,
+            "Text": "Increased rune acquisition for self and allies"
+          },
+          {
+            "ID": 7120000,
+            "Text": "Starting armament deals magic damage"
+          },
+          {
+            "ID": 7120100,
+            "Text": "Starting armament deals fire damage"
+          },
+          {
+            "ID": 7120101,
+            "Text": "Armament deals fire damage \u002B1 at start of expedition"
+          },
+          {
+            "ID": 7120200,
+            "Text": "Starting armament deals lightning damage"
+          },
+          {
+            "ID": 7120300,
+            "Text": "Starting armament deals holy damage"
+          },
+          {
+            "ID": 7120400,
+            "Text": "Starting armament inflicts frost"
+          },
+          {
+            "ID": 7120500,
+            "Text": "Starting armament inflicts poison"
+          },
+          {
+            "ID": 7120600,
+            "Text": "Starting armament inflicts blood loss"
+          },
+          {
+            "ID": 7120700,
+            "Text": "Starting armament inflicts scarlet rot"
+          },
+          {
+            "ID": 7120900,
+            "Text": "Stonesword Key in possession at start of expedition"
+          },
+          {
+            "ID": 7121000,
+            "Text": "Small Pouch in possession at start of expedition"
+          },
+          {
+            "ID": 7121100,
+            "Text": "Fire Pots in possession at start of expedition"
+          },
+          {
+            "ID": 7121200,
+            "Text": "Magic Pots in possession at start of expedition"
+          },
+          {
+            "ID": 7121300,
+            "Text": "Lightning Pots in possession at start of expedition"
+          },
+          {
+            "ID": 7121400,
+            "Text": "Holy Water Pots in possession at start of expedition"
+          },
+          {
+            "ID": 7121500,
+            "Text": "Poisonbone Darts in possession at start of\nexpedition"
+          },
+          {
+            "ID": 7121600,
+            "Text": "Crystal Darts in possession at start of expedition"
+          },
+          {
+            "ID": 7121700,
+            "Text": "Throwing Daggers in possession at start of\nexpedition"
+          },
+          {
+            "ID": 7121800,
+            "Text": "Glintstone Scraps in possession at start of\nexpedition"
+          },
+          {
+            "ID": 7121900,
+            "Text": "Gravity Stone Chunks in possession at start of\nexpedition"
+          },
+          {
+            "ID": 7122000,
+            "Text": "Bewitching Branches in possession at start of\nexpedition"
+          },
+          {
+            "ID": 7122100,
+            "Text": "Wraith Calling Bell in possession at start of\nexpedition"
+          },
+          {
+            "ID": 7122200,
+            "Text": "Fire Grease in possession at start of expedition"
+          },
+          {
+            "ID": 7122300,
+            "Text": "Magic Grease in possession at start of expedition"
+          },
+          {
+            "ID": 7122400,
+            "Text": "Lightning Grease in possession at start of\nexpedition"
+          },
+          {
+            "ID": 7122500,
+            "Text": "Holy Grease in possession at start of expedition"
+          },
+          {
+            "ID": 7122600,
+            "Text": "Shield Grease in possession at start of expedition"
+          },
+          {
+            "ID": 7122700,
+            "Text": "Changes compatible armament\u0027s skill to Glintblade\nPhalanx at start of expedition"
+          },
+          {
+            "ID": 7122800,
+            "Text": "Changes compatible armament\u0027s skill to Gravitas at\nstart of expedition"
+          },
+          {
+            "ID": 7122900,
+            "Text": "Changes compatible armament\u0027s skill to Flaming\nStrike at start of expedition"
+          },
+          {
+            "ID": 7123000,
+            "Text": "Changes compatible armament\u0027s skill to\nEruption at start of expedition"
+          },
+          {
+            "ID": 7123100,
+            "Text": "Changes compatible armament\u0027s skill to Thunderbolt\nat start of expedition"
+          },
+          {
+            "ID": 7123200,
+            "Text": "Changes compatible armament\u0027s skill to Lightning\nSlash at start of expedition"
+          },
+          {
+            "ID": 7123300,
+            "Text": "Changes compatible armament\u0027s skill to Sacred Blade\nat start of expedition"
+          },
+          {
+            "ID": 7123400,
+            "Text": "Changes compatible armament\u0027s skill to Prayerful\nStrike at start of expedition"
+          },
+          {
+            "ID": 7123500,
+            "Text": "Changes compatible armament\u0027s skill to Poisonous\nMist at start of expedition"
+          },
+          {
+            "ID": 7123600,
+            "Text": "Changes compatible armament\u0027s skill to Poison Moth\nFlight at start of expedition"
+          },
+          {
+            "ID": 7123700,
+            "Text": "Changes compatible armament\u0027s skill to Blood Blade\nat start of expedition"
+          },
+          {
+            "ID": 7123800,
+            "Text": "Changes compatible armament\u0027s skill to Seppuku at\nstart of expedition"
+          },
+          {
+            "ID": 7123900,
+            "Text": "Changes compatible armament\u0027s skill to Chilling Mist\nat start of expedition"
+          },
+          {
+            "ID": 7124000,
+            "Text": "Changes compatible armament\u0027s skill to Hoarfrost\nStomp at start of expedition"
+          },
+          {
+            "ID": 7124100,
+            "Text": "Changes compatible armament\u0027s skill to White\nShadow\u0027s Lure at start of expedition"
+          },
+          {
+            "ID": 7124300,
+            "Text": "Changes compatible armament\u0027s skill to Endure at\nstart of expedition"
+          },
+          {
+            "ID": 7124400,
+            "Text": "Changes compatible armament\u0027s skill to Quickstep at\nstart of expedition"
+          },
+          {
+            "ID": 7124500,
+            "Text": "Changes compatible armament\u0027s skill to Storm Stomp\nat start of expedition"
+          },
+          {
+            "ID": 7124600,
+            "Text": "Changes compatible armament\u0027s skill to Determination\nat start of expedition"
+          },
+          {
+            "ID": 7124700,
+            "Text": "Changes compatible armament\u0027s skill to Rain of\nArrows at start of expedition"
+          },
+          {
+            "ID": 7126000,
+            "Text": "Starlight Shards in possession at start of expedition"
+          },
+          {
+            "ID": 7150000,
+            "Text": "Guard counter is given a boost based on current HP"
+          },
+          {
+            "ID": 7160000,
+            "Text": "HP Restoration upon Thrusting Counterattack"
+          },
+          {
+            "ID": 7200000,
+            "Text": "HP Restoration with Head Shots"
+          },
+          {
+            "ID": 7200100,
+            "Text": "Improved Stance-Breaking with Head Shots"
+          },
+          {
+            "ID": 7220000,
+            "Text": "[Revenant] Power up while fighting alongside family"
+          },
+          {
+            "ID": 7230000,
+            "Text": "Rune discount for shop purchases while on expedition"
+          },
+          {
+            "ID": 7230001,
+            "Text": "Huge rune discount for shop purchases while on\nexpedition"
+          },
+          {
+            "ID": 7240000,
+            "Text": "Improved Poise \u0026 Damage Negation When Knocked Back\nby Damage"
+          },
+          {
+            "ID": 7260000,
+            "Text": "Attack power up when facing poison-afflicted enemy"
+          },
+          {
+            "ID": 7260200,
+            "Text": "Attack power up when facing sleep-afflicted enemy"
+          },
+          {
+            "ID": 7260300,
+            "Text": "Attack power up when facing scarlet rot-afflicted\nenemy"
+          },
+          {
+            "ID": 7260400,
+            "Text": "Attack power up when facing frostbite-afflicted\nenemy"
+          },
+          {
+            "ID": 7260600,
+            "Text": "Attacks Create Magic Bursts Versus Sleeping Enemies"
+          },
+          {
+            "ID": 7260700,
+            "Text": "Frostbite in Vicinity Conceals Self"
+          },
+          {
+            "ID": 7260701,
+            "Text": null
+          },
+          {
+            "ID": 7260702,
+            "Text": null
+          },
+          {
+            "ID": 7260703,
+            "Text": null
+          },
+          {
+            "ID": 7260704,
+            "Text": null
+          },
+          {
+            "ID": 7260705,
+            "Text": null
+          },
+          {
+            "ID": 7260706,
+            "Text": null
+          },
+          {
+            "ID": 7260707,
+            "Text": null
+          },
+          {
+            "ID": 7260708,
+            "Text": null
+          },
+          {
+            "ID": 7260709,
+            "Text": null
+          },
+          {
+            "ID": 7260710,
+            "Text": "Poison \u0026 Rot in Vicinity Increases Attack Power"
+          },
+          {
+            "ID": 7270100,
+            "Text": "[Ironeye] \u002B1 additional Character Skill use"
+          },
+          {
+            "ID": 7280000,
+            "Text": "[Ironeye] Extends duration of weak point"
+          },
+          {
+            "ID": 7290000,
+            "Text": "[Duchess] Improved Character Skill Attack Power"
+          },
+          {
+            "ID": 7300000,
+            "Text": "[Duchess] Character Skill inflicts sleep upon\nenemies"
+          },
+          {
+            "ID": 7310000,
+            "Text": "[Raider] Duration of Ultimate Art extended"
+          },
+          {
+            "ID": 7320000,
+            "Text": "[Revenant] Ability activation chance increased"
+          },
+          {
+            "ID": 7330000,
+            "Text": "Improved Dagger Attack Power"
+          },
+          {
+            "ID": 7330100,
+            "Text": "Improved Straight Sword Attack Power"
+          },
+          {
+            "ID": 7330200,
+            "Text": "Improved Greatsword Attack Power"
+          },
+          {
+            "ID": 7330300,
+            "Text": "Improved Colossal Sword Attack Power"
+          },
+          {
+            "ID": 7330400,
+            "Text": "Improved Curved Sword Attack Power"
+          },
+          {
+            "ID": 7330500,
+            "Text": "Improved Curved Greatsword Attack Power"
+          },
+          {
+            "ID": 7330600,
+            "Text": "Improved Katana Attack Power"
+          },
+          {
+            "ID": 7330700,
+            "Text": "Improved Twinblade Attack Power"
+          },
+          {
+            "ID": 7330800,
+            "Text": "Improved Thrusting Sword Attack Power"
+          },
+          {
+            "ID": 7330900,
+            "Text": "Improved Heavy Thrusting Sword Attack Power"
+          },
+          {
+            "ID": 7331000,
+            "Text": "Improved Axe Attack Power"
+          },
+          {
+            "ID": 7331100,
+            "Text": "Improved Greataxe Attack Power"
+          },
+          {
+            "ID": 7331200,
+            "Text": "Improved Hammer Attack Power"
+          },
+          {
+            "ID": 7331300,
+            "Text": "Improved Great Hammer Attack Power"
+          },
+          {
+            "ID": 7331400,
+            "Text": "Improved Flail Attack Power"
+          },
+          {
+            "ID": 7331500,
+            "Text": "Improved Spear Attack Power"
+          },
+          {
+            "ID": 7331600,
+            "Text": "Improved Pike Attack Power"
+          },
+          {
+            "ID": 7331700,
+            "Text": "Improved Great Spear Attack Power"
+          },
+          {
+            "ID": 7331800,
+            "Text": "Improved Halberd Attack Power"
+          },
+          {
+            "ID": 7331900,
+            "Text": "Improved Reaper Attack Power"
+          },
+          {
+            "ID": 7332000,
+            "Text": "Improved Fist Attack Power"
+          },
+          {
+            "ID": 7332100,
+            "Text": "Improved Claw Attack Power"
+          },
+          {
+            "ID": 7332200,
+            "Text": "Improved Whip Attack Power"
+          },
+          {
+            "ID": 7332300,
+            "Text": "Improved Colossal Weapon Attack Power"
+          },
+          {
+            "ID": 7332400,
+            "Text": "Improved Bow Attack Power"
+          },
+          {
+            "ID": 7332500,
+            "Text": "Improved Greatbow Attack Power"
+          },
+          {
+            "ID": 7332600,
+            "Text": "Improved Crossbow Attack Power"
+          },
+          {
+            "ID": 7332700,
+            "Text": "Improved Ballista Attack Power"
+          },
+          {
+            "ID": 7340000,
+            "Text": "HP Restoration upon Dagger Attacks"
+          },
+          {
+            "ID": 7340100,
+            "Text": "HP Restoration upon Straight Sword Attacks"
+          },
+          {
+            "ID": 7340200,
+            "Text": "HP Restoration upon Greatsword Attacks"
+          },
+          {
+            "ID": 7340300,
+            "Text": "HP Restoration upon Colossal Sword Attacks"
+          },
+          {
+            "ID": 7340400,
+            "Text": "HP Restoration upon Curved Sword Attacks"
+          },
+          {
+            "ID": 7340500,
+            "Text": "HP Restoration upon Curved Greatsword Attacks"
+          },
+          {
+            "ID": 7340600,
+            "Text": "HP Restoration upon Katana Attacks"
+          },
+          {
+            "ID": 7340700,
+            "Text": "HP Restoration upon Twinblade Attacks"
+          },
+          {
+            "ID": 7340800,
+            "Text": "HP Restoration upon Thrusting Sword Attacks"
+          },
+          {
+            "ID": 7340900,
+            "Text": "HP Restoration upon Heavy Thrusting Sword Attacks"
+          },
+          {
+            "ID": 7341000,
+            "Text": "HP Restoration upon Axe Attacks"
+          },
+          {
+            "ID": 7341100,
+            "Text": "HP Restoration upon Greataxe Attacks"
+          },
+          {
+            "ID": 7341200,
+            "Text": "HP Restoration upon Hammer Attacks"
+          },
+          {
+            "ID": 7341300,
+            "Text": "HP Restoration upon Great Hammer Attacks"
+          },
+          {
+            "ID": 7341400,
+            "Text": "HP Restoration upon Flail Attacks"
+          },
+          {
+            "ID": 7341500,
+            "Text": "HP Restoration upon Spear Attacks"
+          },
+          {
+            "ID": 7341600,
+            "Text": "HP Restoration upon Pike Attacks"
+          },
+          {
+            "ID": 7341700,
+            "Text": "HP Restoration upon Great Spear Attacks"
+          },
+          {
+            "ID": 7341800,
+            "Text": "HP Restoration upon Halberd Attacks"
+          },
+          {
+            "ID": 7341900,
+            "Text": "HP Restoration upon Reaper Attacks"
+          },
+          {
+            "ID": 7342000,
+            "Text": "HP Restoration upon Fist Attacks"
+          },
+          {
+            "ID": 7342100,
+            "Text": "HP Restoration upon Claw Attacks"
+          },
+          {
+            "ID": 7342200,
+            "Text": "HP Restoration upon Whip Attacks"
+          },
+          {
+            "ID": 7342300,
+            "Text": "HP Restoration upon Colossal Weapon Attacks"
+          },
+          {
+            "ID": 7342400,
+            "Text": "HP Restoration upon Bow Attacks"
+          },
+          {
+            "ID": 7342500,
+            "Text": "HP Restoration upon Greatbow Attacks"
+          },
+          {
+            "ID": 7342600,
+            "Text": "HP Restoration upon Crossbow Attacks"
+          },
+          {
+            "ID": 7342700,
+            "Text": "HP Restoration upon Ballista Attacks"
+          },
+          {
+            "ID": 7350000,
+            "Text": "FP Restoration upon Dagger Attacks"
+          },
+          {
+            "ID": 7350100,
+            "Text": "FP Restoration upon Straight Sword Attacks"
+          },
+          {
+            "ID": 7350200,
+            "Text": "FP Restoration upon Greatsword Attacks"
+          },
+          {
+            "ID": 7350300,
+            "Text": "FP Restoration upon Colossal Sword Attacks"
+          },
+          {
+            "ID": 7350400,
+            "Text": "FP Restoration upon Curved Sword Attacks"
+          },
+          {
+            "ID": 7350500,
+            "Text": "FP Restoration upon Curved Greatsword Attacks"
+          },
+          {
+            "ID": 7350600,
+            "Text": "FP Restoration upon Katana Attacks"
+          },
+          {
+            "ID": 7350700,
+            "Text": "FP Restoration upon Twinblade Attacks"
+          },
+          {
+            "ID": 7350800,
+            "Text": "FP Restoration upon Thrusting Sword Attacks"
+          },
+          {
+            "ID": 7350900,
+            "Text": "FP Restoration upon Heavy Thrusting Sword Attacks"
+          },
+          {
+            "ID": 7351000,
+            "Text": "FP Restoration upon Axe Attacks"
+          },
+          {
+            "ID": 7351100,
+            "Text": "FP Restoration upon Greataxe Attacks"
+          },
+          {
+            "ID": 7351200,
+            "Text": "FP Restoration upon Hammer Attacks"
+          },
+          {
+            "ID": 7351300,
+            "Text": "FP Restoration upon Great Hammer Attacks"
+          },
+          {
+            "ID": 7351400,
+            "Text": "FP Restoration upon Flail Attacks"
+          },
+          {
+            "ID": 7351500,
+            "Text": "FP Restoration upon Spear Attacks"
+          },
+          {
+            "ID": 7351600,
+            "Text": "FP Restoration upon Pike Attacks"
+          },
+          {
+            "ID": 7351700,
+            "Text": "FP Restoration upon Great Spear Attacks"
+          },
+          {
+            "ID": 7351800,
+            "Text": "FP Restoration upon Halberd Attacks"
+          },
+          {
+            "ID": 7351900,
+            "Text": "FP Restoration upon Reaper Attacks"
+          },
+          {
+            "ID": 7352000,
+            "Text": "FP Restoration upon Fist Attacks"
+          },
+          {
+            "ID": 7352100,
+            "Text": "FP Restoration upon Claw Attacks"
+          },
+          {
+            "ID": 7352200,
+            "Text": "FP Restoration upon Whip Attacks"
+          },
+          {
+            "ID": 7352300,
+            "Text": "FP Restoration upon Colossal Weapon Attacks"
+          },
+          {
+            "ID": 7352400,
+            "Text": "FP Restoration upon Bow Attacks"
+          },
+          {
+            "ID": 7352500,
+            "Text": "FP Restoration upon Greatbow Attacks"
+          },
+          {
+            "ID": 7352600,
+            "Text": "FP Restoration upon Crossbow Attacks"
+          },
+          {
+            "ID": 7352700,
+            "Text": "FP Restoration upon Ballista Attacks"
+          },
+          {
+            "ID": 8000000,
+            "Text": "Increased Maximum HP"
+          },
+          {
+            "ID": 8010000,
+            "Text": "Increased Maximum FP"
+          },
+          {
+            "ID": 8010100,
+            "Text": "Reduced FP Consumption"
+          },
+          {
+            "ID": 8020000,
+            "Text": "Increased Maximum Stamina"
+          },
+          {
+            "ID": 8020100,
+            "Text": "Reduced Stamina Consumption"
+          },
+          {
+            "ID": 8020200,
+            "Text": "Improved Stamina Recovery"
+          },
+          {
+            "ID": 8100000,
+            "Text": "Improved Physical Attack Power"
+          },
+          {
+            "ID": 8100100,
+            "Text": "Improved Magic Attack Power"
+          },
+          {
+            "ID": 8100200,
+            "Text": "Improved Fire Attack Power"
+          },
+          {
+            "ID": 8100300,
+            "Text": "Improved Lightning Attack Power"
+          },
+          {
+            "ID": 8100400,
+            "Text": "Improved Holy Attack Power"
+          },
+          {
+            "ID": 8110000,
+            "Text": "Attacks Inflict Poison"
+          },
+          {
+            "ID": 8110100,
+            "Text": "Attacks Inflict Blood Loss"
+          },
+          {
+            "ID": 8110200,
+            "Text": "Attacks Inflict Sleep"
+          },
+          {
+            "ID": 8110300,
+            "Text": "Attacks Inflict Death Blight"
+          },
+          {
+            "ID": 8110400,
+            "Text": "Attacks Inflict Rot"
+          },
+          {
+            "ID": 8110500,
+            "Text": "Attacks Inflict Frost"
+          },
+          {
+            "ID": 8110600,
+            "Text": "Attacks Inflict Madness"
+          },
+          {
+            "ID": 8110700,
+            "Text": "Add Fire to Weapon"
+          },
+          {
+            "ID": 8110800,
+            "Text": "Add Magic to Weapon"
+          },
+          {
+            "ID": 8110900,
+            "Text": "Add Lightning to Weapon"
+          },
+          {
+            "ID": 8111000,
+            "Text": "Add Holy to Weapon"
+          },
+          {
+            "ID": 8120000,
+            "Text": "Improved Stance-Breaking"
+          },
+          {
+            "ID": 8130000,
+            "Text": "Improved Critical Hits"
+          },
+          {
+            "ID": 8140000,
+            "Text": "Improved Guard Breaking"
+          },
+          {
+            "ID": 8150000,
+            "Text": "Attack Boost [Lifeforms Born of Falling Stars]"
+          },
+          {
+            "ID": 8150100,
+            "Text": "Attack Boost [Those Who Live in Death]"
+          },
+          {
+            "ID": 8150300,
+            "Text": "Attack Boost [Dragons]"
+          },
+          {
+            "ID": 8200000,
+            "Text": "Improved Physical Damage Negation"
+          },
+          {
+            "ID": 8200100,
+            "Text": "Improved Magic Damage Negation"
+          },
+          {
+            "ID": 8200200,
+            "Text": "Improved Fire Damage Negation"
+          },
+          {
+            "ID": 8200300,
+            "Text": "Improved Lightning Damage Negation"
+          },
+          {
+            "ID": 8200400,
+            "Text": "Improved Holy Damage Negation"
+          },
+          {
+            "ID": 8200500,
+            "Text": "Improved Affinity Damage Negation"
+          },
+          {
+            "ID": 8210000,
+            "Text": "Improved Poison Resistance"
+          },
+          {
+            "ID": 8210100,
+            "Text": "Improved Blood Loss Resistance"
+          },
+          {
+            "ID": 8210200,
+            "Text": "Improved Sleep Resistance"
+          },
+          {
+            "ID": 8210300,
+            "Text": "Improved Death Blight Resistance"
+          },
+          {
+            "ID": 8210400,
+            "Text": "Improved Rot Resistance"
+          },
+          {
+            "ID": 8210500,
+            "Text": "Improved Frost Resistance"
+          },
+          {
+            "ID": 8210600,
+            "Text": "Improved Madness Resistance"
+          },
+          {
+            "ID": 8220000,
+            "Text": "Improved Guarding Ability"
+          },
+          {
+            "ID": 8220001,
+            "Text": "Improved Guarding Ability \u002B1"
+          },
+          {
+            "ID": 8220002,
+            "Text": "Improved Guarding Ability \u002B2"
+          },
+          {
+            "ID": 8230000,
+            "Text": "Improved Poise"
+          },
+          {
+            "ID": 8300000,
+            "Text": "Improved Attack Power when Two-Handing"
+          },
+          {
+            "ID": 8300100,
+            "Text": "Improved Stance-Breaking when Two-Handing"
+          },
+          {
+            "ID": 8310000,
+            "Text": "Attack Up when Wielding Two Armaments"
+          },
+          {
+            "ID": 8310100,
+            "Text": "Improved Stance-Breaking when Wielding Two Armaments"
+          },
+          {
+            "ID": 8320000,
+            "Text": "Improved Chain Attack Finishers"
+          },
+          {
+            "ID": 8320100,
+            "Text": "Improved Charge Attacks"
+          },
+          {
+            "ID": 8320200,
+            "Text": "Strong Attacks Improve Poise"
+          },
+          {
+            "ID": 8320300,
+            "Text": "Improved Jump Attacks"
+          },
+          {
+            "ID": 8320400,
+            "Text": "Dmg Negation Up upon Landing Charge Attacks"
+          },
+          {
+            "ID": 8330000,
+            "Text": "Improved Sorceries"
+          },
+          {
+            "ID": 8330100,
+            "Text": "Improved Incantations"
+          },
+          {
+            "ID": 8330200,
+            "Text": "Improved Charged Sorceries"
+          },
+          {
+            "ID": 8330300,
+            "Text": "Improved Charged Incantation"
+          },
+          {
+            "ID": 8330400,
+            "Text": "Improved Spell Casting Speed"
+          },
+          {
+            "ID": 8330500,
+            "Text": "Extended Spell Duration"
+          },
+          {
+            "ID": 8330600,
+            "Text": "Reduced Spell FP Cost"
+          },
+          {
+            "ID": 8330700,
+            "Text": "Communion Grants Anti-Dragon Effect"
+          },
+          {
+            "ID": 8330900,
+            "Text": "Dmg Negation Up While Casting Spells"
+          },
+          {
+            "ID": 8340000,
+            "Text": "Improved Ranged Weapon Attacks"
+          },
+          {
+            "ID": 8340100,
+            "Text": "Projectile Damage Drop-Off Reduced"
+          },
+          {
+            "ID": 8350000,
+            "Text": "Improved Skill Attack Power"
+          },
+          {
+            "ID": 8350100,
+            "Text": "Improved Charged Skill Attack Power"
+          },
+          {
+            "ID": 8350200,
+            "Text": "Reduced Skill FP Cost"
+          },
+          {
+            "ID": 8350300,
+            "Text": "Skill Activation Improves Poise"
+          },
+          {
+            "ID": 8350400,
+            "Text": "Parries Activate Golden Retaliation"
+          },
+          {
+            "ID": 8360000,
+            "Text": "Faster Art Gauge Buildup"
+          },
+          {
+            "ID": 8370000,
+            "Text": "Character Skill Cooldown Reduction"
+          },
+          {
+            "ID": 8380000,
+            "Text": "Improved Roar \u0026 Breath Attacks"
+          },
+          {
+            "ID": 8390000,
+            "Text": "Improved Throwing Pots"
+          },
+          {
+            "ID": 8400000,
+            "Text": "Improved Perfuming Arts"
+          },
+          {
+            "ID": 8410000,
+            "Text": "Improved Dodging"
+          },
+          {
+            "ID": 8410100,
+            "Text": "Lightning upon Dodging"
+          },
+          {
+            "ID": 8420000,
+            "Text": "Improved Guard Counters"
+          },
+          {
+            "ID": 8420100,
+            "Text": "Guard Counters Activate Holy Attacks"
+          },
+          {
+            "ID": 8420200,
+            "Text": "Guard Counters Launch Summoning Attack"
+          },
+          {
+            "ID": 8430000,
+            "Text": "Improved Thrusting Counterattack"
+          },
+          {
+            "ID": 8440000,
+            "Text": "Improved Flask HP Restoration"
+          },
+          {
+            "ID": 8440100,
+            "Text": "Flask Also Heals Allies"
+          },
+          {
+            "ID": 8440200,
+            "Text": "Gradual Restoration by Flask"
+          },
+          {
+            "ID": 8450000,
+            "Text": "Magma Surge Sprint"
+          },
+          {
+            "ID": 8450100,
+            "Text": "Ice Storm Surge Sprint"
+          },
+          {
+            "ID": 8460000,
+            "Text": "Darkness Conceals Caster While Walking"
+          },
+          {
+            "ID": 8460100,
+            "Text": "Savage Pillars of Flame Rise While Walking"
+          },
+          {
+            "ID": 8460200,
+            "Text": "Flame of Frenzy While Walking"
+          },
+          {
+            "ID": 8460300,
+            "Text": "Wraiths While Walking"
+          },
+          {
+            "ID": 8460400,
+            "Text": "Vicious Star Rain Pours While Walking"
+          },
+          {
+            "ID": 8460500,
+            "Text": "Storm of Red Lightning While Walking"
+          },
+          {
+            "ID": 8500000,
+            "Text": "More Runes From Defeated Enemies"
+          },
+          {
+            "ID": 8510000,
+            "Text": "Improved Item Discovery"
+          },
+          {
+            "ID": 8520000,
+            "Text": "Less Likely to Be Targeted"
+          },
+          {
+            "ID": 8530000,
+            "Text": "Multiple Periodical Glintblades"
+          },
+          {
+            "ID": 8530100,
+            "Text": "Many Periodical Glintblades"
+          },
+          {
+            "ID": 8530200,
+            "Text": "Periodical Giant Glintblades"
+          },
+          {
+            "ID": 8540000,
+            "Text": "Continuous HP Recovery"
+          },
+          {
+            "ID": 8600100,
+            "Text": "HP Restoration upon Landing Attacks"
+          },
+          {
+            "ID": 8600200,
+            "Text": "FP Restoration upon Landing Attacks"
+          },
+          {
+            "ID": 8600300,
+            "Text": "Sudden Enemy Death upon Landing Attacks"
+          },
+          {
+            "ID": 8610000,
+            "Text": "HP Restoration upon Successive Attacks"
+          },
+          {
+            "ID": 8610100,
+            "Text": "FP Restoration upon Successive Attacks"
+          },
+          {
+            "ID": 8610200,
+            "Text": "Successive Attacks Boost Attack Power"
+          },
+          {
+            "ID": 8610300,
+            "Text": "Magic Attack Follows Charge Attacks that Land"
+          },
+          {
+            "ID": 8610400,
+            "Text": "Fire Attack Follows Charge Attacks that Land"
+          },
+          {
+            "ID": 8610500,
+            "Text": "Lightning Follows Charge Attacks that Land"
+          },
+          {
+            "ID": 8610600,
+            "Text": "Holy Attack Follows Charge Attacks that Land"
+          },
+          {
+            "ID": 8610700,
+            "Text": "Successive Attacks Negate Damage"
+          },
+          {
+            "ID": 8620000,
+            "Text": "Taking Damage Restores FP"
+          },
+          {
+            "ID": 8620100,
+            "Text": "Taking Damage Boosts Damage Negation"
+          },
+          {
+            "ID": 8630000,
+            "Text": "Defeating Enemies Restores HP"
+          },
+          {
+            "ID": 8630100,
+            "Text": "Defeating Enemies Restores FP"
+          },
+          {
+            "ID": 8630200,
+            "Text": "Attacks Summon Wraiths"
+          },
+          {
+            "ID": 8630300,
+            "Text": "Attacks Release Mist of Charm"
+          },
+          {
+            "ID": 8630400,
+            "Text": "Attacks Call Vengeful Spirits"
+          },
+          {
+            "ID": 8630500,
+            "Text": "Attacks Generate Lava"
+          },
+          {
+            "ID": 8630600,
+            "Text": "Attacks Release Mist of Frost"
+          },
+          {
+            "ID": 8630700,
+            "Text": "Attacks Unleash Lightning"
+          },
+          {
+            "ID": 8630800,
+            "Text": "Attacks Generate Golden Shockwave"
+          },
+          {
+            "ID": 8640000,
+            "Text": "Critical Hit HP Restoration"
+          },
+          {
+            "ID": 8640100,
+            "Text": "Critical Hit FP Restoration"
+          },
+          {
+            "ID": 8640200,
+            "Text": "Increased Damage After Critical Hit"
+          },
+          {
+            "ID": 8640300,
+            "Text": "Sacred Order upon Holy Critical Hit"
+          },
+          {
+            "ID": 8640400,
+            "Text": "Magma upon Fire Critical Hit"
+          },
+          {
+            "ID": 8640500,
+            "Text": "Lightning Critical Hit Imbues Armament"
+          },
+          {
+            "ID": 8640600,
+            "Text": "Crystal Shards upon Magic Critical Hit"
+          },
+          {
+            "ID": 8640700,
+            "Text": "Poison Mist upon Poison Critical Hit"
+          },
+          {
+            "ID": 8640800,
+            "Text": "Blood Loss Crit: Briars of Punishment"
+          },
+          {
+            "ID": 8640900,
+            "Text": "Rot Critical Hit Fires Pest Threads"
+          },
+          {
+            "ID": 8641000,
+            "Text": "Ice Storm upon Critical Hit with Frost"
+          },
+          {
+            "ID": 8641100,
+            "Text": "Madness Crit. Hit Fires Frenzied Flame"
+          },
+          {
+            "ID": 8641200,
+            "Text": "Death Crit. Hit Calls Death Lightning"
+          },
+          {
+            "ID": 8650000,
+            "Text": "HP Recovery From Successful Guarding"
+          },
+          {
+            "ID": 8650100,
+            "Text": "FP Recovery From Successful Guarding"
+          },
+          {
+            "ID": 8652000,
+            "Text": "Successful Guarding Ups Poise"
+          },
+          {
+            "ID": 8652100,
+            "Text": "Successful Guarding Ups Dmg Negation"
+          },
+          {
+            "ID": 8660000,
+            "Text": "Improved Attack Power at Low HP"
+          },
+          {
+            "ID": 8660101,
+            "Text": "Improved Damage Negation at Low HP"
+          },
+          {
+            "ID": 8660200,
+            "Text": "Critical Hits Inflict Blood Loss"
+          },
+          {
+            "ID": 8660300,
+            "Text": "Creates Holy Ground at Low HP"
+          },
+          {
+            "ID": 8660400,
+            "Text": "Low HP Crit. Hit Fully Restores HP"
+          },
+          {
+            "ID": 8670000,
+            "Text": "Improved Attack Power at Full HP"
+          },
+          {
+            "ID": 8670101,
+            "Text": "Improved Damage Negation at Full HP"
+          },
+          {
+            "ID": 8690000,
+            "Text": "Poison Produces a Mist of Poison"
+          },
+          {
+            "ID": 8690100,
+            "Text": "Madness Produces a Frenzied Burst"
+          },
+          {
+            "ID": 8690200,
+            "Text": "Rot Produces a Mist of Scarlet Rot"
+          },
+          {
+            "ID": 8690300,
+            "Text": "Frostbite Produces a Mist of Frost"
+          },
+          {
+            "ID": 8690400,
+            "Text": "Sleep Produces a Mist of Sleep"
+          },
+          {
+            "ID": 8700000,
+            "Text": "Poison Increases Attack Power"
+          },
+          {
+            "ID": 8710000,
+            "Text": "Blood Loss Increases Attack Power"
+          },
+          {
+            "ID": 8720000,
+            "Text": "Sleep Increases Attack Power"
+          },
+          {
+            "ID": 8740000,
+            "Text": "Frostbite Increases Attack Power"
+          },
+          {
+            "ID": 8750000,
+            "Text": "Madness Increases Attack Power"
+          },
+          {
+            "ID": 8760000,
+            "Text": "Reduced Maximum HP"
+          },
+          {
+            "ID": 8760100,
+            "Text": "Reduced Maximum FP"
+          },
+          {
+            "ID": 8760200,
+            "Text": "Reduced Maximum Stamina"
+          },
+          {
+            "ID": 8761000,
+            "Text": "Impaired Physical Damage Negation"
+          },
+          {
+            "ID": 8761100,
+            "Text": "Impaired Affinity Damage Negation"
+          },
+          {
+            "ID": 8762000,
+            "Text": "All Resistances Down"
+          },
+          {
+            "ID": 8763000,
+            "Text": "Reduced Flask HP Restoration"
+          },
+          {
+            "ID": 8764000,
+            "Text": "Surge Sprinting Drains More Stamina"
+          },
+          {
+            "ID": 8765000,
+            "Text": "Ultimate Art Charging Impaired"
+          },
+          {
+            "ID": 8766000,
+            "Text": "Continuous HP Loss"
+          },
+          {
+            "ID": 8770000,
+            "Text": "Night\u0027s Tide Damage Increased"
+          },
+          {
+            "ID": 8771000,
+            "Text": "Damage Increased by Night\u0027s Encroachment"
+          },
+          {
+            "ID": 8800000,
+            "Text": "Increased Drain on Stamina for Evasion"
+          },
+          {
+            "ID": 8800100,
+            "Text": "Reduced Damage Negation After Evading"
+          },
+          {
+            "ID": 8800200,
+            "Text": "Repeated Evasions Lower Damage Negation"
+          },
+          {
+            "ID": 8801000,
+            "Text": "Reduced Damage Negation for Flask Usages"
+          },
+          {
+            "ID": 8801100,
+            "Text": "Sleep Buildup for Flask Usages"
+          },
+          {
+            "ID": 8801200,
+            "Text": "Madness Buildup for Flask Usages"
+          },
+          {
+            "ID": 8810000,
+            "Text": "Lower Attack When Below Max HP"
+          },
+          {
+            "ID": 8810200,
+            "Text": "Slower Art Gauge When Below Max HP"
+          },
+          {
+            "ID": 8810300,
+            "Text": "Poison Buildup When Below Max HP"
+          },
+          {
+            "ID": 8810400,
+            "Text": "Rot Buildup When Below Max HP"
+          },
+          {
+            "ID": 8811000,
+            "Text": "Max HP Reduces Attack Power"
+          },
+          {
+            "ID": 8811200,
+            "Text": "Max HP Slows Ultimate Art Gauge"
+          },
+          {
+            "ID": 8813100,
+            "Text": "Lower Stamina Impairs Dmg Negation"
+          },
+          {
+            "ID": 8821000,
+            "Text": "Attacks Impaired on Occasion"
+          },
+          {
+            "ID": 8821100,
+            "Text": "Landed Attacks Build Up Frost"
+          },
+          {
+            "ID": 8821200,
+            "Text": "Landed Attacks Build Up Blood Loss"
+          },
+          {
+            "ID": 8830000,
+            "Text": "Ailments Cause Increased Damage"
+          },
+          {
+            "ID": 8831000,
+            "Text": "Near Death Reduces Art Gauge"
+          },
+          {
+            "ID": 8831100,
+            "Text": "Near Death Spills Flask"
+          },
+          {
+            "ID": 8831200,
+            "Text": "Near Death Reduces Max HP"
+          },
+          {
+            "ID": 8880000,
+            "Text": "Ice Storm upon Charge Attacks"
+          },
+          {
+            "ID": 8880100,
+            "Text": "Ring of Light upon Charged Slash"
+          },
+          {
+            "ID": 8880200,
+            "Text": "Black Flames upon Charge Attacks"
+          },
+          {
+            "ID": 8880300,
+            "Text": "Phantom Attack upon Charge Attacks"
+          },
+          {
+            "ID": 8880400,
+            "Text": "Roaring Flames upon Charged Slash"
+          },
+          {
+            "ID": 8881000,
+            "Text": "Holy Shockwave upon Charge Attacks"
+          },
+          {
+            "ID": 8881100,
+            "Text": "Projectiles upon Charged Strike"
+          },
+          {
+            "ID": 8881200,
+            "Text": "Luring Enemies upon Charge Attacks"
+          },
+          {
+            "ID": 8881300,
+            "Text": "Shockwave upon Charged Strike"
+          },
+          {
+            "ID": 8881400,
+            "Text": "Phantom Attack upon Charged Strike"
+          },
+          {
+            "ID": 8881500,
+            "Text": "Magma upon Charge Attacks"
+          },
+          {
+            "ID": 8881600,
+            "Text": "Magic Bubbles upon Charged Strike"
+          },
+          {
+            "ID": 8882000,
+            "Text": "Phantom Attack upon Charged Thrust"
+          },
+          {
+            "ID": 8882100,
+            "Text": "Lightning upon Charge Attacks"
+          },
+          {
+            "ID": 8882200,
+            "Text": "Acid Mist upon Charged Thrust"
+          },
+          {
+            "ID": 8882300,
+            "Text": "Pest Threads upon Charged Thrust"
+          },
+          {
+            "ID": 8882400,
+            "Text": "Poison Mist upon Charged Thrust"
+          },
+          {
+            "ID": 8882500,
+            "Text": "Charge Attacks Invoke Sleep Mist"
+          },
+          {
+            "ID": 8883000,
+            "Text": "Projectiles Launched upon Charge Attacks"
+          },
+          {
+            "ID": 8883100,
+            "Text": "Lightning upon Precision Aiming"
+          },
+          {
+            "ID": 8883200,
+            "Text": "Poison Mist upon Precision Aiming"
+          },
+          {
+            "ID": 8883300,
+            "Text": "Rot Mist upon Precision Aiming"
+          },
+          {
+            "ID": 8883400,
+            "Text": "Bloodflies upon Precision Aiming"
+          },
+          {
+            "ID": 8884000,
+            "Text": "Shielding Improves Damage Negation"
+          },
+          {
+            "ID": 8884100,
+            "Text": "Shielding Invokes Indomitable Vow"
+          },
+          {
+            "ID": 8884200,
+            "Text": "Shielding Creates Holy Ground"
+          },
+          {
+            "ID": 8884300,
+            "Text": "Broken Stance Activates Endure"
+          },
+          {
+            "ID": 8885000,
+            "Text": "Flask Healing Also Restores FP"
+          },
+          {
+            "ID": 8885100,
+            "Text": "Failing to Cast Spell Restores FP"
+          },
+          {
+            "ID": 8885200,
+            "Text": "Guarding Ups Sorceries \u0026 Incantations"
+          },
+          {
+            "ID": 8920100,
+            "Text": "Improved Affinity Attack Power"
+          },
+          {
+            "ID": 8921400,
+            "Text": "Critical Hits Boost Attack Power"
+          },
+          {
+            "ID": 8960100,
+            "Text": "Changed Strong Attacks"
+          },
+          {
+            "ID": 8960200,
+            "Text": "Strong Jump Attacks Create Shockwave"
+          },
+          {
+            "ID": 9021400,
+            "Text": "Power of Night and Flame"
+          },
+          {
+            "ID": 9030900,
+            "Text": "Power of Dark Moon"
+          },
+          {
+            "ID": 9031000,
+            "Text": "Power of the Greater Will"
+          },
+          {
+            "ID": 9031400,
+            "Text": "Power of the Blasphemous"
+          },
+          {
+            "ID": 9031500,
+            "Text": "Power of House Marais"
+          },
+          {
+            "ID": 9031700,
+            "Text": "Power of the Golden Order"
+          },
+          {
+            "ID": 9040200,
+            "Text": "Power of Destined Death"
+          },
+          {
+            "ID": 9040500,
+            "Text": "Power of the Starscourge"
+          },
+          {
+            "ID": 9040800,
+            "Text": "Power of Destruction"
+          },
+          {
+            "ID": 9041000,
+            "Text": "Power of Vengeance"
+          },
+          {
+            "ID": 9060400,
+            "Text": "Power of the Dragonlord"
+          },
+          {
+            "ID": 9071000,
+            "Text": "Power of Despair"
+          },
+          {
+            "ID": 9081000,
+            "Text": "Power of the Omen King"
+          },
+          {
+            "ID": 9090200,
+            "Text": "Power of the Undefeated"
+          },
+          {
+            "ID": 9111500,
+            "Text": "Power of the Queen"
+          },
+          {
+            "ID": 9122000,
+            "Text": "Power of the Blasphemous"
+          },
+          {
+            "ID": 9130300,
+            "Text": "Power of the Lightless Void"
+          },
+          {
+            "ID": 9150400,
+            "Text": "Power of the Golden Lineage"
+          },
+          {
+            "ID": 9151100,
+            "Text": "Power of the Ancestral Spirit"
+          },
+          {
+            "ID": 9160900,
+            "Text": "Power of the Great Ancient Dragon"
+          },
+          {
+            "ID": 9170100,
+            "Text": "Power of the Blood Lord"
+          },
+          {
+            "ID": 9200600,
+            "Text": "Power of the Giant"
+          },
+          {
+            "ID": 9210600,
+            "Text": "Power of the Flying Dragon"
+          },
+          {
+            "ID": 9230500,
+            "Text": "Power of the First Lord"
+          },
+          {
+            "ID": 9330900,
+            "Text": "Power of Full Moon"
+          },
+          {
+            "ID": 9420000,
+            "Text": "Power of the General"
+          },
+          {
+            "ID": 9990100,
+            "Text": "The Wylder\u0027s Grief"
+          },
+          {
+            "ID": 9990200,
+            "Text": "The Guardian\u0027s Grief"
+          },
+          {
+            "ID": 9990300,
+            "Text": "The Ironeye\u0027s Grief"
+          },
+          {
+            "ID": 9990400,
+            "Text": "The Duchess\u0027 Grief"
+          },
+          {
+            "ID": 9990500,
+            "Text": "The Raider\u0027s Grief"
+          },
+          {
+            "ID": 9990600,
+            "Text": "The Revenant\u0027s Grief"
+          },
+          {
+            "ID": 9990700,
+            "Text": "The Recluse\u0027s Grief"
+          },
+          {
+            "ID": 9990800,
+            "Text": "The Executor\u0027s Grief"
+          },
+          {
+            "ID": 18000000,
+            "Text": "Increased Maximum HP"
+          },
+          {
+            "ID": 18010000,
+            "Text": "Increased Maximum FP"
+          },
+          {
+            "ID": 18010100,
+            "Text": "Reduced FP Consumption"
+          },
+          {
+            "ID": 18020000,
+            "Text": "Increased Maximum Stamina"
+          },
+          {
+            "ID": 18020200,
+            "Text": "Improved Stamina Recovery"
+          },
+          {
+            "ID": 18100000,
+            "Text": "Physical Attack Up"
+          },
+          {
+            "ID": 18100500,
+            "Text": "Improved Affinity Attack Power"
+          },
+          {
+            "ID": 18120000,
+            "Text": "Improved Stance-Breaking"
+          },
+          {
+            "ID": 18200000,
+            "Text": "Improved Physical Damage Negation"
+          },
+          {
+            "ID": 18200500,
+            "Text": "Improved Affinity Damage Negation"
+          },
+          {
+            "ID": 18210700,
+            "Text": "All Resistances Up"
+          },
+          {
+            "ID": 18230000,
+            "Text": "Improved Poise"
+          },
+          {
+            "ID": 18330103,
+            "Text": "Improved Sorceries \u0026 Incantations"
+          },
+          {
+            "ID": 18330500,
+            "Text": "Increased Sorcery \u0026 Incantation Duration"
+          },
+          {
+            "ID": 18330700,
+            "Text": "Communion Grants Anti-Dragon Effect"
+          },
+          {
+            "ID": 18350400,
+            "Text": "Successful Parries Activate Golden Retaliation"
+          },
+          {
+            "ID": 18420100,
+            "Text": "Guard Counters Activate Holy Attacks"
+          },
+          {
+            "ID": 18420200,
+            "Text": "Guard Counters Launch Summoning Attack"
+          },
+          {
+            "ID": 18430000,
+            "Text": "Improved Thrusting Counterattack"
+          },
+          {
+            "ID": 18440000,
+            "Text": "Improved Flask HP Restoration"
+          },
+          {
+            "ID": 18500000,
+            "Text": "More Runes From Defeated Enemies"
+          },
+          {
+            "ID": 18640000,
+            "Text": "Critical Hit HP Restoration"
+          },
+          {
+            "ID": 18640100,
+            "Text": "Critical Hit FP Restoration"
+          },
+          {
+            "ID": 18640200,
+            "Text": "Increased Damage After Critical Hit"
+          },
+          {
+            "ID": 18650000,
+            "Text": "HP Recovery From Successful Guarding"
+          },
+          {
+            "ID": 18650100,
+            "Text": "FP Recovery From Successful Guarding"
+          },
+          {
+            "ID": 18660200,
+            "Text": "Critical Hits Inflict Blood Loss"
+          },
+          {
+            "ID": 18660300,
+            "Text": "Creates Holy Ground at Low HP"
+          },
+          {
+            "ID": 18700000,
+            "Text": "Poison \u0026 Rot Trigger Continuous HP Recovery"
+          },
+          {
+            "ID": 18710000,
+            "Text": "Blood Loss in Vicinity Increases Attack Power"
+          },
+          {
+            "ID": 19700000,
+            "Text": "Vigor"
+          },
+          {
+            "ID": 19700001,
+            "Text": null
+          },
+          {
+            "ID": 19700002,
+            "Text": null
+          },
+          {
+            "ID": 19700003,
+            "Text": null
+          },
+          {
+            "ID": 19700004,
+            "Text": null
+          },
+          {
+            "ID": 19700005,
+            "Text": null
+          },
+          {
+            "ID": 19700006,
+            "Text": null
+          },
+          {
+            "ID": 19700007,
+            "Text": null
+          },
+          {
+            "ID": 19700008,
+            "Text": null
+          },
+          {
+            "ID": 19700009,
+            "Text": null
+          },
+          {
+            "ID": 19700010,
+            "Text": "Mind"
+          },
+          {
+            "ID": 19700011,
+            "Text": null
+          },
+          {
+            "ID": 19700012,
+            "Text": null
+          },
+          {
+            "ID": 19700013,
+            "Text": null
+          },
+          {
+            "ID": 19700014,
+            "Text": null
+          },
+          {
+            "ID": 19700015,
+            "Text": null
+          },
+          {
+            "ID": 19700016,
+            "Text": null
+          },
+          {
+            "ID": 19700017,
+            "Text": null
+          },
+          {
+            "ID": 19700018,
+            "Text": null
+          },
+          {
+            "ID": 19700019,
+            "Text": null
+          },
+          {
+            "ID": 19700020,
+            "Text": "Endurance"
+          },
+          {
+            "ID": 19700021,
+            "Text": null
+          },
+          {
+            "ID": 19700022,
+            "Text": null
+          },
+          {
+            "ID": 19700023,
+            "Text": null
+          },
+          {
+            "ID": 19700024,
+            "Text": null
+          },
+          {
+            "ID": 19700025,
+            "Text": null
+          },
+          {
+            "ID": 19700026,
+            "Text": null
+          },
+          {
+            "ID": 19700027,
+            "Text": null
+          },
+          {
+            "ID": 19700028,
+            "Text": null
+          },
+          {
+            "ID": 19700029,
+            "Text": null
+          },
+          {
+            "ID": 19700030,
+            "Text": "Strength"
+          },
+          {
+            "ID": 19700031,
+            "Text": null
+          },
+          {
+            "ID": 19700032,
+            "Text": null
+          },
+          {
+            "ID": 19700033,
+            "Text": null
+          },
+          {
+            "ID": 19700034,
+            "Text": null
+          },
+          {
+            "ID": 19700035,
+            "Text": null
+          },
+          {
+            "ID": 19700036,
+            "Text": null
+          },
+          {
+            "ID": 19700037,
+            "Text": null
+          },
+          {
+            "ID": 19700038,
+            "Text": null
+          },
+          {
+            "ID": 19700039,
+            "Text": null
+          },
+          {
+            "ID": 19700040,
+            "Text": "Dexterity"
+          },
+          {
+            "ID": 19700041,
+            "Text": null
+          },
+          {
+            "ID": 19700042,
+            "Text": null
+          },
+          {
+            "ID": 19700043,
+            "Text": null
+          },
+          {
+            "ID": 19700044,
+            "Text": null
+          },
+          {
+            "ID": 19700045,
+            "Text": null
+          },
+          {
+            "ID": 19700046,
+            "Text": null
+          },
+          {
+            "ID": 19700047,
+            "Text": null
+          },
+          {
+            "ID": 19700048,
+            "Text": null
+          },
+          {
+            "ID": 19700049,
+            "Text": null
+          },
+          {
+            "ID": 19700050,
+            "Text": "Intelligence"
+          },
+          {
+            "ID": 19700051,
+            "Text": null
+          },
+          {
+            "ID": 19700052,
+            "Text": null
+          },
+          {
+            "ID": 19700053,
+            "Text": null
+          },
+          {
+            "ID": 19700054,
+            "Text": null
+          },
+          {
+            "ID": 19700055,
+            "Text": null
+          },
+          {
+            "ID": 19700056,
+            "Text": null
+          },
+          {
+            "ID": 19700057,
+            "Text": null
+          },
+          {
+            "ID": 19700058,
+            "Text": null
+          },
+          {
+            "ID": 19700059,
+            "Text": null
+          },
+          {
+            "ID": 19700060,
+            "Text": "Faith"
+          },
+          {
+            "ID": 19700061,
+            "Text": null
+          },
+          {
+            "ID": 19700062,
+            "Text": null
+          },
+          {
+            "ID": 19700063,
+            "Text": null
+          },
+          {
+            "ID": 19700064,
+            "Text": null
+          },
+          {
+            "ID": 19700065,
+            "Text": null
+          },
+          {
+            "ID": 19700066,
+            "Text": null
+          },
+          {
+            "ID": 19700067,
+            "Text": null
+          },
+          {
+            "ID": 19700068,
+            "Text": null
+          },
+          {
+            "ID": 19700069,
+            "Text": null
+          },
+          {
+            "ID": 19700070,
+            "Text": "Arcane"
+          },
+          {
+            "ID": 19700071,
+            "Text": null
+          },
+          {
+            "ID": 19700072,
+            "Text": null
+          },
+          {
+            "ID": 19700073,
+            "Text": null
+          },
+          {
+            "ID": 19700074,
+            "Text": null
+          },
+          {
+            "ID": 19700075,
+            "Text": null
+          },
+          {
+            "ID": 19700076,
+            "Text": null
+          },
+          {
+            "ID": 19700077,
+            "Text": null
+          },
+          {
+            "ID": 19700078,
+            "Text": null
+          },
+          {
+            "ID": 19700079,
+            "Text": null
+          },
+          {
+            "ID": 19700080,
+            "Text": "Character Skill Cooldown Reduction"
+          },
+          {
+            "ID": 19700081,
+            "Text": null
+          },
+          {
+            "ID": 19700082,
+            "Text": null
+          },
+          {
+            "ID": 19700083,
+            "Text": null
+          },
+          {
+            "ID": 19700084,
+            "Text": null
+          },
+          {
+            "ID": 19700085,
+            "Text": null
+          },
+          {
+            "ID": 19700086,
+            "Text": null
+          },
+          {
+            "ID": 19700087,
+            "Text": null
+          },
+          {
+            "ID": 19700088,
+            "Text": null
+          },
+          {
+            "ID": 19700089,
+            "Text": null
+          },
+          {
+            "ID": 19700090,
+            "Text": "Ultimate Art Auto Charge"
+          },
+          {
+            "ID": 19700091,
+            "Text": null
+          },
+          {
+            "ID": 19700092,
+            "Text": null
+          },
+          {
+            "ID": 19700093,
+            "Text": null
+          },
+          {
+            "ID": 19700094,
+            "Text": null
+          },
+          {
+            "ID": 19700095,
+            "Text": null
+          },
+          {
+            "ID": 19700096,
+            "Text": null
+          },
+          {
+            "ID": 19700097,
+            "Text": null
+          },
+          {
+            "ID": 19700098,
+            "Text": null
+          },
+          {
+            "ID": 19700099,
+            "Text": null
+          },
+          {
+            "ID": 19700100,
+            "Text": "Poise"
+          },
+          {
+            "ID": 19799999,
+            "Text": "All Options"
+          }
+        ],
+        "Version": 2,
+        "BigEndian": false,
+        "Unicode": true,
+        "Compression": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "Name": "Sumaries Attached Effects [DLC 1]",
+  "FmgWrappers": [
+    {
+      "Name": "AttachEffectInfo_dlc01.fmg",
+      "ID": 410,
+      "Fmg": {
+        "Name": "AttachEffectInfo_dlc01.fmg",
+        "Entries": [
+          {
+            "ID": 8320500,
+            "Text": "Enhances melee attack power of weapons"
+          },
+          {
+            "ID": 8320600,
+            "Text": "Enhances attack power of dash attacks"
+          },
+          {
+            "ID": 8320700,
+            "Text": "Enhances attack power of attacks executed after rolling or backstepping"
+          },
+          {
+            "ID": 8360000,
+            "Text": "Faster auto-charging for Ultimate Art during combat"
+          },
+          {
+            "ID": 8880000,
+            "Text": "Charge attacks produce ice storm.\nWeapon coated with frost."
+          },
+          {
+            "ID": 8880200,
+            "Text": "Charge attacks produce black flames.\nWeapon coated with black flame."
+          },
+          {
+            "ID": 8880300,
+            "Text": "Charge attacks trigger phantom attack"
+          },
+          {
+            "ID": 8881000,
+            "Text": "Charge attacks produce a golden shockwave.\nWeapon coated with holy."
+          },
+          {
+            "ID": 8881200,
+            "Text": "Charge attacks pull in enemies"
+          },
+          {
+            "ID": 8881500,
+            "Text": "Charge attacks produce magma.\nWeapon coated with fire."
+          },
+          {
+            "ID": 8882100,
+            "Text": "Charge attacks produce a bolt of lightning.\nWeapon coated with lightning."
+          },
+          {
+            "ID": 8882500,
+            "Text": "Charge attacks release sleep-inducing mist.\nWeapon coated with sleep."
+          },
+          {
+            "ID": 8885200,
+            "Text": "Continued guarding gradually enhances potency of sorceries and incantations and casting speed"
+          },
+          {
+            "ID": 9990900,
+            "Text": "The Scholar\u0027s grief enhances intelligence and arcane"
+          },
+          {
+            "ID": 9991000,
+            "Text": "The Undertaker\u0027s grief enhances strength and faith"
+          }
+        ],
+        "Version": 2,
+        "BigEndian": false,
+        "Unicode": true,
+        "Compression": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "Name": "Sumaries Permanent Buff [DLC 1]",
+  "FmgWrappers": [
+    {
+      "Name": "PermanentBuffInfo_dlc01.fmg",
+      "ID": 420,
+      "Fmg": {
+        "Name": "PermanentBuffInfo_dlc01.fmg",
+        "Entries": [
+          {
+            "ID": 8360000,
+            "Text": "Faster auto-charging for Ultimate Art during combat"
+          },
+          {
+            "ID": 8970040,
+            "Text": "Conceals oneself when faced with threats to life, neutralizing all attacks"
+          },
+          {
+            "ID": 8970041,
+            "Text": null
+          },
+          {
+            "ID": 8970042,
+            "Text": null
+          },
+          {
+            "ID": 8970043,
+            "Text": null
+          },
+          {
+            "ID": 8970044,
+            "Text": null
+          },
+          {
+            "ID": 8970045,
+            "Text": null
+          },
+          {
+            "ID": 8970046,
+            "Text": null
+          },
+          {
+            "ID": 8970047,
+            "Text": null
+          },
+          {
+            "ID": 8970048,
+            "Text": null
+          },
+          {
+            "ID": 8970049,
+            "Text": null
+          },
+          {
+            "ID": 8970050,
+            "Text": "Successive attacks restore stamina and hasten stamina recovery for self and nearby allies"
+          },
+          {
+            "ID": 8970051,
+            "Text": null
+          },
+          {
+            "ID": 8970052,
+            "Text": null
+          },
+          {
+            "ID": 8970053,
+            "Text": null
+          },
+          {
+            "ID": 8970054,
+            "Text": null
+          },
+          {
+            "ID": 8970055,
+            "Text": null
+          },
+          {
+            "ID": 8970056,
+            "Text": null
+          },
+          {
+            "ID": 8970057,
+            "Text": null
+          },
+          {
+            "ID": 8970058,
+            "Text": null
+          },
+          {
+            "ID": 8970059,
+            "Text": null
+          },
+          {
+            "ID": 8970060,
+            "Text": "Rise from near-death unaided on occasion. Attack power\nincreases after rising from near-death."
+          },
+          {
+            "ID": 9990000,
+            "Text": "Faster auto-charging for Ultimate Art"
+          },
+          {
+            "ID": 9990021,
+            "Text": "Increases max HP. Attacks after receiving damage partially recover HP."
+          },
+          {
+            "ID": 9990050,
+            "Text": "Breaks crystal curse, and when Sacred Flasks are exhausted, fills art gauge once"
+          },
+          {
+            "ID": 9990051,
+            "Text": null
+          },
+          {
+            "ID": 9990052,
+            "Text": null
+          },
+          {
+            "ID": 9990053,
+            "Text": null
+          },
+          {
+            "ID": 9990054,
+            "Text": null
+          },
+          {
+            "ID": 9990055,
+            "Text": null
+          },
+          {
+            "ID": 9990056,
+            "Text": null
+          },
+          {
+            "ID": 9990057,
+            "Text": null
+          },
+          {
+            "ID": 9990058,
+            "Text": null
+          },
+          {
+            "ID": 9990059,
+            "Text": null
+          },
+          {
+            "ID": 9990060,
+            "Text": "Faster auto-charging for Ultimate Art and\nbonus murk received after session"
+          },
+          {
+            "ID": 10001000,
+            "Text": "A worn leather monocle case"
+          },
+          {
+            "ID": 10001001,
+            "Text": "Core extracted from the Scholar"
+          },
+          {
+            "ID": 10001002,
+            "Text": "A Night-smirched clear crystal"
+          },
+          {
+            "ID": 10001003,
+            "Text": "A royal family vassal\u0027s journal"
+          },
+          {
+            "ID": 10001004,
+            "Text": "Fast-acting Albinauric medicine"
+          },
+          {
+            "ID": 10001005,
+            "Text": "Returned leather monocle case"
+          },
+          {
+            "ID": 10001006,
+            "Text": "Headband worn by the denizens of the lands of Gold"
+          },
+          {
+            "ID": 10001007,
+            "Text": "A note written by the Scholar"
+          },
+          {
+            "ID": 10001008,
+            "Text": "Primordial Nightlord\u0027s torn finger"
+          }
+        ],
+        "Version": 2,
+        "BigEndian": false,
+        "Unicode": true,
+        "Compression": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,1790 @@
+{
+  "Name": "Sumaries Accessories",
+  "FmgWrappers": [
+    {
+      "Name": "AccessoryInfo.fmg",
+      "ID": 23,
+      "Fmg": {
+        "Name": "AccessoryInfo.fmg",
+        "Entries": [
+          {
+            "ID": 1,
+            "Text": null
+          },
+          {
+            "ID": 2,
+            "Text": null
+          },
+          {
+            "ID": 1000,
+            "Text": "Raises maximum HP"
+          },
+          {
+            "ID": 1001,
+            "Text": null
+          },
+          {
+            "ID": 1002,
+            "Text": null
+          },
+          {
+            "ID": 1003,
+            "Text": null
+          },
+          {
+            "ID": 1004,
+            "Text": null
+          },
+          {
+            "ID": 1005,
+            "Text": null
+          },
+          {
+            "ID": 1006,
+            "Text": null
+          },
+          {
+            "ID": 1007,
+            "Text": null
+          },
+          {
+            "ID": 1008,
+            "Text": null
+          },
+          {
+            "ID": 1009,
+            "Text": null
+          },
+          {
+            "ID": 1010,
+            "Text": "Raises maximum FP"
+          },
+          {
+            "ID": 1011,
+            "Text": null
+          },
+          {
+            "ID": 1012,
+            "Text": null
+          },
+          {
+            "ID": 1013,
+            "Text": null
+          },
+          {
+            "ID": 1014,
+            "Text": null
+          },
+          {
+            "ID": 1015,
+            "Text": null
+          },
+          {
+            "ID": 1016,
+            "Text": null
+          },
+          {
+            "ID": 1017,
+            "Text": null
+          },
+          {
+            "ID": 1018,
+            "Text": null
+          },
+          {
+            "ID": 1019,
+            "Text": null
+          },
+          {
+            "ID": 1020,
+            "Text": "Raises maximum stamina"
+          },
+          {
+            "ID": 1040,
+            "Text": "Raises maximum HP and stamina"
+          },
+          {
+            "ID": 1100,
+            "Text": "Raises item discovery"
+          },
+          {
+            "ID": 1101,
+            "Text": null
+          },
+          {
+            "ID": 1102,
+            "Text": null
+          },
+          {
+            "ID": 1103,
+            "Text": null
+          },
+          {
+            "ID": 1104,
+            "Text": null
+          },
+          {
+            "ID": 1105,
+            "Text": null
+          },
+          {
+            "ID": 1106,
+            "Text": null
+          },
+          {
+            "ID": 1107,
+            "Text": null
+          },
+          {
+            "ID": 1108,
+            "Text": null
+          },
+          {
+            "ID": 1109,
+            "Text": null
+          },
+          {
+            "ID": 1110,
+            "Text": "Increases runes obtained from defeated enemies"
+          },
+          {
+            "ID": 1150,
+            "Text": "Raises stamina recovery speed"
+          },
+          {
+            "ID": 1151,
+            "Text": null
+          },
+          {
+            "ID": 1152,
+            "Text": null
+          },
+          {
+            "ID": 1153,
+            "Text": null
+          },
+          {
+            "ID": 1154,
+            "Text": null
+          },
+          {
+            "ID": 1155,
+            "Text": null
+          },
+          {
+            "ID": 1156,
+            "Text": null
+          },
+          {
+            "ID": 1157,
+            "Text": null
+          },
+          {
+            "ID": 1158,
+            "Text": null
+          },
+          {
+            "ID": 1159,
+            "Text": null
+          },
+          {
+            "ID": 1160,
+            "Text": "Raises robustness"
+          },
+          {
+            "ID": 1161,
+            "Text": null
+          },
+          {
+            "ID": 1162,
+            "Text": null
+          },
+          {
+            "ID": 1163,
+            "Text": null
+          },
+          {
+            "ID": 1164,
+            "Text": null
+          },
+          {
+            "ID": 1165,
+            "Text": null
+          },
+          {
+            "ID": 1166,
+            "Text": null
+          },
+          {
+            "ID": 1167,
+            "Text": null
+          },
+          {
+            "ID": 1168,
+            "Text": null
+          },
+          {
+            "ID": 1169,
+            "Text": null
+          },
+          {
+            "ID": 1170,
+            "Text": "Raises immunity"
+          },
+          {
+            "ID": 1171,
+            "Text": null
+          },
+          {
+            "ID": 1172,
+            "Text": null
+          },
+          {
+            "ID": 1173,
+            "Text": null
+          },
+          {
+            "ID": 1174,
+            "Text": null
+          },
+          {
+            "ID": 1175,
+            "Text": null
+          },
+          {
+            "ID": 1176,
+            "Text": null
+          },
+          {
+            "ID": 1177,
+            "Text": null
+          },
+          {
+            "ID": 1178,
+            "Text": null
+          },
+          {
+            "ID": 1179,
+            "Text": null
+          },
+          {
+            "ID": 1180,
+            "Text": "Raises focus"
+          },
+          {
+            "ID": 1181,
+            "Text": null
+          },
+          {
+            "ID": 1182,
+            "Text": null
+          },
+          {
+            "ID": 1183,
+            "Text": null
+          },
+          {
+            "ID": 1184,
+            "Text": null
+          },
+          {
+            "ID": 1185,
+            "Text": null
+          },
+          {
+            "ID": 1186,
+            "Text": null
+          },
+          {
+            "ID": 1187,
+            "Text": null
+          },
+          {
+            "ID": 1188,
+            "Text": null
+          },
+          {
+            "ID": 1189,
+            "Text": null
+          },
+          {
+            "ID": 1190,
+            "Text": "Raises vitality"
+          },
+          {
+            "ID": 1191,
+            "Text": null
+          },
+          {
+            "ID": 1192,
+            "Text": null
+          },
+          {
+            "ID": 1193,
+            "Text": null
+          },
+          {
+            "ID": 1194,
+            "Text": null
+          },
+          {
+            "ID": 1195,
+            "Text": null
+          },
+          {
+            "ID": 1196,
+            "Text": null
+          },
+          {
+            "ID": 1197,
+            "Text": null
+          },
+          {
+            "ID": 1198,
+            "Text": null
+          },
+          {
+            "ID": 1199,
+            "Text": null
+          },
+          {
+            "ID": 1200,
+            "Text": "Raises robustness, immunity, and focus"
+          },
+          {
+            "ID": 1201,
+            "Text": null
+          },
+          {
+            "ID": 1202,
+            "Text": null
+          },
+          {
+            "ID": 1203,
+            "Text": null
+          },
+          {
+            "ID": 1204,
+            "Text": null
+          },
+          {
+            "ID": 1205,
+            "Text": null
+          },
+          {
+            "ID": 1206,
+            "Text": null
+          },
+          {
+            "ID": 1207,
+            "Text": null
+          },
+          {
+            "ID": 1208,
+            "Text": null
+          },
+          {
+            "ID": 1209,
+            "Text": null
+          },
+          {
+            "ID": 1210,
+            "Text": "Raises poise"
+          },
+          {
+            "ID": 1230,
+            "Text": "Boosts the attack power of skills"
+          },
+          {
+            "ID": 1250,
+            "Text": "Boosts dexterity, raises attack power with successive attacks"
+          },
+          {
+            "ID": 2000,
+            "Text": "Raises magic attack, but lowers damage negation"
+          },
+          {
+            "ID": 2001,
+            "Text": null
+          },
+          {
+            "ID": 2002,
+            "Text": null
+          },
+          {
+            "ID": 2003,
+            "Text": null
+          },
+          {
+            "ID": 2004,
+            "Text": null
+          },
+          {
+            "ID": 2005,
+            "Text": null
+          },
+          {
+            "ID": 2006,
+            "Text": null
+          },
+          {
+            "ID": 2007,
+            "Text": null
+          },
+          {
+            "ID": 2008,
+            "Text": null
+          },
+          {
+            "ID": 2009,
+            "Text": null
+          },
+          {
+            "ID": 2010,
+            "Text": "Raises lightning attack, but lowers damage negation"
+          },
+          {
+            "ID": 2011,
+            "Text": null
+          },
+          {
+            "ID": 2012,
+            "Text": null
+          },
+          {
+            "ID": 2013,
+            "Text": null
+          },
+          {
+            "ID": 2014,
+            "Text": null
+          },
+          {
+            "ID": 2015,
+            "Text": null
+          },
+          {
+            "ID": 2016,
+            "Text": null
+          },
+          {
+            "ID": 2017,
+            "Text": null
+          },
+          {
+            "ID": 2018,
+            "Text": null
+          },
+          {
+            "ID": 2019,
+            "Text": null
+          },
+          {
+            "ID": 2020,
+            "Text": "Raises fire attack, but lowers damage negation"
+          },
+          {
+            "ID": 2021,
+            "Text": null
+          },
+          {
+            "ID": 2022,
+            "Text": null
+          },
+          {
+            "ID": 2023,
+            "Text": null
+          },
+          {
+            "ID": 2024,
+            "Text": null
+          },
+          {
+            "ID": 2025,
+            "Text": null
+          },
+          {
+            "ID": 2026,
+            "Text": null
+          },
+          {
+            "ID": 2027,
+            "Text": null
+          },
+          {
+            "ID": 2028,
+            "Text": null
+          },
+          {
+            "ID": 2029,
+            "Text": null
+          },
+          {
+            "ID": 2030,
+            "Text": "Raises holy attack, but lowers damage negation"
+          },
+          {
+            "ID": 2031,
+            "Text": null
+          },
+          {
+            "ID": 2032,
+            "Text": null
+          },
+          {
+            "ID": 2033,
+            "Text": null
+          },
+          {
+            "ID": 2034,
+            "Text": null
+          },
+          {
+            "ID": 2035,
+            "Text": null
+          },
+          {
+            "ID": 2036,
+            "Text": null
+          },
+          {
+            "ID": 2037,
+            "Text": null
+          },
+          {
+            "ID": 2038,
+            "Text": null
+          },
+          {
+            "ID": 2039,
+            "Text": null
+          },
+          {
+            "ID": 2040,
+            "Text": "Raises attack power when HP is low"
+          },
+          {
+            "ID": 2041,
+            "Text": null
+          },
+          {
+            "ID": 2042,
+            "Text": null
+          },
+          {
+            "ID": 2043,
+            "Text": null
+          },
+          {
+            "ID": 2044,
+            "Text": null
+          },
+          {
+            "ID": 2045,
+            "Text": null
+          },
+          {
+            "ID": 2046,
+            "Text": null
+          },
+          {
+            "ID": 2047,
+            "Text": null
+          },
+          {
+            "ID": 2048,
+            "Text": null
+          },
+          {
+            "ID": 2049,
+            "Text": null
+          },
+          {
+            "ID": 2050,
+            "Text": "Raises attack power when HP is at maximum"
+          },
+          {
+            "ID": 2051,
+            "Text": null
+          },
+          {
+            "ID": 2052,
+            "Text": null
+          },
+          {
+            "ID": 2053,
+            "Text": null
+          },
+          {
+            "ID": 2054,
+            "Text": null
+          },
+          {
+            "ID": 2055,
+            "Text": null
+          },
+          {
+            "ID": 2056,
+            "Text": null
+          },
+          {
+            "ID": 2057,
+            "Text": null
+          },
+          {
+            "ID": 2058,
+            "Text": null
+          },
+          {
+            "ID": 2059,
+            "Text": null
+          },
+          {
+            "ID": 2060,
+            "Text": "Enhances counterattacks unique to thrusting weapons"
+          },
+          {
+            "ID": 2061,
+            "Text": null
+          },
+          {
+            "ID": 2062,
+            "Text": null
+          },
+          {
+            "ID": 2063,
+            "Text": null
+          },
+          {
+            "ID": 2064,
+            "Text": null
+          },
+          {
+            "ID": 2065,
+            "Text": null
+          },
+          {
+            "ID": 2066,
+            "Text": null
+          },
+          {
+            "ID": 2067,
+            "Text": null
+          },
+          {
+            "ID": 2068,
+            "Text": null
+          },
+          {
+            "ID": 2069,
+            "Text": null
+          },
+          {
+            "ID": 2070,
+            "Text": "Enhances stamina-reducing attacks against blockers"
+          },
+          {
+            "ID": 2071,
+            "Text": null
+          },
+          {
+            "ID": 2072,
+            "Text": null
+          },
+          {
+            "ID": 2073,
+            "Text": null
+          },
+          {
+            "ID": 2074,
+            "Text": null
+          },
+          {
+            "ID": 2075,
+            "Text": null
+          },
+          {
+            "ID": 2076,
+            "Text": null
+          },
+          {
+            "ID": 2077,
+            "Text": null
+          },
+          {
+            "ID": 2078,
+            "Text": null
+          },
+          {
+            "ID": 2079,
+            "Text": null
+          },
+          {
+            "ID": 2080,
+            "Text": "Raises attack power with successive attacks"
+          },
+          {
+            "ID": 2081,
+            "Text": null
+          },
+          {
+            "ID": 2082,
+            "Text": null
+          },
+          {
+            "ID": 2083,
+            "Text": null
+          },
+          {
+            "ID": 2084,
+            "Text": null
+          },
+          {
+            "ID": 2085,
+            "Text": null
+          },
+          {
+            "ID": 2086,
+            "Text": null
+          },
+          {
+            "ID": 2087,
+            "Text": null
+          },
+          {
+            "ID": 2088,
+            "Text": null
+          },
+          {
+            "ID": 2089,
+            "Text": null
+          },
+          {
+            "ID": 2090,
+            "Text": "Enhances critical hits"
+          },
+          {
+            "ID": 2091,
+            "Text": null
+          },
+          {
+            "ID": 2092,
+            "Text": null
+          },
+          {
+            "ID": 2093,
+            "Text": null
+          },
+          {
+            "ID": 2094,
+            "Text": null
+          },
+          {
+            "ID": 2095,
+            "Text": null
+          },
+          {
+            "ID": 2096,
+            "Text": null
+          },
+          {
+            "ID": 2097,
+            "Text": null
+          },
+          {
+            "ID": 2098,
+            "Text": null
+          },
+          {
+            "ID": 2099,
+            "Text": null
+          },
+          {
+            "ID": 2100,
+            "Text": "Increases bow effective range"
+          },
+          {
+            "ID": 2120,
+            "Text": "Enhances final hit of chain attacks"
+          },
+          {
+            "ID": 2121,
+            "Text": null
+          },
+          {
+            "ID": 2122,
+            "Text": null
+          },
+          {
+            "ID": 2123,
+            "Text": null
+          },
+          {
+            "ID": 2124,
+            "Text": null
+          },
+          {
+            "ID": 2125,
+            "Text": null
+          },
+          {
+            "ID": 2126,
+            "Text": null
+          },
+          {
+            "ID": 2127,
+            "Text": null
+          },
+          {
+            "ID": 2128,
+            "Text": null
+          },
+          {
+            "ID": 2129,
+            "Text": null
+          },
+          {
+            "ID": 2130,
+            "Text": "Enhances charge attacks"
+          },
+          {
+            "ID": 2150,
+            "Text": "Raises attack power of arrows and bolts"
+          },
+          {
+            "ID": 2151,
+            "Text": null
+          },
+          {
+            "ID": 2152,
+            "Text": null
+          },
+          {
+            "ID": 2153,
+            "Text": null
+          },
+          {
+            "ID": 2154,
+            "Text": null
+          },
+          {
+            "ID": 2155,
+            "Text": null
+          },
+          {
+            "ID": 2156,
+            "Text": null
+          },
+          {
+            "ID": 2157,
+            "Text": null
+          },
+          {
+            "ID": 2158,
+            "Text": null
+          },
+          {
+            "ID": 2159,
+            "Text": null
+          },
+          {
+            "ID": 2160,
+            "Text": "Blood loss in vicinity increases attack power"
+          },
+          {
+            "ID": 2161,
+            "Text": null
+          },
+          {
+            "ID": 2162,
+            "Text": null
+          },
+          {
+            "ID": 2163,
+            "Text": null
+          },
+          {
+            "ID": 2164,
+            "Text": null
+          },
+          {
+            "ID": 2165,
+            "Text": null
+          },
+          {
+            "ID": 2166,
+            "Text": null
+          },
+          {
+            "ID": 2167,
+            "Text": null
+          },
+          {
+            "ID": 2168,
+            "Text": null
+          },
+          {
+            "ID": 2169,
+            "Text": null
+          },
+          {
+            "ID": 2170,
+            "Text": "Poisoning or rot in vicinity increases attack power"
+          },
+          {
+            "ID": 2171,
+            "Text": null
+          },
+          {
+            "ID": 2172,
+            "Text": null
+          },
+          {
+            "ID": 2173,
+            "Text": null
+          },
+          {
+            "ID": 2174,
+            "Text": null
+          },
+          {
+            "ID": 2175,
+            "Text": null
+          },
+          {
+            "ID": 2176,
+            "Text": null
+          },
+          {
+            "ID": 2177,
+            "Text": null
+          },
+          {
+            "ID": 2178,
+            "Text": null
+          },
+          {
+            "ID": 2179,
+            "Text": null
+          },
+          {
+            "ID": 2180,
+            "Text": "Enhances jump attacks"
+          },
+          {
+            "ID": 2181,
+            "Text": null
+          },
+          {
+            "ID": 2182,
+            "Text": null
+          },
+          {
+            "ID": 2183,
+            "Text": null
+          },
+          {
+            "ID": 2184,
+            "Text": null
+          },
+          {
+            "ID": 2185,
+            "Text": null
+          },
+          {
+            "ID": 2186,
+            "Text": null
+          },
+          {
+            "ID": 2187,
+            "Text": null
+          },
+          {
+            "ID": 2188,
+            "Text": null
+          },
+          {
+            "ID": 2189,
+            "Text": null
+          },
+          {
+            "ID": 2190,
+            "Text": "Enhances roars and breath attacks"
+          },
+          {
+            "ID": 2191,
+            "Text": null
+          },
+          {
+            "ID": 2192,
+            "Text": null
+          },
+          {
+            "ID": 2193,
+            "Text": null
+          },
+          {
+            "ID": 2194,
+            "Text": null
+          },
+          {
+            "ID": 2195,
+            "Text": null
+          },
+          {
+            "ID": 2196,
+            "Text": null
+          },
+          {
+            "ID": 2197,
+            "Text": null
+          },
+          {
+            "ID": 2198,
+            "Text": null
+          },
+          {
+            "ID": 2199,
+            "Text": null
+          },
+          {
+            "ID": 2200,
+            "Text": "Enhances guard counters"
+          },
+          {
+            "ID": 2201,
+            "Text": null
+          },
+          {
+            "ID": 2202,
+            "Text": null
+          },
+          {
+            "ID": 2203,
+            "Text": null
+          },
+          {
+            "ID": 2204,
+            "Text": null
+          },
+          {
+            "ID": 2205,
+            "Text": null
+          },
+          {
+            "ID": 2206,
+            "Text": null
+          },
+          {
+            "ID": 2207,
+            "Text": null
+          },
+          {
+            "ID": 2208,
+            "Text": null
+          },
+          {
+            "ID": 2209,
+            "Text": null
+          },
+          {
+            "ID": 2210,
+            "Text": "Raises potency of throwing pots"
+          },
+          {
+            "ID": 2211,
+            "Text": null
+          },
+          {
+            "ID": 2212,
+            "Text": null
+          },
+          {
+            "ID": 2213,
+            "Text": null
+          },
+          {
+            "ID": 2214,
+            "Text": null
+          },
+          {
+            "ID": 2215,
+            "Text": null
+          },
+          {
+            "ID": 2216,
+            "Text": null
+          },
+          {
+            "ID": 2217,
+            "Text": null
+          },
+          {
+            "ID": 2218,
+            "Text": null
+          },
+          {
+            "ID": 2219,
+            "Text": null
+          },
+          {
+            "ID": 2220,
+            "Text": "Raises potency of arts employing perfume "
+          },
+          {
+            "ID": 3000,
+            "Text": "Raises potency of sorceries"
+          },
+          {
+            "ID": 3040,
+            "Text": "Raises potency of incantations"
+          },
+          {
+            "ID": 3060,
+            "Text": "Extends spell effect duration"
+          },
+          {
+            "ID": 3061,
+            "Text": null
+          },
+          {
+            "ID": 3062,
+            "Text": null
+          },
+          {
+            "ID": 3063,
+            "Text": null
+          },
+          {
+            "ID": 3064,
+            "Text": null
+          },
+          {
+            "ID": 3065,
+            "Text": null
+          },
+          {
+            "ID": 3066,
+            "Text": null
+          },
+          {
+            "ID": 3067,
+            "Text": null
+          },
+          {
+            "ID": 3068,
+            "Text": null
+          },
+          {
+            "ID": 3069,
+            "Text": null
+          },
+          {
+            "ID": 3070,
+            "Text": "Shortens spell casting time"
+          },
+          {
+            "ID": 3071,
+            "Text": null
+          },
+          {
+            "ID": 3072,
+            "Text": null
+          },
+          {
+            "ID": 3073,
+            "Text": null
+          },
+          {
+            "ID": 3074,
+            "Text": null
+          },
+          {
+            "ID": 3075,
+            "Text": null
+          },
+          {
+            "ID": 3076,
+            "Text": null
+          },
+          {
+            "ID": 3077,
+            "Text": null
+          },
+          {
+            "ID": 3078,
+            "Text": null
+          },
+          {
+            "ID": 3079,
+            "Text": null
+          },
+          {
+            "ID": 3080,
+            "Text": "Spells consume less FP, but maximum HP is reduced"
+          },
+          {
+            "ID": 3081,
+            "Text": null
+          },
+          {
+            "ID": 3082,
+            "Text": null
+          },
+          {
+            "ID": 3083,
+            "Text": null
+          },
+          {
+            "ID": 3084,
+            "Text": null
+          },
+          {
+            "ID": 3085,
+            "Text": null
+          },
+          {
+            "ID": 3086,
+            "Text": null
+          },
+          {
+            "ID": 3087,
+            "Text": null
+          },
+          {
+            "ID": 3088,
+            "Text": null
+          },
+          {
+            "ID": 3089,
+            "Text": null
+          },
+          {
+            "ID": 3090,
+            "Text": "Enhances charged spells and skills"
+          },
+          {
+            "ID": 4000,
+            "Text": "Boosts physical damage negation"
+          },
+          {
+            "ID": 4001,
+            "Text": null
+          },
+          {
+            "ID": 4002,
+            "Text": null
+          },
+          {
+            "ID": 4003,
+            "Text": null
+          },
+          {
+            "ID": 4004,
+            "Text": null
+          },
+          {
+            "ID": 4005,
+            "Text": null
+          },
+          {
+            "ID": 4006,
+            "Text": null
+          },
+          {
+            "ID": 4007,
+            "Text": null
+          },
+          {
+            "ID": 4008,
+            "Text": null
+          },
+          {
+            "ID": 4009,
+            "Text": null
+          },
+          {
+            "ID": 4010,
+            "Text": "Boosts magical damage negation"
+          },
+          {
+            "ID": 4011,
+            "Text": null
+          },
+          {
+            "ID": 4012,
+            "Text": null
+          },
+          {
+            "ID": 4013,
+            "Text": null
+          },
+          {
+            "ID": 4014,
+            "Text": null
+          },
+          {
+            "ID": 4015,
+            "Text": null
+          },
+          {
+            "ID": 4016,
+            "Text": null
+          },
+          {
+            "ID": 4017,
+            "Text": null
+          },
+          {
+            "ID": 4018,
+            "Text": null
+          },
+          {
+            "ID": 4019,
+            "Text": null
+          },
+          {
+            "ID": 4020,
+            "Text": "Boosts fire damage negation"
+          },
+          {
+            "ID": 4021,
+            "Text": null
+          },
+          {
+            "ID": 4022,
+            "Text": null
+          },
+          {
+            "ID": 4023,
+            "Text": null
+          },
+          {
+            "ID": 4024,
+            "Text": null
+          },
+          {
+            "ID": 4025,
+            "Text": null
+          },
+          {
+            "ID": 4026,
+            "Text": null
+          },
+          {
+            "ID": 4027,
+            "Text": null
+          },
+          {
+            "ID": 4028,
+            "Text": null
+          },
+          {
+            "ID": 4029,
+            "Text": null
+          },
+          {
+            "ID": 4030,
+            "Text": "Boosts lightning damage negation"
+          },
+          {
+            "ID": 4031,
+            "Text": null
+          },
+          {
+            "ID": 4032,
+            "Text": null
+          },
+          {
+            "ID": 4033,
+            "Text": null
+          },
+          {
+            "ID": 4034,
+            "Text": null
+          },
+          {
+            "ID": 4035,
+            "Text": null
+          },
+          {
+            "ID": 4036,
+            "Text": null
+          },
+          {
+            "ID": 4037,
+            "Text": null
+          },
+          {
+            "ID": 4038,
+            "Text": null
+          },
+          {
+            "ID": 4039,
+            "Text": null
+          },
+          {
+            "ID": 4040,
+            "Text": "Boosts holy damage negation"
+          },
+          {
+            "ID": 4041,
+            "Text": null
+          },
+          {
+            "ID": 4042,
+            "Text": null
+          },
+          {
+            "ID": 4043,
+            "Text": null
+          },
+          {
+            "ID": 4044,
+            "Text": null
+          },
+          {
+            "ID": 4045,
+            "Text": null
+          },
+          {
+            "ID": 4046,
+            "Text": null
+          },
+          {
+            "ID": 4047,
+            "Text": null
+          },
+          {
+            "ID": 4048,
+            "Text": null
+          },
+          {
+            "ID": 4049,
+            "Text": null
+          },
+          {
+            "ID": 4050,
+            "Text": "Boosts non-physical damage negation"
+          },
+          {
+            "ID": 4070,
+            "Text": "Improves dodge rolling but increases damage taken"
+          },
+          {
+            "ID": 4071,
+            "Text": null
+          },
+          {
+            "ID": 4072,
+            "Text": null
+          },
+          {
+            "ID": 4073,
+            "Text": null
+          },
+          {
+            "ID": 4074,
+            "Text": null
+          },
+          {
+            "ID": 4075,
+            "Text": null
+          },
+          {
+            "ID": 4076,
+            "Text": null
+          },
+          {
+            "ID": 4077,
+            "Text": null
+          },
+          {
+            "ID": 4078,
+            "Text": null
+          },
+          {
+            "ID": 4079,
+            "Text": null
+          },
+          {
+            "ID": 4080,
+            "Text": "Raises damage negation when HP is low"
+          },
+          {
+            "ID": 4081,
+            "Text": null
+          },
+          {
+            "ID": 4082,
+            "Text": null
+          },
+          {
+            "ID": 4083,
+            "Text": null
+          },
+          {
+            "ID": 4084,
+            "Text": null
+          },
+          {
+            "ID": 4085,
+            "Text": null
+          },
+          {
+            "ID": 4086,
+            "Text": null
+          },
+          {
+            "ID": 4087,
+            "Text": null
+          },
+          {
+            "ID": 4088,
+            "Text": null
+          },
+          {
+            "ID": 4089,
+            "Text": null
+          },
+          {
+            "ID": 4090,
+            "Text": "Raises damage negation when HP is at maximum"
+          },
+          {
+            "ID": 4091,
+            "Text": null
+          },
+          {
+            "ID": 4092,
+            "Text": null
+          },
+          {
+            "ID": 4093,
+            "Text": null
+          },
+          {
+            "ID": 4094,
+            "Text": null
+          },
+          {
+            "ID": 4095,
+            "Text": null
+          },
+          {
+            "ID": 4096,
+            "Text": null
+          },
+          {
+            "ID": 4097,
+            "Text": null
+          },
+          {
+            "ID": 4098,
+            "Text": null
+          },
+          {
+            "ID": 4099,
+            "Text": null
+          },
+          {
+            "ID": 4100,
+            "Text": "Boosts guarding ability"
+          },
+          {
+            "ID": 5000,
+            "Text": "Boosts HP restoration from Flask of Crimson Tears"
+          },
+          {
+            "ID": 5020,
+            "Text": "Slowly restores HP"
+          },
+          {
+            "ID": 5021,
+            "Text": null
+          },
+          {
+            "ID": 5022,
+            "Text": null
+          },
+          {
+            "ID": 5023,
+            "Text": null
+          },
+          {
+            "ID": 5024,
+            "Text": null
+          },
+          {
+            "ID": 5025,
+            "Text": null
+          },
+          {
+            "ID": 5026,
+            "Text": null
+          },
+          {
+            "ID": 5027,
+            "Text": null
+          },
+          {
+            "ID": 5028,
+            "Text": null
+          },
+          {
+            "ID": 5029,
+            "Text": null
+          },
+          {
+            "ID": 5030,
+            "Text": "Restores HP upon defeating enemies"
+          },
+          {
+            "ID": 5031,
+            "Text": null
+          },
+          {
+            "ID": 5032,
+            "Text": null
+          },
+          {
+            "ID": 5033,
+            "Text": null
+          },
+          {
+            "ID": 5034,
+            "Text": null
+          },
+          {
+            "ID": 5035,
+            "Text": null
+          },
+          {
+            "ID": 5036,
+            "Text": null
+          },
+          {
+            "ID": 5037,
+            "Text": null
+          },
+          {
+            "ID": 5038,
+            "Text": null
+          },
+          {
+            "ID": 5039,
+            "Text": null
+          },
+          {
+            "ID": 5040,
+            "Text": "Successive attacks restore HP"
+          },
+          {
+            "ID": 5041,
+            "Text": null
+          },
+          {
+            "ID": 5042,
+            "Text": null
+          },
+          {
+            "ID": 5043,
+            "Text": null
+          },
+          {
+            "ID": 5044,
+            "Text": null
+          },
+          {
+            "ID": 5045,
+            "Text": null
+          },
+          {
+            "ID": 5046,
+            "Text": null
+          },
+          {
+            "ID": 5047,
+            "Text": null
+          },
+          {
+            "ID": 5048,
+            "Text": null
+          },
+          {
+            "ID": 5049,
+            "Text": null
+          },
+          {
+            "ID": 5050,
+            "Text": "Critical hits restore HP"
+          },
+          {
+            "ID": 5051,
+            "Text": null
+          },
+          {
+            "ID": 5052,
+            "Text": null
+          },
+          {
+            "ID": 5053,
+            "Text": null
+          },
+          {
+            "ID": 5054,
+            "Text": null
+          },
+          {
+            "ID": 5055,
+            "Text": null
+          },
+          {
+            "ID": 5056,
+            "Text": null
+          },
+          {
+            "ID": 5057,
+            "Text": null
+          },
+          {
+            "ID": 5058,
+            "Text": null
+          },
+          {
+            "ID": 5059,
+            "Text": null
+          },
+          {
+            "ID": 5060,
+            "Text": "Critical hits restore FP"
+          },
+          {
+            "ID": 6020,
+            "Text": "Lowers FP consumed by skills"
+          },
+          {
+            "ID": 6070,
+            "Text": "Runes are not lost upon death"
+          },
+          {
+            "ID": 6110,
+            "Text": "Restores FP upon defeating enemies"
+          },
+          {
+            "ID": 7000,
+            "Text": "Gain more runes, but lose HP"
+          },
+          {
+            "ID": 9999,
+            "Text": null
+          }
+        ],
+        "Version": 2,
+        "BigEndian": false,
+        "Unicode": true,
+        "Compression": 1
+      }
+    }
+  ]
+}
